@@ -29,14 +29,14 @@ Datasets (all Bangladeshi, already in `data/raw/<name>/`; citations, DOIs and li
 MedicinalLeafBD (16 classes, Mendeley Data 2025), BDMedicinalPlant (10 species, Data in Brief 2023), Mymensingh (6 species, Mendeley Data 2025), BD7Species (7 species, Mendeley Data 2026).
 
 - [x] Remove the pre-augmented copies shipped with the datasets (done by hand)
-- [ ] `ml/configs/datasets.yaml`: one entry per dataset with root path and folder-to-label rule
-- [ ] `data/label_map.csv`: `source, raw_label, scientific_name, bangla_name, common_name`. Unmapped labels are listed and confirmed by me before continuing
-- [ ] `ml/tools/build_manifest.py`: scan datasets → `data/processed/manifest.csv` (`path, species, source, group`)
-- [ ] Group rules: one group per file; then perceptual-hash near-duplicate detection (`imagehash.phash`, Hamming distance ≤ 6) merges duplicates into one group, within and across datasets
-- [ ] Corrupt-image check (PIL open + verify), with a list of skipped files
-- [ ] `ml/tools/dataset_report.py`: per-species and per-source counts, duplicate stats, class-imbalance chart → `data/processed/report/`
-- [ ] Decide the final class list (minimum images per class, for example 40 originals) and document it
-- [ ] Tests: manifest columns, no augmented files included, label map complete, group assignment deterministic
+- [x] `ml/configs/datasets.yaml`: one entry per dataset with root path and folder-to-label rule
+- [x] `data/label_map.csv`: `source, raw_label, scientific_name, bd_name, bangla_name, bangla_name_bn, bangla_synonyms_bn, common_name, role, notes` (`scientific_name` = POWO accepted name, checked in `data/powo_check.csv`; `bd_name` = name used in Bangladeshi sources, for KB linking; `bangla_name` from MPBD (romanised), `bangla_name_bn` in Bengali script; `role` = `class` or `unknown_test`, the latter never used for training). Unmapped labels are listed and confirmed by me before continuing
+- [x] `ml/tools/build_manifest.py`: scan datasets → `data/processed/manifest.csv` (`path, species, source, group, role, raw_label`)
+- [x] Group rules: one group per file; then perceptual-hash near-duplicate detection (`imagehash.phash`, Hamming distance ≤ 6) merges duplicates into one group, within and across datasets, **only between images with the same species label** (decided after the first run; cross-species pairs are listed in `duplicates.csv` for review, not merged)
+- [x] Corrupt-image check (PIL open + verify), with a list of skipped files
+- [x] `ml/tools/dataset_report.py`: per-species and per-source counts, duplicate stats, class-imbalance chart → `data/processed/report/`
+- [x] Decide the final class list (minimum images per class, for example 40 originals) and document it
+- [x] Tests: manifest columns, no augmented files included, label map complete, group assignment deterministic
 
 **Done when:** the manifest and report exist and I have approved the class list.
 
@@ -45,6 +45,15 @@ Open items:
 
 Notes:
 - Pre-augmented copies: removed by hand before Phase 1 started, so `data/raw/` holds original images only. The "no augmented files" test still runs as a check.
+- datasets.yaml: 4 datasets, label = parent folder (BDMedicinalPlant Train/Validation/Test pooled), expected counts 6827/5000/1094/6700 match disk; phash hash_size 8, max distance 6; repo-relative output paths.
+- label_map.csv: 39 folders → 30 training species + Heaven_Lotus (`Gustavia sp.`, role `unknown_test`); Zenora = Gynura procumbens, Basil = O. basilicum (separate from Tulsi), Cordia = C. dichotoma, Debdaru = Monoon longifolium, Mastwood + Punnag merged as Calophyllum inophyllum (all confirmed by user). All names POWO-accepted (`data/powo_check.csv`; POWO blocks automated fetch, so checked through POWO-restricted web search). Bengali names drafted, then corrected by user.
+- build_manifest: 19,621 images (all 4 sources match expected counts), 31 species, refuses incomplete label-map rows; `make_splits` now sends `role == unknown_test` to the unknown split (approved by user, tested in `tests/test_splits.py`); `Config.manifest` default moved to `data/processed/manifest.csv`.
+- Group rule: phash ≤ 6 merged across species gave 4,771 cross-species pairs and one chained group of 2,399 images (~20 species); montage `report/phash_threshold_check.jpg` showed they are different leaves with similar outlines. User chose same-species-only merging (`merge_across_species: false`): 14,954 groups, largest 126 (Centella, MedicinalLeafBD).
+- Corrupt check: verify + full decode (JPEG draft mode for speed); 0 files skipped on the real data; tested with a truncated JPEG and a non-image file.
+- dataset_report: counts per species/source (images and groups), duplicate summary, `class_imbalance.png`, `duplicate_samples.jpg`, `report.md`; matplotlib added to requirements.txt.
+- Class list: min 40 groups per class; all 30 `class` species pass (smallest Mikania micrantha, 52 groups); `ml/configs/classes.yaml` approved by user; rationale in `docs/DATASET.md`.
+- Tests: synthetic tree (`tests/conftest.py`) for builder and report (columns, broken files, within/cross-source and cross-species duplicates, unmapped folder, label-map refusals, byte-identical reruns with 1 and 2 workers); `tests/test_real_manifest.py` checks the real manifest (paths, counts, no augmented names, label map, no group overlap over 3 seeds); 46 tests pass.
+- ml-reviewer: 2 blocking issues in pre-existing LODO code, fixed with user approval: (1) `make_splits` LODO now drops pool images sharing a group with the held-out source (181 for BD7Species, 219 for MedicinalLeafBD, 1 for Mymensingh), returned as split `dropped`; (2) `closed_set` macro-F1 averages over classes present in the test labels (`macro_f1_all_classes` kept). Also: `LeafDataset` applies EXIF orientation (set on ~half of BDMedicinalPlant), numpy floor raised to 2.0. 56 tests pass. Non-blocking items moved to Phase 3 open items.
 
 ---
 
@@ -106,7 +115,17 @@ Notes:
 **Done when:** all tables are generated from `results.json` files and `ml-reviewer` reports no protocol problems.
 
 Open items:
-- Leave-one-dataset-out: the four datasets share few species, so a held-out dataset would be mostly unseen classes. Decide the LODO design after the Phase 1 dataset report.
+- Leave-one-dataset-out: the four datasets share few species, so a held-out dataset would be mostly unseen classes. Decide the LODO design after the Phase 1 dataset report. Phase 1 result: only 5 species occur in more than one source (Neem and Centella in 3; Justicia, Lagerstroemia, Coccinia in 2), so LODO test sets have 2–5 species.
+- From the Phase 1 ml-reviewer (not blocking, decide before training):
+  - Embedding-based train→test near-copy audit (e.g. DINOv2/CLIP cosine + SSIM) per split and per LODO fold; phash groups are a lower bound on this data.
+  - Review all 77 cross-species pairs at phash distance ≤ 2 (`data/processed/duplicates.csv`) for label errors; handle any via config/exclude list, never `data/raw`.
+  - Open-set: Gustavia comes only from MedicinalLeafBD, so open-set inside LODO mixes domain shift; report open-set for the random split (and the MedicinalLeafBD-held-out fold), plus K-held-out-species rotations.
+  - Source and species are confounded for 25 of 30 species: report per-source accuracy; the domain-adversarial loss may fight classification.
+  - Enforce `ml/configs/classes.yaml` in training (filter manifest, assert the class set).
+  - Actual split is ~71.4/14.3/14.3 (`round(1/frac)` folds), not 70/15/15; report real counts. Consider a separate `split_seed`.
+  - Pin Pillow/imagehash/scipy/numpy/scikit-learn versions; store the manifest sha256 in each run's `config.json`.
+  - cudnn determinism / DataLoader generator not set: state "not bit-reproducible" or set them.
+  - Augmented copies were removed from `data/raw` by hand, so the pipeline cannot be rebuilt from the public downloads; consider keeping the originals and expressing the exclusion as a versioned exclude list.
 
 Notes:
 

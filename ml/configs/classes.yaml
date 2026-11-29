@@ -1,0 +1,40 @@
+# Final class list for the plant model (Phase 1, task 7).
+# Generated from data/processed/report/classes_proposed.yaml (dataset_report --min-groups 40).
+# A class needs >= min_groups near-duplicate groups (independent originals), counted from the
+# manifest built with same-species phash grouping. `approved` is set to true only after review.
+approved: true  # approved by user 2026-11-29
+min_groups: 40
+classes:
+- Azadirachta indica
+- Justicia adhatoda
+- Andrographis paniculata
+- Centella asiatica
+- Mentha spicata
+- Terminalia arjuna
+- Moringa oleifera
+- Calophyllum inophyllum
+- Lagerstroemia speciosa
+- Coccinia grandis
+- Euphorbia tithymaloides
+- Catharanthus roseus
+- Cymbopogon citratus
+- Kalanchoe pinnata
+- Terminalia chebula
+- Ocimum tenuiflorum
+- Gynura procumbens
+- Terminalia bellirica
+- Ocimum basilicum
+- Senna siamea
+- Saraca asoca
+- Cordia dichotoma
+- Couroupita guianensis
+- Mesua ferrea
+- Monoon longifolium
+- Aphanamixis polystachya
+- Eclipta prostrata
+- Stephania japonica
+- Bergera koenigii
+- Mikania micrantha
+unknown_test:
+- Gustavia sp.
+below_min: []
