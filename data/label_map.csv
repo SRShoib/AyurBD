@@ -1,0 +1,40 @@
+source,raw_label,scientific_name,bd_name,bangla_name,bangla_name_bn,bangla_synonyms_bn,common_name,role,notes
+MedicinalLeafBD,Ashok,Saraca asoca,Saraca asoca,Ashok,অশোক,,Ashoka tree,class,
+MedicinalLeafBD,Basil,Ocimum basilicum,Ocimum basilicum,Babui tulasi,বাবুই তুলসী,,Sweet basil,class,separate class from Tulsi (Ocimum tenuiflorum)
+MedicinalLeafBD,Cannonball_Tree,Couroupita guianensis,,,নাগলিঙ্গম,,Cannonball tree,class,not in MPBD
+MedicinalLeafBD,Cordia,Cordia dichotoma,Cordia dichotoma,Bonary,বহুয়ারি,বোহাল,Indian cherry,class,identified from leaf morphology and MPBD; dataset gives common name only
+MedicinalLeafBD,Debdaru,Monoon longifolium,Polyalthia longifolia,Debdaru,দেবদারু,,Mast tree,class,POWO accepted name; Bangladeshi sources use Polyalthia longifolia
+MedicinalLeafBD,Heaven_Lotus,Gustavia sp.,,,,,Heaven lotus,unknown_test,species unconfirmed; non-Ayurvedic; used only as unknown-plant test images
+MedicinalLeafBD,Jarul,Lagerstroemia speciosa,Lagerstroemia speciosa,Jarul,জারুল,,Giant crape-myrtle,class,
+MedicinalLeafBD,Mastwood,Calophyllum inophyllum,,,পুন্নাগ,সুলতানচাঁপা,Alexandrian laurel,class,two dataset folders merged; same species under English and Bangla names; not in MPBD
+MedicinalLeafBD,Minjiri,Senna siamea,,,মিনজিরি,,Siamese cassia,class,not in MPBD
+MedicinalLeafBD,Nageshor,Mesua ferrea,Mesua ferrea,Nageswar,নাগেশ্বর,,Ceylon ironwood,class,
+MedicinalLeafBD,Neem,Azadirachta indica,,,নিম,,Neem,class,not in MPBD
+MedicinalLeafBD,Punnag,Calophyllum inophyllum,,,পুন্নাগ,সুলতানচাঁপা,Alexandrian laurel,class,two dataset folders merged; same species under English and Bangla names; not in MPBD (MPBD 'Punag' is a Chittagong local name for Mallotus philippensis)
+MedicinalLeafBD,Royna,Aphanamixis polystachya,Aphanamixis polystachya,Pitraj,পিতরাজ,রয়না,Pithraj tree,class,MPBD also lists Royena
+MedicinalLeafBD,Telakucha,Coccinia grandis,Coccinia grandis,Telakuch,তেলাকুচা,,Ivy gourd,class,
+MedicinalLeafBD,Thankuni,Centella asiatica,,,থানকুনি,,Indian pennywort,class,not in MPBD
+MedicinalLeafBD,Vasaka,Justicia adhatoda,Justicia adhatoda,Basak,বাসক,,Malabar nut,class,
+BDMedicinalPlant,Bohera,Terminalia bellirica,Terminalia billirica,Bahera,বহেড়া,,Beleric myrobalan,class,MPBD spells the epithet 'billirica'
+BDMedicinalPlant,Devilbackbone,Euphorbia tithymaloides,Euphorbia tithymaloides,Rangchita,রাংচিতা,,Devil's backbone,class,
+BDMedicinalPlant,Haritoki,Terminalia chebula,Terminalia chebula,Haritaki,হরীতকী,,Chebulic myrobalan,class,
+BDMedicinalPlant,Lemongrass,Cymbopogon citratus,Cymbopogon citratus,Ghandhabena,লেমনগ্রাস,গন্ধবেনা,Lemongrass,class,
+BDMedicinalPlant,Nayontara,Catharanthus roseus,,,নয়নতারা,,Madagascar periwinkle,class,not in MPBD
+BDMedicinalPlant,Neem,Azadirachta indica,,,নিম,,Neem,class,not in MPBD
+BDMedicinalPlant,Pathorkuchi,Kalanchoe pinnata,Bryophyllum pinnatum,Patharkuchi,পাথরকুচি,,Air plant,class,
+BDMedicinalPlant,Thankuni,Centella asiatica,,,থানকুনি,,Indian pennywort,class,not in MPBD
+BDMedicinalPlant,Tulsi,Ocimum tenuiflorum,Ocimum tenuiflorum,Tulsi,তুলসী,,Holy basil,class,dataset paper spells it 'tenniflorum'
+BDMedicinalPlant,Zenora,Gynura procumbens,,,,,Longevity spinach,class,confirmed by user 2026-11-29 (dataset paper lists Gynura procumbens); not in MPBD
+Mymensingh,Centella Asiatica,Centella asiatica,,,থানকুনি,,Indian pennywort,class,not in MPBD
+Mymensingh,Coccinia Grandis,Coccinia grandis,Coccinia grandis,Telakuch,তেলাকুচা,,Ivy gourd,class,
+Mymensingh,Eclipta Prostrata,Eclipta prostrata,Eclipta prostrata,Kesuti,কেশুতি,কেশরাজ; ভৃঙ্গরাজ,False daisy,class,
+Mymensingh,Mikania Micrantha,Mikania micrantha,,,আসাম লতা,,Mile-a-minute weed,class,not in MPBD (MPBD has only Mikania cordata)
+Mymensingh,Murraya koenigii,Bergera koenigii,Murraya koenigii,Choto kamini,কারিপাতা,বারসুঙ্গা,Curry leaf,class,POWO accepted name Bergera koenigii
+Mymensingh,Stephania Japonica,Stephania japonica,Stephania japonica,Akanadi,আকনাদি,,Snake vine,class,
+BD7Species,Andrographis paniculata (Kalmegh),Andrographis paniculata,Andrographis paniculata,Kalomegh,কালমেঘ,,Green chiretta,class,
+BD7Species,Azadirachta indica (Neem),Azadirachta indica,,,নিম,,Neem,class,not in MPBD
+BD7Species,Justicia adhatoda (Basak),Justicia adhatoda,Justicia adhatoda,Basak,বাসক,,Malabar nut,class,
+BD7Species,Lagerstroemia speciosa (Jarul),Lagerstroemia speciosa,Lagerstroemia speciosa,Jarul,জারুল,,Giant crape-myrtle,class,
+BD7Species,Mentha spicata (Pudina),Mentha spicata,Mentha spicata,Deshi pudina,পুদিনা,,Spearmint,class,
+BD7Species,Moringa oleifera (Sajna),Moringa oleifera,Moringa oleifera,Sajna,সজনে,,Drumstick tree,class,
+BD7Species,Terminalia arjuna (Arjun),Terminalia arjuna,Terminalia arjuna,Arjun,অর্জুন,,Arjun tree,class,

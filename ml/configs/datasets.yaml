@@ -1,0 +1,48 @@
+# Plant image datasets for Phase 1 (manifest builder + dataset report).
+# All paths are relative to the repository root. data/raw/ is read-only.
+# Citations, DOIs and licences: data/raw/SOURCES.txt
+
+# Image file extensions, matched case-insensitively.
+extensions: [".jpg", ".jpeg", ".png"]
+
+# raw folder name -> scientific name (columns: source, raw_label, scientific_name, bangla_name, common_name)
+label_map: data/label_map.csv
+
+# Near-duplicate grouping: perceptual hash, merge pairs with Hamming distance <= max_distance.
+# merge_across_species: false = only pairs with the same species label are merged. Single leaves
+# on plain paper give similar hashes across species (4,771 cross-species pairs at <= 6, one chained
+# group of 2,399 images); those pairs are still listed in duplicates.csv for label review.
+phash:
+  hash_size: 8
+  max_distance: 6
+  merge_across_species: false
+
+outputs:
+  manifest: data/processed/manifest.csv
+  phash_cache: data/processed/phash.csv
+  duplicates: data/processed/duplicates.csv
+  skipped: data/processed/skipped.csv
+  report_dir: data/processed/report
+
+# label_rule: parent_dir = the label is the name of the folder that directly holds the image.
+# Sub-folders such as Train/Validation/Test are pooled; the original split is ignored.
+datasets:
+  - name: MedicinalLeafBD
+    root: data/raw/MedicinalLeafBD
+    label_rule: parent_dir
+    expected_count: 6827
+
+  - name: BDMedicinalPlant
+    root: data/raw/BDMedicinalPlant
+    label_rule: parent_dir
+    expected_count: 5000
+
+  - name: Mymensingh
+    root: data/raw/Mymensingh
+    label_rule: parent_dir
+    expected_count: 1094
+
+  - name: BD7Species
+    root: data/raw/BD7Species
+    label_rule: parent_dir
+    expected_count: 6700
