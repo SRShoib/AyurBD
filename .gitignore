@@ -1,0 +1,31 @@
+# Environments and secrets
+.venv/
+.env
+.claude/settings.local.json
+
+# Claude Code config and notes (kept local)
+.claude/
+CLAUDE.md
+PROMPTS.md
+
+# Data and outputs
+data/raw/
+data/processed/
+runs/
+artifacts/*.pt
+artifacts/chroma/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# OS / editor
+.DS_Store
+Thumbs.db

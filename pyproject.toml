@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ayurveda-thesis"
+version = "0.1.0"
+description = "Bangladesh-aware Ayurvedic information system (AyurLeaf-ProtoNet + remedy RAG)"
+requires-python = ">=3.11"
+# Dependencies live in requirements.txt (torch needs a CUDA-specific index).
+
+[tool.setuptools]
+package-dir = {"" = "ml"}
+packages = ["ayurleaf"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["ayurleaf", "kb", "backend"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "ml"]
+addopts = "-q"
+markers = ["gpu: needs a CUDA GPU (deselect with -m 'not gpu')"]
