@@ -14,7 +14,7 @@ pip install -r requirements.txt
 
 ## 1. Prepare the data
 
-`data/manifest.csv`, one row per original (non-augmented) image:
+`data/processed/manifest.csv`, one row per original (non-augmented) image:
 
 | path | species | source | group (optional) |
 |---|---|---|---|
@@ -43,10 +43,10 @@ python -m ayurleaf.text_prototypes --descriptions data/descriptions.json --out a
 
 ```bash
 # Main model, grouped stratified split
-python -m ayurleaf.train --manifest data/manifest.csv --out-dir runs/full
+python -m ayurleaf.train --manifest data/processed/manifest.csv --out-dir runs/full
 
 # Leave-one-dataset-out (headline generalisation result)
-bash scripts/run_lodo.sh data/manifest.csv
+bash scripts/run_lodo.sh data/processed/manifest.csv
 
 # Open-set: hold some species out completely
 python -m ayurleaf.train --unknown-species "Mikania micrantha" "Andrographis paniculata" --out-dir runs/openset

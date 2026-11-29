@@ -1,14 +1,17 @@
 """Manifest loading, leakage-safe splits, datasets and transforms."""
 from __future__ import annotations
 
+import logging
 from collections import Counter
 
 import pandas as pd
 import torch
-from PIL import Image
+from PIL import Image, ImageOps
 from sklearn.model_selection import StratifiedGroupKFold
 from torch.utils.data import Dataset, WeightedRandomSampler
 from torchvision import transforms as T
+
+log = logging.getLogger(__name__)
 
 REQUIRED_COLUMNS = {"path", "species", "source"}
 
@@ -17,8 +20,9 @@ def load_manifest(path: str) -> pd.DataFrame:
     """Load the merged-dataset manifest.
 
     Required columns: path, species (scientific name), source (dataset name).
-    Optional column: group — images sharing a group (same leaf,
-    near-duplicates) are always kept in the same split to prevent leakage.
+    Optional columns: group — images sharing a group (same leaf,
+    near-duplicates) are always kept in the same split to prevent leakage;
+    role — "class" or "unknown_test" (defaults to "class").
     """
     df = pd.read_csv(path)
     missing = REQUIRED_COLUMNS - set(df.columns)
@@ -28,6 +32,8 @@ def load_manifest(path: str) -> pd.DataFrame:
     df["source"] = df["source"].astype(str).str.strip()
     if "group" not in df.columns:
         df["group"] = df["path"]
+    if "role" not in df.columns:
+        df["role"] = "class"
     return df
 
 
@@ -42,19 +48,32 @@ def _group_split(df: pd.DataFrame, frac: float, seed: int) -> tuple[pd.DataFrame
 def make_splits(df: pd.DataFrame, cfg) -> dict[str, pd.DataFrame]:
     """Build train/val/test/unknown splits.
 
-    - unknown: species listed in cfg.unknown_species, never seen in training (open-set test).
+    - unknown: species listed in cfg.unknown_species, plus every row with
+      role == "unknown_test"; never seen in training (open-set test).
     - holdout_source set  -> test = that whole dataset (leave-one-dataset-out).
-    - holdout_source None -> grouped stratified random split.
+      Pool images that share a group with any held-out image are removed (they are
+      near-duplicates of test images in another dataset) and returned as "dropped".
+    - holdout_source None -> grouped stratified random split ("dropped" is empty).
     """
-    unknown = df[df["species"].isin(cfg.unknown_species)].reset_index(drop=True)
-    known = df[~df["species"].isin(cfg.unknown_species)]
+    is_unknown = df["species"].isin(cfg.unknown_species)
+    if "role" in df.columns:
+        is_unknown |= df["role"].eq("unknown_test")
+    unknown = df[is_unknown].reset_index(drop=True)
+    known = df[~is_unknown]
+    dropped = known.iloc[0:0]
 
     if cfg.holdout_source:
         if cfg.holdout_source not in set(known["source"]):
             raise ValueError(f"holdout_source '{cfg.holdout_source}' not found in manifest")
+        held = known[known["source"] == cfg.holdout_source]
         pool = known[known["source"] != cfg.holdout_source]
-        test = known[known["source"] == cfg.holdout_source]
-        test = test[test["species"].isin(set(pool["species"]))].reset_index(drop=True)
+        leaks = pool["group"].isin(set(held["group"]))
+        dropped = pool[leaks].reset_index(drop=True)
+        pool = pool[~leaks]
+        if len(dropped):
+            log.info("LODO %s: dropped %d pool images that share a group with the test source",
+                     cfg.holdout_source, len(dropped))
+        test = held[held["species"].isin(set(pool["species"]))].reset_index(drop=True)
         train, val = _group_split(pool.reset_index(drop=True), cfg.val_frac, cfg.seed)
     else:
         trainval, test = _group_split(known.reset_index(drop=True), cfg.test_frac, cfg.seed)
@@ -64,7 +83,7 @@ def make_splits(df: pd.DataFrame, cfg) -> dict[str, pd.DataFrame]:
     seen = set(train["species"])
     val = val[val["species"].isin(seen)].reset_index(drop=True)
     test = test[test["species"].isin(seen)].reset_index(drop=True)
-    return {"train": train, "val": val, "test": test, "unknown": unknown}
+    return {"train": train, "val": val, "test": test, "unknown": unknown, "dropped": dropped}
 
 
 class LeafDataset(Dataset):
@@ -80,7 +99,10 @@ class LeafDataset(Dataset):
         return len(self.paths)
 
     def __getitem__(self, i: int):
-        img = Image.open(self.paths[i]).convert("RGB")
+        with Image.open(self.paths[i]) as im:
+            # honour the EXIF orientation tag (set on ~half of BDMedicinalPlant photos), the
+            # same way build_manifest does before hashing
+            img = ImageOps.exif_transpose(im).convert("RGB")
         return self.transform(img), self.labels[i], self.sources[i]
 
 

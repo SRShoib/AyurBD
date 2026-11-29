@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Leave-one-dataset-out: train on all sources except one, test on the unseen one.
-# Usage: bash scripts/run_lodo.sh data/manifest.csv
+# Usage: bash scripts/run_lodo.sh data/processed/manifest.csv
 set -euo pipefail
-MANIFEST=${1:-data/manifest.csv}
+MANIFEST=${1:-data/processed/manifest.csv}
 
 python - "$MANIFEST" <<'PY' > /tmp/ayurleaf_sources.txt
 import sys, pandas as pd
