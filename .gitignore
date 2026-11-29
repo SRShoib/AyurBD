@@ -9,8 +9,12 @@ CLAUDE.md
 PROMPTS.md
 
 # Data and outputs
+# data/ is not in git, except the two hand-curated label files committed on purpose
 data/raw/
 data/processed/
+data/*
+!data/label_map.csv
+!data/powo_check.csv
 runs/
 artifacts/*.pt
 artifacts/chroma/

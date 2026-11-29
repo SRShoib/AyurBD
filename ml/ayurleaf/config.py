@@ -9,7 +9,7 @@ from pathlib import Path
 @dataclass
 class Config:
     # Data
-    manifest: str = "data/manifest.csv"          # columns: path, species, source[, group]
+    manifest: str = "data/processed/manifest.csv"  # path, species, source[, group, role]
     prototypes: str = "artifacts/text_prototypes.pt"
     out_dir: str = "runs/exp"
     holdout_source: str | None = None            # leave-one-dataset-out: name of the unseen source

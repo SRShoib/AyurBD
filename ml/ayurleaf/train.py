@@ -2,7 +2,7 @@
 
 Examples
   # Standard grouped split
-  python -m ayurleaf.train --manifest data/manifest.csv --out-dir runs/full
+  python -m ayurleaf.train --manifest data/processed/manifest.csv --out-dir runs/full
 
   # Leave-one-dataset-out (unseen BD7Species at test time)
   python -m ayurleaf.train --holdout-source BD7Species --out-dir runs/lodo_bd7

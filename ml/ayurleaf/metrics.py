@@ -28,12 +28,29 @@ def collect(model, loader, device, amp: bool = True) -> dict[str, np.ndarray]:
 
 
 def closed_set(res: dict, class_names: list[str]) -> dict:
+    """Accuracy, F1 and confusion matrix.
+
+    ``macro_f1`` averages over the classes present in ``y`` only: a leave-one-dataset-out test
+    set covers a few of the training classes, and absent classes would otherwise count as
+    F1 = 0. ``macro_f1_all_classes`` (over every training class) is kept for reference. Wrong
+    predictions into absent classes still lower the recall of the present classes.
+    """
     y, p = res["y"], res["pred"]
     labels = list(range(len(class_names)))
+    present = sorted(int(c) for c in np.unique(y))
+    if not present:
+        nan = float("nan")
+        return {"n": 0, "accuracy": nan, "macro_f1": nan, "macro_f1_all_classes": nan,
+                "classes_present": [], "weighted_f1": nan, "report": {},
+                "confusion_matrix": []}
     return {
         "n": int(len(y)),
         "accuracy": float(accuracy_score(y, p)),
-        "macro_f1": float(f1_score(y, p, average="macro", labels=labels, zero_division=0)),
+        "macro_f1": float(f1_score(y, p, average="macro", labels=present, zero_division=0)),
+        "macro_f1_all_classes": float(
+            f1_score(y, p, average="macro", labels=labels, zero_division=0)
+        ),
+        "classes_present": [class_names[c] for c in present],
         "weighted_f1": float(f1_score(y, p, average="weighted", labels=labels, zero_division=0)),
         "report": classification_report(y, p, labels=labels, target_names=class_names,
                                         output_dict=True, zero_division=0),
