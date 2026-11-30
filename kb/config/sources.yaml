@@ -1,0 +1,24 @@
+# Knowledge-base paths and sources. All paths are relative to the repository root.
+raw_dir: data/raw/kb
+processed_dir: data/processed/kb
+reports_dir: kb/reports
+registry: kb/registry/ids.csv
+label_map: data/label_map.csv
+classes: ml/configs/classes.yaml
+
+# kind: pdf | csv | json | docx.  `page_offset` (pdf only): printed page = 1-based PDF page + offset;
+# null means "detect from the page header/footer numbers" (filled in by kb/extract/pdf_text.py).
+sources:
+  BD_TG:               {file: treatment-guideline-for-ayurvedic-medicine_compress.pdf, kind: pdf, page_offset: 1}
+  # BD_EDL: excluded 2026-11-29 (user decision). essential-drug-list-of-ayurvedic-medicine-for-hospital_compress.pdf
+  # is Nepal's list ("Published by Department of Ayurveda in collaboration with WHO. Published in Nepal",
+  # p. 9), not DGHS Bangladesh. The id stays reserved for the real DGHS list.
+  APB_BD_V4:           {file: apb_bd_vol4.pdf, kind: pdf, page_offset: null}
+  APB_BD_V5:           {file: apb_bd_vol5.pdf, kind: pdf, page_offset: null}
+  MPBD:                {file: mpbd/mpbd_plants.csv, kind: csv}
+  KOSHA:               {file: Bhaishajya-Kalpana-Kosha.json, kind: json}
+  GRAYU:               {file: grayu/grayu_supplementary.docx, kind: docx}
+  AYUSH_STG_2017:      {file: ayush_stg_2017.pdf, kind: pdf, page_offset: null}
+  AYUSH_STG_metabolic: {file: STG_Metabolic_Disorders_Ayurveda.pdf, kind: pdf, page_offset: null}
+  AYUSH_STG_dermatological: {file: STG_Dermatological_Disorders_Ayurveda.pdf, kind: pdf, page_offset: null}
+  AFI:                 {file: afi_part2_list.pdf, kind: pdf, page_offset: 0}  # no printed numbers: cite the PDF page

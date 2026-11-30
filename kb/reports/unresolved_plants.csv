@@ -1,0 +1,969 @@
+source,formulation_id,ingredient,reason
+BD_TG,F0360,Jostimodhu (Glycirrhiza glabra),unresolved
+BD_TG,F0365,Shankha,unresolved
+BD_TG,F0372,Kukurmutha(Celsia coromandeliana),unresolved
+BD_TG,F0378,Yavani (Trachyspermum ammi/roxburghianum),unresolved
+BD_TG,F0380,Ada (Zingiber Officinalae)+ rock salt,unresolved
+BD_TG,F0381,Pudina leaf+jira fruit,unresolved
+BD_TG,F0388,Kutaja(Holarrhena antidyesenterica),unresolved
+BD_TG,F0392,Thankuni (Centella asiatica),unresolved
+BD_TG,F0393,Bichi kala (Musa sapientum),unresolved
+BD_TG,F0401,Green coconut/Dab,unresolved
+BD_TG,F0404,Jayaphal (Myristica fragrans),unresolved
+BD_TG,F0405,Jira (Cumimum cyminum),ambiguous
+BD_TG,F0416,Sona pata (Cassia augustifolia) sena leaves,unresolved
+BD_TG,F0417,Isapgul (Palantago ovata),unresolved
+BD_TG,F0419,Erando (Ricimus commumis),unresolved
+BD_TG,F0423,Ovaya (Terminalia Chebula),unresolved
+BD_TG,F0425,Amalaki (Phylanthus emblica),unresolved
+BD_TG,F0427,Haritaki,ambiguous
+BD_TG,F0427,Sesame seeds+jaggery,unresolved
+BD_TG,F0437,Nutmag (Myristica fragrans),unresolved
+BD_TG,F0444,Nimba (Azadirachta indica),unresolved
+BD_TG,F0446,Palash (Butea Monosperma),unresolved
+BD_TG,F0447,Vayet/ghetu (Clarodendrum infortunatum),unresolved
+BD_TG,F0448,Nata karanja (caesalpinia bonduc),unresolved
+BD_TG,F0449,Teuri (operculina turpethum),unresolved
+BD_TG,F0454,Sunthi (Zingiber afficinale),unresolved
+BD_TG,F0455,Amalaki(Phylamthus emblica),unresolved
+BD_TG,F0457,Jamani / Jira (Cumimum cymimun),unresolved
+BD_TG,F0458,Haritaki,ambiguous
+BD_TG,F0458,Lemon,ambiguous
+BD_TG,F0458,Sandab Laban,unresolved
+BD_TG,F0468,Arhar (Cajanus Cajan)- leaf+mula (Rephanus sativus) juice,unresolved
+BD_TG,F0470,Asamlata (micasi cordata) leaf,ambiguous
+BD_TG,F0470,Neem leaf,unresolved
+BD_TG,F0471,Pitraj (Aphanomixis polystachya),ambiguous
+BD_TG,F0481,Punanarnav(Boerhaavia biffusa),unresolved
+BD_TG,F0490,Amloky (Phyllanphus emblica),unresolved
+BD_TG,F0495,Eucalyptus Vapour,unresolved
+BD_TG,F0500,Labongo (Ocimum americamum),unresolved
+BD_TG,F0501,Termaric,unresolved
+BD_TG,F0502,"Ginger, Long pepper, Black pepper",unresolved
+BD_TG,F0503,Nisinga (Vites negundo),unresolved
+BD_TG,F0510,Termeric,unresolved
+BD_TG,F0515,Camphar,unresolved
+BD_TG,F0515,Himgu,unresolved
+BD_TG,F0515,Musk,unresolved
+BD_TG,F0521,Drakha (dry graps) +pepper+tearmaric+black pepper,unresolved
+BD_TG,F0522,Horitoki,unresolved
+BD_TG,F0522,Pippal+amloki,unresolved
+BD_TG,F0530,Drun puspi (Lecas aspera),unresolved
+BD_TG,F0531,Kalkasunda (Cassia sophera),unresolved
+BD_TG,F0532,Kantikari (solamum xanthocarpum),ambiguous
+BD_TG,F0534,Fry 4-5 Tsf termaric churna+1tsf butter +a little jaggery or sugar,unresolved
+BD_TG,F0536,Haritoky+rock salt+ ginger+ jaggery,unresolved
+BD_TG,F0556,Radhuni (Pimpinella anisum),unresolved
+BD_TG,F0570,Silajatu (Asphalt),unresolved
+BD_TG,F0579,Silajit (Rock exudation- bitumin),unresolved
+BD_TG,F0581,Marigold,unresolved
+BD_TG,F0595,Dry panifal,unresolved
+BD_TG,F0596,Amoloki+ginger+black Pepper,unresolved
+BD_TG,F0603,Lau (Lagenaria siceraria),unresolved
+BD_TG,F0610,Bangee & cucumber seed,unresolved
+BD_TG,F0612,Hen's egg,unresolved
+BD_TG,F0623,Pulp of mango seed.,unresolved
+BD_TG,F0624,Bangshalochan (Banbusa bambos),unresolved
+BD_TG,F0629,Neem (Azadiracta Indica),unresolved
+BD_TG,F0630,Guda-Mara (Gymnnema sylvestrae),unresolved
+BD_TG,F0630,saptaran ga good,unresolved
+BD_TG,F0631,Methi (Trigonella foenum- Graecum),ambiguous
+BD_TG,F0633,Silajatu (Asphalt) - gum 125 mg,unresolved
+BD_TG,F0640,Ananta Mul/Shariba (Hemidesmus Indcus),unresolved
+BD_TG,F0642,Kalizira,unresolved
+BD_TG,F0642,Neem pata,unresolved
+BD_TG,F0643,Purified sulphur,unresolved
+BD_TG,F0653,Akand (Calotropis gigantesa),unresolved
+BD_TG,F0654,Kalizira,unresolved
+BD_TG,F0654,Neem pata,unresolved
+BD_TG,F0654,Tulshi pata,unresolved
+BD_TG,F0655,Sulphur (Purified),unresolved
+BD_TG,F0655,vaselin / bee's wax,unresolved
+BD_TG,F0656,mostured oil,unresolved
+BD_TG,F0656,purified sulphur,unresolved
+BD_TG,F0663,Neem (Azadarecta indica),unresolved
+BD_TG,F0665,Durba ghas,unresolved
+BD_TG,F0665,Neem pata,unresolved
+BD_TG,F0665,Tulsi pata,unresolved
+BD_TG,F0668,Coper sulphet (After purified),unresolved
+BD_TG,F0669,turified sulphur,unresolved
+BD_TG,F0670,Gurici,unresolved
+BD_TG,F0670,haridra,unresolved
+BD_TG,F0670,khoer,unresolved
+BD_TG,F0679,Haridra (Cuercuma longa),unresolved
+BD_TG,F0680,Shimul (Bombax ceiba) Kanta,unresolved
+BD_TG,F0681,Ghritokuamri (Aloe berbadensis),unresolved
+BD_TG,F0682,Halud/Masur dal,unresolved
+BD_TG,F0682,Swet sharisha,unresolved
+BD_TG,F0685,Lemon,ambiguous
+BD_TG,F0692,Shomraj (Vernonia anthelminthca),unresolved
+BD_TG,F0694,Grurchi,unresolved
+BD_TG,F0694,Haridra,unresolved
+BD_TG,F0694,Khoer,unresolved
+BD_TG,F0695,Kasondi seed,unresolved
+BD_TG,F0695,radish+sulpher (Purified),unresolved
+BD_TG,F0696,Chakundi (Cassia tora)- seed+kandur (coccinia indica),unresolved
+BD_TG,F0709,apang bhasma,unresolved
+BD_TG,F0709,manshila,unresolved
+BD_TG,F0709,sandal wood,unresolved
+BD_TG,F0710,Neem leaf,unresolved
+BD_TG,F0712,Bohera (Terminelia Belerica),unresolved
+BD_TG,F0713,"Purified Harital, Kuch & Raktachitamul",unresolved
+BD_TG,F0720,Swetchandan (Samtalum album),unresolved
+BD_TG,F0722,Neem (Azadirecta indica),unresolved
+BD_TG,F0724,Gairika,unresolved
+BD_TG,F0731,Dry Amloki,unresolved
+BD_TG,F0731,Honey,unresolved
+BD_TG,F0732,Supari (Areca catechu),unresolved
+BD_TG,F0735,Gerumati(Bole rubra)+fitkiri(Alum),unresolved
+BD_TG,F0744,Chobchini(Smilax china),unresolved
+BD_TG,F0747,Akanda (Calotropis gigatea),unresolved
+BD_TG,F0751,Apamarga,unresolved
+BD_TG,F0752,"neem leaf, bark",unresolved
+BD_TG,F0752,pomegranate tree bark,unresolved
+BD_TG,F0762,"Palas Leaves, Babul tree/banyan tree-bark, Hena plant-seeds, mango tree,fitkiri(Alum)",unresolved
+BD_TG,F0763,Shatamuli (Asparagus racimosus),unresolved
+BD_TG,F0764,Bhuiamla (Phyllenthus niruri),ambiguous
+BD_TG,F0765,Eggshell,unresolved
+BD_TG,F0767,Dumur(ficus hispida),ambiguous
+BD_TG,F0768,Koetbel leaf,unresolved
+BD_TG,F0768,Shatamuli+kumari,unresolved
+BD_TG,F0780,Katanote (Amaronthus spinosus),unresolved
+BD_TG,F0782,Cotton plant root bark,unresolved
+BD_TG,F0784,Ruta graveolens,unresolved
+BD_TG,F0794,Jayphal/Nutmeg (Myristica fragrans),unresolved
+BD_TG,F0796,Gandhavaduli+ kalijira,unresolved
+BD_TG,F0796,Methi (Trigonella foenum graecum)-beej,ambiguous
+BD_TG,F0797,Note: for increasing brest milk secretion Kalijira,unresolved
+BD_TG,F0806,Banarlathi (Cassia fistula),unresolved
+BD_TG,F0812,Brahmi(Bacopa monniera),unresolved
+BD_TG,F0814,Golap(Rosadamascenes),unresolved
+BD_TG,F0815,Jatamangshi(Nardostachys jatamansi),unresolved
+BD_TG,F0821,Aswagendha (Withania somnifora),unresolved
+BD_TG,F0822,Kacha supari (Areca catechu),unresolved
+BD_TG,F0823,Erondo (Ricinus connunis),unresolved
+BD_TG,F0825,Shathi (curcuma zoederia)- Tuber,unresolved
+BD_TG,F0834,Sarpagandha(Rauwolfia serpentina),ambiguous
+BD_TG,F0835,Brahmi,unresolved
+BD_TG,F0837,Jayphal (myristica fragrans - Seed,unresolved
+BD_TG,F0837,Satamuli (Asparagus racemosus),unresolved
+BD_TG,F0839,Bhui kusmanda- beej,unresolved
+BD_TG,F0839,Sushni shakh - whole plant,unresolved
+BD_TG,F0846,Guggulu (Commiphora Mukul)-Gum,unresolved
+BD_TG,F0846,Silajatu,unresolved
+BD_TG,F0851,Karpur Oil,unresolved
+BD_TG,F0851,Olive oil,unresolved
+BD_TG,F0854,Punornoba (Boerhaavia diffusa),unresolved
+BD_TG,F0856,Akand (Calotropis gigantea),unresolved
+BD_TG,F0870,Butter/ milk,unresolved
+BD_TG,F0870,Curds,unresolved
+BD_TG,F0870,mustard oil,unresolved
+BD_TG,F0871,Agor (Aquilaria malacensis/ agallocha),unresolved
+BD_TG,F0872,Clove/Long /Mustard Oil,unresolved
+BD_TG,F0873,Castor oil,unresolved
+BD_TG,F0873,Cow's Urine,unresolved
+BD_TG,F0885,Brahami (Bacopa moniera),unresolved
+BD_TG,F0886,Sotomuli (Asparagus racemosus),unresolved
+BD_TG,F0889,Vringoraj (Webeliacal endulacea),unresolved
+BD_TG,F0890,Golap (Rosa damascena),unresolved
+BD_TG,F0891,Khejur (Phoenix sytvestris),ambiguous
+BD_TG,F0892,Labanga / Clove (Eugenia caryophyllus),unresolved
+BD_TG,F0902,Ajamada,unresolved
+BD_TG,F0902,Termeric,unresolved
+BD_TG,F0903,Agor (Aquilaria agallocha),unresolved
+BD_TG,F0905,Castor Oil 50 gm,unresolved
+BD_TG,F0905,Guggulu (Purified) -50 gm,unresolved
+BD_TG,F0905,Sulphur (Purified) -50 gm,unresolved
+BD_TG,F0905,Triphala 150 gm,unresolved
+BD_TG,F0916,Horitoki / Triphola,unresolved
+KOSHA,F0003,Sitopala (Rock Sugar),unresolved
+KOSHA,F0003,Tvak (Cinnamomum zeylanicum),unresolved
+KOSHA,F0003,Vamshalochana (Bamboo manna),unresolved
+KOSHA,F0004,Ajamoda,unresolved
+KOSHA,F0004,Krishna Jeeraka,unresolved
+KOSHA,F0004,Pippali,unresolved
+KOSHA,F0004,Saindhava Lavana,unresolved
+KOSHA,F0004,Shuddha Hingu,unresolved
+KOSHA,F0004,Shunthi,unresolved
+KOSHA,F0004,Shveta Jeeraka,unresolved
+KOSHA,F0004,Trikatu,unresolved
+KOSHA,F0005,Ela,unresolved
+KOSHA,F0005,Lavanga,unresolved
+KOSHA,F0005,Musta,unresolved
+KOSHA,F0005,Sharkara,unresolved
+KOSHA,F0005,Tejapatra,unresolved
+KOSHA,F0005,Trikatu,unresolved
+KOSHA,F0005,Triphala,unresolved
+KOSHA,F0005,Trivrit,unresolved
+KOSHA,F0005,Vida Lavana,unresolved
+KOSHA,F0005,Vidanga,unresolved
+KOSHA,F0006,Ativisha,unresolved
+KOSHA,F0006,Chavya,unresolved
+KOSHA,F0006,Danti,unresolved
+KOSHA,F0006,Devadaru,unresolved
+KOSHA,F0006,Dhanyaka,unresolved
+KOSHA,F0006,Ela,unresolved
+KOSHA,F0006,Gaja Pippali,unresolved
+KOSHA,F0006,Guduchi,unresolved
+KOSHA,F0006,Guggulu,unresolved
+KOSHA,F0006,Haridra,unresolved
+KOSHA,F0006,Loha Bhasma,unresolved
+KOSHA,F0006,Makshika Bhasma,unresolved
+KOSHA,F0006,Musta,unresolved
+KOSHA,F0006,Pippalimoola,unresolved
+KOSHA,F0006,Saindhava Lavana,unresolved
+KOSHA,F0006,Sarjikshara,unresolved
+KOSHA,F0006,Sauvarchala Lavana,unresolved
+KOSHA,F0006,Shilajatu,unresolved
+KOSHA,F0006,Sita,unresolved
+KOSHA,F0006,Tejapatra,unresolved
+KOSHA,F0006,Trikatu,unresolved
+KOSHA,F0006,Triphala,unresolved
+KOSHA,F0006,Trivrit,unresolved
+KOSHA,F0006,Tvak,unresolved
+KOSHA,F0006,Vamshalochana,unresolved
+KOSHA,F0006,Vida Lavana,unresolved
+KOSHA,F0006,Vidanga,unresolved
+KOSHA,F0006,Yavakshara,unresolved
+KOSHA,F0007,Abhraka Bhasma,unresolved
+KOSHA,F0007,Chitrakamoola,unresolved
+KOSHA,F0007,Kutaki,unresolved
+KOSHA,F0007,Loha Bhasma,unresolved
+KOSHA,F0007,Shuddha Gandhaka,unresolved
+KOSHA,F0007,Shuddha Guggulu,unresolved
+KOSHA,F0007,Shuddha Parada,unresolved
+KOSHA,F0007,Shuddha Shilajatu,unresolved
+KOSHA,F0007,Tamra Bhasma,unresolved
+KOSHA,F0007,Triphala,unresolved
+KOSHA,F0008,Amalaki,unresolved
+KOSHA,F0008,Bibhitaki,unresolved
+KOSHA,F0008,Guduchi,unresolved
+KOSHA,F0008,Haritaki,ambiguous
+KOSHA,F0008,Pippali,unresolved
+KOSHA,F0008,Shunthi,unresolved
+KOSHA,F0008,Triphala,unresolved
+KOSHA,F0008,Vidanga,unresolved
+KOSHA,F0009,Amalaki,unresolved
+KOSHA,F0009,Bibhitaki,unresolved
+KOSHA,F0009,Haritaki,ambiguous
+KOSHA,F0009,Pippali,unresolved
+KOSHA,F0009,Shuddha Guggulu,unresolved
+KOSHA,F0009,Triphala,unresolved
+KOSHA,F0010,Ghrita,unresolved
+KOSHA,F0010,Triphala,unresolved
+KOSHA,F0011,Brahmi,unresolved
+KOSHA,F0011,Ghrita,unresolved
+KOSHA,F0011,Kushtha,unresolved
+KOSHA,F0011,Shankhpushpi,unresolved
+KOSHA,F0012,Bala,ambiguous
+KOSHA,F0012,Kushtha,unresolved
+KOSHA,F0012,Madhuka,unresolved
+KOSHA,F0012,Manjistha,unresolved
+KOSHA,F0012,Meda,ambiguous
+KOSHA,F0012,Sharkara,unresolved
+KOSHA,F0012,Triphala,unresolved
+KOSHA,F0013,Bala,ambiguous
+KOSHA,F0013,Bilva,unresolved
+KOSHA,F0013,Dashamoola,unresolved
+KOSHA,F0013,Shatavari,unresolved
+KOSHA,F0014,Devadaru,unresolved
+KOSHA,F0014,Musta,unresolved
+KOSHA,F0014,Shatavari,unresolved
+KOSHA,F0014,Tvak,unresolved
+KOSHA,F0014,goat's milk,unresolved
+KOSHA,F0015,Dashamoola (ten roots),unresolved
+KOSHA,F0015,Draksha,unresolved
+KOSHA,F0015,Guduchi,unresolved
+KOSHA,F0015,Pushkarmool,unresolved
+KOSHA,F0016,Dhataki flowers,unresolved
+KOSHA,F0016,Draksha (grapes),unresolved
+KOSHA,F0016,Madhuka flowers,unresolved
+KOSHA,F0017,Amalaki,unresolved
+KOSHA,F0017,Bibhitaki,unresolved
+KOSHA,F0017,Dhataki,unresolved
+KOSHA,F0017,Haritaki,ambiguous
+KOSHA,F0017,Musta,unresolved
+KOSHA,F0017,Shunthi,unresolved
+KOSHA,F0017,Triphala,unresolved
+KOSHA,F0017,Utpala,unresolved
+KOSHA,F0018,Amalaki,unresolved
+KOSHA,F0018,Ashtavarga,unresolved
+KOSHA,F0018,Dashamoola,unresolved
+KOSHA,F0019,Dashamoola,unresolved
+KOSHA,F0019,Guda (jaggery),unresolved
+KOSHA,F0019,Haritaki,ambiguous
+KOSHA,F0019,Pippali,unresolved
+KOSHA,F0019,Yava,unresolved
+KOSHA,F0020,Guduchi,unresolved
+KOSHA,F0020,Kushtha,unresolved
+KOSHA,F0020,Kutaja,unresolved
+KOSHA,F0020,Manjistha,unresolved
+KOSHA,F0020,Musta,unresolved
+KOSHA,F0020,Nimba,unresolved
+KOSHA,F0020,Triphala,unresolved
+KOSHA,F0021,Bala,ambiguous
+KOSHA,F0021,Eranda,unresolved
+KOSHA,F0021,Guduchi,unresolved
+KOSHA,F0021,Shunthi,unresolved
+KOSHA,F0022,Godanti (Gypsum),unresolved
+KOSHA,F0023,Pravala (Coral),unresolved
+KOSHA,F0024,Yashada (Zinc),unresolved
+KOSHA,F0026,Swarna (Gold),unresolved
+KOSHA,F0027,Amalaki,unresolved
+KOSHA,F0027,Bibhitaki,unresolved
+KOSHA,F0027,Danti,unresolved
+KOSHA,F0027,Ghrita,unresolved
+KOSHA,F0027,Guduchi,unresolved
+KOSHA,F0027,Haritaki,ambiguous
+KOSHA,F0027,Pippali,unresolved
+KOSHA,F0027,Shuddha Guggulu,unresolved
+KOSHA,F0027,Shunthi,unresolved
+KOSHA,F0027,Triphala,unresolved
+KOSHA,F0027,Trivrit,unresolved
+KOSHA,F0027,Vidanga,unresolved
+KOSHA,F0028,Ajamoda,unresolved
+KOSHA,F0028,Chavya,unresolved
+KOSHA,F0028,Dhanyaka,unresolved
+KOSHA,F0028,Ela,unresolved
+KOSHA,F0028,Gokshura,unresolved
+KOSHA,F0028,Jeeraka,unresolved
+KOSHA,F0028,Karavi,unresolved
+KOSHA,F0028,Kushtha,unresolved
+KOSHA,F0028,Musta,unresolved
+KOSHA,F0028,Patra,unresolved
+KOSHA,F0028,Pippalimoola,unresolved
+KOSHA,F0028,Saindhava Lavana,unresolved
+KOSHA,F0028,Shuddha Guggulu,unresolved
+KOSHA,F0028,Suradaru,unresolved
+KOSHA,F0028,Taleesapatra,unresolved
+KOSHA,F0028,Trikatu,unresolved
+KOSHA,F0028,Triphala,unresolved
+KOSHA,F0028,Tvak,unresolved
+KOSHA,F0028,Vidanga,unresolved
+KOSHA,F0028,Yavani,unresolved
+KOSHA,F0029,Eranda Taila (Castor Oil),unresolved
+KOSHA,F0029,Shuddha Gandhaka,unresolved
+KOSHA,F0029,Shuddha Guggulu,unresolved
+KOSHA,F0029,Triphala,unresolved
+KOSHA,F0030,Amalaki,unresolved
+KOSHA,F0030,Bibhitaki,unresolved
+KOSHA,F0030,Gokshura,unresolved
+KOSHA,F0030,Haritaki,ambiguous
+KOSHA,F0030,Musta,unresolved
+KOSHA,F0030,Pippali,unresolved
+KOSHA,F0030,Shuddha Guggulu,unresolved
+KOSHA,F0030,Shunthi,unresolved
+KOSHA,F0030,Trikatu,unresolved
+KOSHA,F0030,Triphala,unresolved
+KOSHA,F0031,Guggulu,unresolved
+KOSHA,F0031,Kanchanara,unresolved
+KOSHA,F0031,Trikatu,unresolved
+KOSHA,F0031,Triphala,unresolved
+KOSHA,F0032,Draksha (Grapes),unresolved
+KOSHA,F0032,Haritaki,ambiguous
+KOSHA,F0032,Madhuka,unresolved
+KOSHA,F0032,Vidanga,unresolved
+KOSHA,F0033,Dashamoola,unresolved
+KOSHA,F0033,Guduchi,unresolved
+KOSHA,F0033,Jeeraka,unresolved
+KOSHA,F0033,Musta,unresolved
+KOSHA,F0033,Parpataka,unresolved
+KOSHA,F0033,Pippali,unresolved
+KOSHA,F0033,Saptaparna,unresolved
+KOSHA,F0033,Shunthi,unresolved
+KOSHA,F0034,Dhataki flowers,unresolved
+KOSHA,F0034,Draksha (Grapes),unresolved
+KOSHA,F0034,Kutaja bark,unresolved
+KOSHA,F0034,Madhuka,unresolved
+KOSHA,F0035,Brahmi,unresolved
+KOSHA,F0035,Haritaki,ambiguous
+KOSHA,F0035,Shatavari,unresolved
+KOSHA,F0035,Shunthi,unresolved
+KOSHA,F0035,Vidari,unresolved
+KOSHA,F0036,Dhanyaka,unresolved
+KOSHA,F0036,Haritaki,ambiguous
+KOSHA,F0036,Kumari juice,unresolved
+KOSHA,F0036,Loha Bhasma,unresolved
+KOSHA,F0036,Trikatu,unresolved
+KOSHA,F0036,Triphala,unresolved
+KOSHA,F0037,Ghrita,unresolved
+KOSHA,F0037,Madhu,unresolved
+KOSHA,F0037,Pippali,unresolved
+KOSHA,F0037,Sharkara,unresolved
+KOSHA,F0037,Vasa (Adhatoda vasica) juice,unresolved
+KOSHA,F0038,Amalaki,unresolved
+KOSHA,F0038,Dashamoola,unresolved
+KOSHA,F0038,Guda (jaggery),unresolved
+KOSHA,F0038,Guduchi,unresolved
+KOSHA,F0038,Haritaki,ambiguous
+KOSHA,F0038,Trikatu,unresolved
+KOSHA,F0039,Guduchi,unresolved
+KOSHA,F0039,Katuki,unresolved
+KOSHA,F0039,Nimba,unresolved
+KOSHA,F0039,Patola,unresolved
+KOSHA,F0039,Saptaparna,unresolved
+KOSHA,F0039,Vasa,unresolved
+KOSHA,F0040,Manjistha,unresolved
+KOSHA,F0040,Triphala,unresolved
+KOSHA,F0040,Vidanga,unresolved
+KOSHA,F0041,Dadima (Pomegranate),unresolved
+KOSHA,F0041,Ela,unresolved
+KOSHA,F0041,Nagakesara,unresolved
+KOSHA,F0041,Patra,unresolved
+KOSHA,F0041,Trikatu,unresolved
+KOSHA,F0041,Tvak,unresolved
+KOSHA,F0041,Vamshalochana,unresolved
+KOSHA,F0042,Ela,unresolved
+KOSHA,F0042,Pippali,unresolved
+KOSHA,F0042,Sharkara,unresolved
+KOSHA,F0042,Shunthi,unresolved
+KOSHA,F0042,Talisapatra,unresolved
+KOSHA,F0042,Trikatu,unresolved
+KOSHA,F0042,Tvak,unresolved
+KOSHA,F0042,Vamshalochana,unresolved
+KOSHA,F0043,Draksha (Grapes),unresolved
+KOSHA,F0043,Ela,unresolved
+KOSHA,F0043,Kharjura (Dates),unresolved
+KOSHA,F0043,Madhu (Honey),unresolved
+KOSHA,F0043,Madhuka (Yashtimadhu),unresolved
+KOSHA,F0043,Patra,unresolved
+KOSHA,F0043,Pippali,unresolved
+KOSHA,F0043,Tvak,unresolved
+KOSHA,F0044,Bhimseni Karpoora,unresolved
+KOSHA,F0044,Javitri,unresolved
+KOSHA,F0044,Kankola,unresolved
+KOSHA,F0044,Khadira Sara,unresolved
+KOSHA,F0044,Supari,unresolved
+KOSHA,F0045,Bibhitaki,unresolved
+KOSHA,F0045,Khadira Sara,unresolved
+KOSHA,F0045,Lavanga (Clove),unresolved
+KOSHA,F0046,Ajamoda,unresolved
+KOSHA,F0046,Shuddha Gandhaka,unresolved
+KOSHA,F0046,Shuddha Parada,unresolved
+KOSHA,F0046,Vidanga,unresolved
+KOSHA,F0047,Ardraka,unresolved
+KOSHA,F0047,Dhattura juice,unresolved
+KOSHA,F0047,Pippalimoola,unresolved
+KOSHA,F0047,Shuddha Hingula,unresolved
+KOSHA,F0047,Tankana Bhasma,unresolved
+KOSHA,F0047,Trikatu,unresolved
+KOSHA,F0048,Abhraka Bhasma,unresolved
+KOSHA,F0048,Loha Bhasma,unresolved
+KOSHA,F0048,Mukta Bhasma,unresolved
+KOSHA,F0048,Naga Bhasma,unresolved
+KOSHA,F0048,Pravala Bhasma,unresolved
+KOSHA,F0048,Pravala Pishti,unresolved
+KOSHA,F0048,Raupya Bhasma,unresolved
+KOSHA,F0048,Swarna Bhasma,unresolved
+KOSHA,F0048,Vanga Bhasma,unresolved
+KOSHA,F0049,Bhringaraja juice,unresolved
+KOSHA,F0049,Eranda,unresolved
+KOSHA,F0049,Saindhava,unresolved
+KOSHA,F0049,Shatahva,unresolved
+KOSHA,F0049,Shunthi,unresolved
+KOSHA,F0049,goat's milk,unresolved
+KOSHA,F0050,Jati (Jasmine) leaves,unresolved
+KOSHA,F0050,Madhuka,unresolved
+KOSHA,F0050,Nimba (Neem) leaves,unresolved
+KOSHA,F0050,Patola leaves,unresolved
+KOSHA,F0051,Amalaki,unresolved
+KOSHA,F0051,Bibhitaki,unresolved
+KOSHA,F0051,Haritaki,ambiguous
+KOSHA,F0051,Loha Bhasma,unresolved
+KOSHA,F0051,Madhuka (Yashtimadhu),unresolved
+KOSHA,F0051,Triphala,unresolved
+KOSHA,F0052,Abhraka Bhasma,unresolved
+KOSHA,F0052,Bhringaraja juice,unresolved
+KOSHA,F0052,Raupya Bhasma,unresolved
+KOSHA,F0052,Shuddha Gandhaka,unresolved
+KOSHA,F0052,Shuddha Parada,unresolved
+KOSHA,F0052,Swarna Bhasma,unresolved
+KOSHA,F0052,Tamra Bhasma,unresolved
+KOSHA,F0052,Vanga Bhasma,unresolved
+KOSHA,F0053,Haritaki,ambiguous
+KOSHA,F0053,Loha Bhasma,unresolved
+KOSHA,F0053,Shuddha Gandhaka,unresolved
+KOSHA,F0053,Shuddha Parada,unresolved
+KOSHA,F0053,Trikatu,unresolved
+KOSHA,F0054,Gandhaka,unresolved
+KOSHA,F0054,Kupilu (Nux-vomica),unresolved
+KOSHA,F0054,Parada,unresolved
+KOSHA,F0054,Trikatu,unresolved
+KOSHA,F0055,Shuddha Gandhaka,unresolved
+KOSHA,F0055,Shuddha Jayapala Beeja,unresolved
+KOSHA,F0055,Shuddha Parada,unresolved
+KOSHA,F0055,Shuddha Tankana,unresolved
+KOSHA,F0055,Shunthi,unresolved
+KOSHA,F0056,Pippali,unresolved
+KOSHA,F0056,Shuddha Hingula,unresolved
+KOSHA,F0056,Shuddha Tankana,unresolved
+KOSHA,F0056,Shunthi,unresolved
+KOSHA,F0057,Lasuna,unresolved
+KOSHA,F0057,Saindhava Lavana,unresolved
+KOSHA,F0057,Shuddha Gandhaka,unresolved
+KOSHA,F0057,Shuddha Hingu,unresolved
+KOSHA,F0057,Shveta Jeeraka,unresolved
+KOSHA,F0057,Trikatu,unresolved
+KOSHA,F0058,Ajamoda,unresolved
+KOSHA,F0058,Audbhida Lavana,unresolved
+KOSHA,F0058,Chavya,unresolved
+KOSHA,F0058,Hingu,unresolved
+KOSHA,F0058,Panchalavana,unresolved
+KOSHA,F0058,Pippalimoola,unresolved
+KOSHA,F0058,Saindhava Lavana,unresolved
+KOSHA,F0058,Samudra Lavana,unresolved
+KOSHA,F0058,Sarjikshara,unresolved
+KOSHA,F0058,Sauvarchala Lavana,unresolved
+KOSHA,F0058,Trikatu,unresolved
+KOSHA,F0058,Vida Lavana,unresolved
+KOSHA,F0058,Yavakshara,unresolved
+KOSHA,F0059,Chincha Kshara,unresolved
+KOSHA,F0059,Hingu,unresolved
+KOSHA,F0059,Panchalavana,unresolved
+KOSHA,F0059,Shankha Bhasma,unresolved
+KOSHA,F0059,Trikatu,unresolved
+KOSHA,F0060,Dashamoola,unresolved
+KOSHA,F0061,Pashanabheda,unresolved
+KOSHA,F0061,Shigru,unresolved
+KOSHA,F0062,Draksha (Grapes),unresolved
+KOSHA,F0062,Lodhra,unresolved
+KOSHA,F0062,Madhuka (Licorice),unresolved
+KOSHA,F0062,Sariva,unresolved
+KOSHA,F0063,Chirabilva,unresolved
+KOSHA,F0063,Gandharvahasta (Eranda - Castor root),unresolved
+KOSHA,F0063,Shunthi,unresolved
+KOSHA,F0064,Danti,unresolved
+KOSHA,F0064,Trikatu,unresolved
+KOSHA,F0064,Triphala,unresolved
+KOSHA,F0064,Trivrit,unresolved
+KOSHA,F0064,Vidanga,unresolved
+KOSHA,F0064,salt (Panchalavana),unresolved
+KOSHA,F0065,Chavya,unresolved
+KOSHA,F0065,Pippali (Long Pepper),unresolved
+KOSHA,F0065,Pippalimoola (Root of Long Pepper),unresolved
+KOSHA,F0065,Shunthi (Dry Ginger),unresolved
+KOSHA,F0066,Ghrita,unresolved
+KOSHA,F0066,Kushmanda,unresolved
+KOSHA,F0066,Madhu,unresolved
+KOSHA,F0066,Pippali,unresolved
+KOSHA,F0067,Amalaki,unresolved
+KOSHA,F0067,Haritaki,ambiguous
+KOSHA,F0067,Shankhpushpi,unresolved
+KOSHA,F0068,Bilva (Bael) root,unresolved
+KOSHA,F0068,Ela,unresolved
+KOSHA,F0068,Jeeraka,unresolved
+KOSHA,F0068,Musta,unresolved
+KOSHA,F0068,Trikatu,unresolved
+KOSHA,F0069,Chukku (Shunthi),unresolved
+KOSHA,F0069,Kottam (Kushtha),unresolved
+KOSHA,F0069,Kushtha,unresolved
+KOSHA,F0069,Lasuna,unresolved
+KOSHA,F0069,Shigru,unresolved
+KOSHA,F0069,Shunthi,unresolved
+KOSHA,F0069,sesame oil,unresolved
+KOSHA,F0069,tamarind juice,unresolved
+KOSHA,F0070,Chandana,ambiguous
+KOSHA,F0070,Laksha,unresolved
+KOSHA,F0070,Madhuka,unresolved
+KOSHA,F0070,Manjistha,unresolved
+KOSHA,F0070,Sandalwood,unresolved
+KOSHA,F0071,Amalaki,unresolved
+KOSHA,F0071,Nili,unresolved
+KOSHA,F0072,Dashamoola,unresolved
+KOSHA,F0072,Eranda,unresolved
+KOSHA,F0072,Shatavari,unresolved
+KOSHA,F0073,Dadima (Pomegranate),unresolved
+KOSHA,F0073,Dhanyaka,unresolved
+KOSHA,F0073,Pomegranate,unresolved
+KOSHA,F0073,Trikatu,unresolved
+KOSHA,F0074,Abhraka (Mica),unresolved
+KOSHA,F0075,Shankha (Conch shell),unresolved
+KOSHA,F0076,Mandura (Iron rust),unresolved
+KOSHA,F0077,Brahmi,unresolved
+KOSHA,F0077,Manashila,unresolved
+KOSHA,F0077,Shuddha Gandhaka,unresolved
+KOSHA,F0077,Shuddha Haratala,unresolved
+KOSHA,F0077,Shuddha Parada,unresolved
+KOSHA,F0077,Tamra Bhasma,unresolved
+KOSHA,F0078,Abhraka Bhasma,unresolved
+KOSHA,F0078,Loha Bhasma,unresolved
+KOSHA,F0078,Shuddha Gandhaka,unresolved
+KOSHA,F0078,Shuddha Parada,unresolved
+KOSHA,F0078,Tamra Bhasma,unresolved
+KOSHA,F0078,Trikatu,unresolved
+KOSHA,F0078,Triphala,unresolved
+KOSHA,F0078,Vanga Bhasma,unresolved
+KOSHA,F0079,Loha Bhasma,unresolved
+KOSHA,F0079,Shuddha Haratala,unresolved
+KOSHA,F0079,Tamra Bhasma,unresolved
+KOSHA,F0079,Trikatu,unresolved
+KOSHA,F0079,Triphala,unresolved
+KOSHA,F0079,Vanga Bhasma,unresolved
+KOSHA,F0080,Loha Bhasma,unresolved
+KOSHA,F0080,Musta,unresolved
+KOSHA,F0080,Triphala,unresolved
+KOSHA,F0080,Vidanga,unresolved
+KOSHA,F0080,nine herbs: Trikatu,unresolved
+KOSHA,F0081,Devadaru,unresolved
+KOSHA,F0081,Mandura Bhasma,unresolved
+KOSHA,F0081,Pippali,unresolved
+KOSHA,F0081,Shunthi,unresolved
+KOSHA,F0081,Trikatu,unresolved
+KOSHA,F0081,Trivrit,unresolved
+KOSHA,F0081,Vidanga,unresolved
+KOSHA,F0082,Nagavalli (Betel leaf) juice,unresolved
+KOSHA,F0082,Shuddha Gairika (Red Ochre),unresolved
+KOSHA,F0082,Shunthi,unresolved
+KOSHA,F0083,Guduchi,unresolved
+KOSHA,F0083,Lodhra,unresolved
+KOSHA,F0083,Musta,unresolved
+KOSHA,F0083,Nyagrodha,unresolved
+KOSHA,F0083,Sariva (Anantamul),unresolved
+KOSHA,F0084,Gokshura,unresolved
+KOSHA,F0084,Guduchi,unresolved
+KOSHA,F0084,Kantakari,unresolved
+KOSHA,F0084,Vasa,unresolved
+KOSHA,F0085,Draksha,unresolved
+KOSHA,F0085,Ela,unresolved
+KOSHA,F0085,Nagakesara,unresolved
+KOSHA,F0085,Patra,unresolved
+KOSHA,F0085,Pippali,unresolved
+KOSHA,F0085,Tvak,unresolved
+KOSHA,F0086,Loha Bhasma,unresolved
+KOSHA,F0086,Musta,unresolved
+KOSHA,F0086,Trikatu,unresolved
+KOSHA,F0086,Triphala,unresolved
+KOSHA,F0086,Vidanga,unresolved
+KOSHA,F0087,Chavya,unresolved
+KOSHA,F0087,Haridra,unresolved
+KOSHA,F0087,Musta,unresolved
+KOSHA,F0087,Pippali,unresolved
+KOSHA,F0087,Triphala,unresolved
+KOSHA,F0087,Vidanga,unresolved
+KOSHA,F0088,Amalaki,unresolved
+KOSHA,F0088,Bhunimba (Kalmegh),unresolved
+KOSHA,F0088,Bibhitaki,unresolved
+KOSHA,F0088,Guduchi,unresolved
+KOSHA,F0088,Haridra,unresolved
+KOSHA,F0088,Haritaki,ambiguous
+KOSHA,F0088,Nimba,unresolved
+KOSHA,F0088,Pathya (Haritaki),unresolved
+KOSHA,F0088,Triphala,unresolved
+KOSHA,F0089,Bala,ambiguous
+KOSHA,F0089,Devadaru,unresolved
+KOSHA,F0089,Dhanvayasa,unresolved
+KOSHA,F0089,Eranda Moola,unresolved
+KOSHA,F0089,Guduchi,unresolved
+KOSHA,F0089,Shunthi,unresolved
+KOSHA,F0090,Guduchi,unresolved
+KOSHA,F0090,Guggulu,unresolved
+KOSHA,F0090,Nimba,unresolved
+KOSHA,F0090,Patola,unresolved
+KOSHA,F0090,Triphala,unresolved
+KOSHA,F0090,Vasa,unresolved
+KOSHA,F0091,Amrita (Guduchi),unresolved
+KOSHA,F0091,Guduchi,unresolved
+KOSHA,F0091,Haritaki,ambiguous
+KOSHA,F0091,Shunthi (Dry Ginger),unresolved
+KOSHA,F0092,Ghrita,unresolved
+KOSHA,F0092,Kushmanda (Ash Gourd),unresolved
+KOSHA,F0092,Madhu,unresolved
+KOSHA,F0092,Pippali,unresolved
+KOSHA,F0093,Amalaki,unresolved
+KOSHA,F0093,Haritaki,ambiguous
+KOSHA,F0093,Trivrit,unresolved
+KOSHA,F0093,Vidanga,unresolved
+KOSHA,F0094,Saindhava Lavana,unresolved
+KOSHA,F0095,Dadhi,unresolved
+KOSHA,F0095,Ghrita,unresolved
+KOSHA,F0095,Gomaya,unresolved
+KOSHA,F0095,Gomutra,unresolved
+KOSHA,F0095,Ksheera,unresolved
+KOSHA,F0096,Abhaya (Haritaki),unresolved
+KOSHA,F0096,Ela,unresolved
+KOSHA,F0096,Jeeraka,unresolved
+KOSHA,F0096,Vishva (Shunthi),unresolved
+KOSHA,F0097,Hingula,unresolved
+KOSHA,F0098,Amra-bija,ambiguous
+KOSHA,F0098,Jambu-bija,unresolved
+KOSHA,F0098,Lodhra,unresolved
+KOSHA,F0098,Manjistha,unresolved
+KOSHA,F0099,Bilva,unresolved
+KOSHA,F0099,Kutaja,unresolved
+KOSHA,F0099,Lodhra,unresolved
+KOSHA,F0099,Musta,unresolved
+KOSHA,F0100,Ajamoda,unresolved
+KOSHA,F0100,Devadaru,unresolved
+KOSHA,F0100,Pippalimoola,unresolved
+KOSHA,F0100,Saindhava Lavana,unresolved
+KOSHA,F0100,Vidanga,unresolved
+KOSHA,F0101,Chirayata (Kalmegh),unresolved
+KOSHA,F0101,Guduchi,unresolved
+KOSHA,F0101,Triphala,unresolved
+KOSHA,F0102,Bala,ambiguous
+KOSHA,F0102,Dashamoola,unresolved
+KOSHA,F0102,Kulattha,unresolved
+KOSHA,F0102,Yava,unresolved
+KOSHA,F0103,Ksheera (Milk),unresolved
+KOSHA,F0103,Tila Taila,unresolved
+KOSHA,F0103,cow's milk,unresolved
+KOSHA,F0104,Haridra,unresolved
+KOSHA,F0104,Laksha (lac),unresolved
+KOSHA,F0104,Musta,unresolved
+KOSHA,F0104,curd,unresolved
+KOSHA,F0104,sesame oil,unresolved
+KOSHA,F0105,Kumari (Aloe Vera),unresolved
+KOSHA,F0105,Shigru leaves,unresolved
+KOSHA,F0105,Tambula (Betel leaf),unresolved
+KOSHA,F0106,Madhucchishta (Beeswax),unresolved
+KOSHA,F0106,Manjistha,unresolved
+KOSHA,F0106,Sariva,unresolved
+KOSHA,F0107,Dashamoola,unresolved
+KOSHA,F0107,Eranda,unresolved
+KOSHA,F0108,Bilva,unresolved
+KOSHA,F0108,Shatavari,unresolved
+KOSHA,F0108,Shigru,unresolved
+KOSHA,F0109,Dhanadanayana,unresolved
+KOSHA,F0109,Shunthi,unresolved
+KOSHA,F0110,Dhanyaka (Coriander),unresolved
+KOSHA,F0110,Guduchi,unresolved
+KOSHA,F0110,Nimba (Neem),unresolved
+KOSHA,F0110,Padmaka,unresolved
+KOSHA,F0110,Rakta Chandana,unresolved
+KOSHA,F0111,Ela (Cardamom),unresolved
+KOSHA,F0111,Guduchi,unresolved
+KOSHA,F0111,Pippali,unresolved
+KOSHA,F0111,Shunthi,unresolved
+KOSHA,F0111,Vasa,unresolved
+KOSHA,F0112,Kanyasara (Aloe Vera extract),unresolved
+KOSHA,F0112,Kasis Bhasma,unresolved
+KOSHA,F0112,Shuddha Hingu,unresolved
+KOSHA,F0112,Shuddha Tankana,unresolved
+KOSHA,F0113,Ajamoda,unresolved
+KOSHA,F0113,Palasha bija,unresolved
+KOSHA,F0113,Shuddha Gandhaka,unresolved
+KOSHA,F0113,Shuddha Kupilu,unresolved
+KOSHA,F0113,Shuddha Parada,unresolved
+KOSHA,F0113,Vidanga,unresolved
+KOSHA,F0114,Kanta Loha Bhasma,unresolved
+KOSHA,F0114,Shuddha Hingula,unresolved
+KOSHA,F0114,Tamra Bhasma,unresolved
+KOSHA,F0114,Trikatu,unresolved
+KOSHA,F0114,Triphala,unresolved
+KOSHA,F0114,Vanga Bhasma,unresolved
+KOSHA,F0115,Mukta Bhasma,unresolved
+KOSHA,F0115,Shuddha Hingula,unresolved
+KOSHA,F0115,Swarna Bhasma,unresolved
+KOSHA,F0115,Yashada Bhasma,unresolved
+KOSHA,F0116,Jatiphala (Nutmeg),unresolved
+KOSHA,F0116,Lavanga,unresolved
+KOSHA,F0116,"Siddha Makaradhwaja (a sublimate of gold, mercury, and sulfur)",unresolved
+KOSHA,F0116,Swarna Bhasma,unresolved
+KOSHA,F0117,Swarna Makshika (Chalcopyrite),unresolved
+KOSHA,F0118,Hajrul Yahood (Fossilized stone),unresolved
+KOSHA,F0119,Kaharuba (Amber),unresolved
+KOSHA,F0120,Akika (Agate),unresolved
+KOSHA,F0121,Bala,ambiguous
+KOSHA,F0121,Gokshura,unresolved
+KOSHA,F0121,Shatavari,unresolved
+KOSHA,F0121,Shveta Musli,unresolved
+KOSHA,F0122,Ghrita,unresolved
+KOSHA,F0122,Haridra (Turmeric),unresolved
+KOSHA,F0122,Trikatu,unresolved
+KOSHA,F0122,Triphala,unresolved
+KOSHA,F0122,Trivrit,unresolved
+KOSHA,F0122,ghee,unresolved
+KOSHA,F0122,milk,unresolved
+KOSHA,F0122,sugar,unresolved
+KOSHA,F0123,Draksha,unresolved
+KOSHA,F0123,Madhuka (Licorice),unresolved
+KOSHA,F0123,Pippali,unresolved
+KOSHA,F0123,Sharkara,unresolved
+KOSHA,F0124,Chirayata,unresolved
+KOSHA,F0124,Guduchi,unresolved
+KOSHA,F0124,Haridra,unresolved
+KOSHA,F0124,Triphala,unresolved
+KOSHA,F0125,Bilva,unresolved
+KOSHA,F0125,Shunthi,unresolved
+KOSHA,F0125,Surasa,unresolved
+KOSHA,F0125,Trikatu,unresolved
+KOSHA,F0126,Aloe Vera juice,unresolved
+KOSHA,F0126,Gandhaka,unresolved
+KOSHA,F0126,Haratala,unresolved
+KOSHA,F0126,Manashila,unresolved
+KOSHA,F0126,Shuddha Parada,unresolved
+KOSHA,F0127,Abhraka Bhasma,unresolved
+KOSHA,F0127,Loha Bhasma,unresolved
+KOSHA,F0127,Naga Bhasma,unresolved
+KOSHA,F0127,Shuddha Gandhaka,unresolved
+KOSHA,F0127,Shuddha Parada,unresolved
+KOSHA,F0127,Tamra Bhasma,unresolved
+KOSHA,F0127,Trikatu,unresolved
+KOSHA,F0127,Vanga Bhasma,unresolved
+KOSHA,F0128,Abhraka Bhasma,unresolved
+KOSHA,F0128,Kumari (Aloe Vera) juice,unresolved
+KOSHA,F0128,Loha Bhasma,unresolved
+KOSHA,F0128,Raupya Bhasma,unresolved
+KOSHA,F0128,Shuddha Gandhaka,unresolved
+KOSHA,F0128,Shuddha Parada,unresolved
+KOSHA,F0129,Haratala (Arsenic Trisulphide),unresolved
+KOSHA,F0130,Pippali,unresolved
+KOSHA,F0130,Shuddha Hingula,unresolved
+KOSHA,F0131,Bala,ambiguous
+KOSHA,F0131,Masha (Black Gram),unresolved
+KOSHA,F0132,Bala,ambiguous
+KOSHA,F0132,Laksha,unresolved
+KOSHA,F0133,Dashamoola,unresolved
+KOSHA,F0133,Manjistha,unresolved
+KOSHA,F0134,Ela,unresolved
+KOSHA,F0134,Jati,unresolved
+KOSHA,F0134,Kushtha,unresolved
+KOSHA,F0135,Chandana (Sandalwood),ambiguous
+KOSHA,F0135,Haridra (Turmeric),unresolved
+KOSHA,F0135,Nalpamara (Ficus barks),unresolved
+KOSHA,F0136,Guduchi,unresolved
+KOSHA,F0136,Katuki,unresolved
+KOSHA,F0136,Patola (Pointed Gourd root),unresolved
+KOSHA,F0136,Triphala,unresolved
+KOSHA,F0137,Amrita,unresolved
+KOSHA,F0137,Triphala (Phalatrika),unresolved
+KOSHA,F0137,Vasa,unresolved
+KOSHA,F0138,Brihati,unresolved
+KOSHA,F0138,Gokshura,unresolved
+KOSHA,F0138,Kantakari,unresolved
+KOSHA,F0138,Prishniparni,unresolved
+KOSHA,F0138,Shalaparni,unresolved
+KOSHA,F0139,Chavya,unresolved
+KOSHA,F0139,Dashamoola,unresolved
+KOSHA,F0139,Pippali,unresolved
+KOSHA,F0140,Kutaja,unresolved
+KOSHA,F0140,Pippalimoola,unresolved
+KOSHA,F0140,Triphala,unresolved
+KOSHA,F0140,Vidanga,unresolved
+KOSHA,F0141,Rohitaka bark,unresolved
+KOSHA,F0141,Trikatu,unresolved
+KOSHA,F0141,Triphala,unresolved
+KOSHA,F0142,Dhataki,unresolved
+KOSHA,F0142,Ela,unresolved
+KOSHA,F0142,Jatiphala,unresolved
+KOSHA,F0142,Jeeraka,unresolved
+KOSHA,F0142,Shunthi,unresolved
+KOSHA,F0142,Tvak,unresolved
+KOSHA,F0143,Guduchi,unresolved
+KOSHA,F0143,Guggulu,unresolved
+KOSHA,F0143,Nimba,unresolved
+KOSHA,F0143,Patola,unresolved
+KOSHA,F0143,Vasa,unresolved
+KOSHA,F0144,Draksha,unresolved
+KOSHA,F0144,Madhuka (Licorice),unresolved
+KOSHA,F0144,Pippali,unresolved
+KOSHA,F0144,Sharkara,unresolved
+KOSHA,F0145,Guggulu,unresolved
+KOSHA,F0145,Madhusnuhi (Chopchini),unresolved
+KOSHA,F0145,Trikatu,unresolved
+KOSHA,F0145,Triphala,unresolved
+KOSHA,F0145,Vidanga,unresolved
+KOSHA,F0145,ghee,unresolved
+KOSHA,F0145,jaggery,unresolved
+KOSHA,F0146,Chirayata (Kalmegh),unresolved
+KOSHA,F0146,Guduchi,unresolved
+KOSHA,F0146,Haridra,unresolved
+KOSHA,F0146,Triphala,unresolved
+KOSHA,F0147,Jeeraka,unresolved
+KOSHA,F0147,Talisapatra,unresolved
+KOSHA,F0147,Trikatu,unresolved
+KOSHA,F0147,Vyosha (Trikatu),unresolved
+KOSHA,F0148,Dadima (Pomegranate) skin,unresolved
+KOSHA,F0148,Pippali,unresolved
+KOSHA,F0148,Yavakshara,unresolved
+KOSHA,F0149,Gandhaka (Sulphur),unresolved
+KOSHA,F0149,Guduchi,unresolved
+KOSHA,F0149,Triphala,unresolved
+KOSHA,F0150,Bala,ambiguous
+KOSHA,F0150,Dashamoola,unresolved
+KOSHA,F0150,Yava,unresolved
+KOSHA,F0151,Abhraka Bhasma,unresolved
+KOSHA,F0151,Kumari (Aloe Vera) juice,unresolved
+KOSHA,F0151,Loha Bhasma,unresolved
+KOSHA,F0151,Mukta Bhasma,unresolved
+KOSHA,F0151,Pravala Bhasma,unresolved
+KOSHA,F0151,Rasa Sindura,unresolved
+KOSHA,F0151,Raupya Bhasma,unresolved
+KOSHA,F0151,Swarna Bhasma,unresolved
+KOSHA,F0152,Guduchi Satva,unresolved
+KOSHA,F0152,Kapardika Bhasma,unresolved
+KOSHA,F0152,Mukta Pishti (Pearl),unresolved
+KOSHA,F0152,Pravala Pishti,unresolved
+KOSHA,F0152,Shankha Bhasma,unresolved
+KOSHA,F0152,Shuddha Gairika,unresolved
+KOSHA,F0153,Shuddha Gandhaka,unresolved
+KOSHA,F0153,Shuddha Parada,unresolved
+KOSHA,F0153,Swarna Bhasma,unresolved
+KOSHA,F0153,Tankana Bhasma,unresolved
+KOSHA,F0153,Trikatu,unresolved
+KOSHA,F0154,Manikya Pishti,unresolved
+KOSHA,F0154,Swarna Bhasma,unresolved
+KOSHA,F0154,Vajra Bhasma,unresolved
+KOSHA,F0155,Tamra (Copper),unresolved
+KOSHA,F0157,Naga (Lead),unresolved
+KOSHA,F0158,Shukti (Oyster shell),unresolved
+KOSHA,F0159,Kapardika (Cowrie shell),unresolved
+KOSHA,F0160,Amalaki juice,unresolved
+KOSHA,F0160,Dhatri (Amalaki),unresolved
+KOSHA,F0160,Loha Bhasma,unresolved
+KOSHA,F0160,Madhuka (Licorice),unresolved
+KOSHA,F0161,Loha Bhasma,unresolved
+KOSHA,F0161,Mandura Bhasma,unresolved
+KOSHA,F0161,Raupya Bhasma,unresolved
+KOSHA,F0161,Swarna Makshika Bhasma,unresolved
+KOSHA,F0161,Tapyadi (Swarna Makshika),unresolved
+KOSHA,F0162,Bala,ambiguous
+KOSHA,F0162,Dhataki,unresolved
+KOSHA,F0162,Eranda,unresolved
+KOSHA,F0163,Eranda,unresolved
+KOSHA,F0163,Gokshura,unresolved
+KOSHA,F0163,Musli,unresolved
+KOSHA,F0163,Panchangula (Eranda),unresolved
+KOSHA,F0163,Vidari,unresolved
+KOSHA,F0164,Lodhra,unresolved
+KOSHA,F0164,Manjistha,unresolved
+KOSHA,F0164,Patranga (Sappanwood),unresolved
+KOSHA,F0164,Vasa,unresolved
+KOSHA,F0165,Shatavari,unresolved
+KOSHA,F0165,Shigru,unresolved
+KOSHA,F0166,Chavya,unresolved
+KOSHA,F0166,Pippali,unresolved
+KOSHA,F0166,including Dashamoola,unresolved
+KOSHA,F0167,Guduchi,unresolved
+KOSHA,F0167,Triphala,unresolved
+KOSHA,F0167,Vasa,unresolved
+KOSHA,F0168,Dashamoola,unresolved
+KOSHA,F0168,Guda (jaggery),unresolved
+KOSHA,F0168,Haritaki,ambiguous
+KOSHA,F0168,Trikatu,unresolved
+KOSHA,F0169,Asana,unresolved
+KOSHA,F0169,Bala,ambiguous
+KOSHA,F0169,Guduchi,unresolved
+KOSHA,F0169,Vilwa,unresolved
+KOSHA,F0170,Amalaki,unresolved
+KOSHA,F0170,Amrita (Guduchi),unresolved
+KOSHA,F0170,Bala,ambiguous
+KOSHA,F0170,Chandana,ambiguous
+KOSHA,F0170,Guduchi,unresolved
+KOSHA,F0170,Hatha (Amalaki),unresolved
+KOSHA,F0171,Ajamoda,unresolved
+KOSHA,F0172,Chandana,ambiguous
+KOSHA,F0172,Guduchi,unresolved
+KOSHA,F0172,Katuki,unresolved
+KOSHA,F0172,Musta,unresolved
+KOSHA,F0172,Patola,unresolved
+KOSHA,F0173,Guduchi,unresolved
+KOSHA,F0173,Haritaki,ambiguous
+KOSHA,F0174,Guggulu,unresolved
+KOSHA,F0174,Nimba,unresolved
+KOSHA,F0174,Patola,unresolved
+KOSHA,F0174,Vasa,unresolved
+KOSHA,F0175,Devadaru,unresolved
+KOSHA,F0175,Eranda Moola,unresolved
+KOSHA,F0175,Shunthi,unresolved
+KOSHA,F0175,including Guduchi,unresolved

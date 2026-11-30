@@ -1,0 +1,6 @@
+# Manual formulation-id decisions for kb/normalize.py (the researcher's choices).
+# merge: groups of formulation ids that are the same formulation (e.g. after reviewing
+#        kb/reports/name_variants_suffix.csv); the first id of a group is kept.
+# never_merge: pairs that must stay apart even if their names look like spelling variants.
+merge: []
+never_merge: []

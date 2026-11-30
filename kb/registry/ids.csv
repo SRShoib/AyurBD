@@ -1,0 +1,2406 @@
+id,kind,key
+P0001,plant,piper betle
+P0002,plant,piper cubeba
+P0003,plant,berberis aristata
+P0004,plant,papaver somniferum
+P0005,plant,artocarpus heterophyllus
+P0006,plant,ficus racemosa
+P0007,plant,morus indica
+P0008,plant,juglans regia
+P0009,plant,boerhavia diffusa
+P0010,plant,boerhavia repens
+P0011,plant,mirabilis jalapa
+P0012,plant,opuntia dellenii
+P0013,plant,achyranthes aspera
+P0014,plant,plumbago indica
+P0015,plant,vateria indica
+P0016,plant,mesua ferrea
+P0017,plant,helicteres isora
+P0018,plant,abelmoschus esculentus
+P0019,plant,gossypium arboreum
+P0020,plant,viola odorata
+P0021,plant,benincasa hispida
+P0022,plant,citrullus colocynthis
+P0023,plant,momordica dioica
+P0024,plant,mukia maderaspatana
+P0025,plant,brassica juncea
+P0026,plant,raphanus raphanistrum
+P0027,plant,moringa oleifera
+P0028,plant,diospyros malabarica
+P0029,plant,cydonia oblonga
+P0030,plant,prunus amygdalus
+P0031,plant,acacia nilotica
+P0032,plant,entada phaseoloides
+P0033,plant,mimosa pudica
+P0034,plant,saraca asoca
+P0035,plant,clitoria ternatea
+P0036,plant,glycyrrhiza glabra
+P0037,plant,mucuna pruriens
+P0038,plant,pterocarpus santalinus
+P0039,plant,sesbania bispinosa
+P0040,plant,sesbania grandiflora
+P0041,plant,sesbania sesban
+P0042,plant,trigonella foenum-graeceum
+P0043,plant,lagerstroemia speciosa
+P0044,plant,eucalyptus globulus
+P0045,plant,mentha arvensis
+P0046,plant,mentha spicata
+P0047,plant,pogostemon pubescens
+P0048,plant,rhinacanthus nasutus
+P0049,plant,sesamum indicum
+P0050,plant,nelumbium speciosum
+P0051,plant,rubia cordifolia
+P0052,plant,artemisia absinthium
+P0053,plant,eclipta prostrata
+P0054,plant,cyperus rotandus
+P0055,plant,saccharum officinarum
+P0056,plant,hordeum vulgare
+P0057,plant,elettaria cardamomum
+P0058,plant,crocus sativus
+P0059,plant,santalum album
+P0060,plant,macaranga peltata
+P0061,plant,mallotus philippensis
+P0062,plant,phyllanthus niruri
+P0063,plant,vitis vinifera
+P0064,plant,sapindus saponaria
+P0065,plant,schleichera oleosa
+P0066,plant,commiphora mukul
+P0067,plant,semecarpus anacardium
+P0068,plant,citrus limon
+P0069,plant,citrus medica
+P0070,plant,citrus reticulata
+P0071,plant,bergera koenigii
+P0072,plant,peganum harmala
+P0073,plant,anethum sowa
+P0074,plant,carum carvi
+P0075,plant,ferula foetida
+P0076,plant,trachyspermum roxburghianum
+P0077,plant,strychnos potatorum
+P0078,plant,holarrhena pubescens
+P0079,plant,tabernamontana divaricata
+P0080,plant,wrightia tinctoria
+P0081,plant,gymnema sylvestre
+P0082,plant,atropa belladonna
+P0083,plant,datura stramonium
+P0084,plant,solanum lycopersicum
+P0085,plant,solanum indicum
+P0086,plant,ipomoea nil
+P0087,plant,gmelina arborea
+P0088,plant,premna serratifolia
+P0089,plant,abelmoschus moschatus
+P0090,plant,abroma augusta
+P0091,plant,abrus precatorius
+P0092,plant,abutilon indicum
+P0093,plant,acacia catechu
+P0094,plant,acacia farnesiana
+P0095,plant,acacia pennata
+P0096,plant,acacia concinna
+P0097,plant,acalypha indica
+P0098,plant,acampe praemorsa
+P0099,plant,acanthus ilicifolius
+P0100,plant,acorus calamus
+P0101,plant,acronychia pedunculata
+P0102,plant,actinodaphne gullavara
+P0103,plant,adenanthera pavonina
+P0104,plant,justicia adhatoda
+P0105,plant,adiantum capillus-veneris
+P0106,plant,adiantum incisum
+P0107,plant,adiantum lunulatum
+P0108,plant,haldina cordifolia
+P0109,plant,aegle marmelos
+P0110,plant,aganosma dichotoma
+P0111,plant,ageratum conyzoides
+P0112,plant,alangium salvifolium
+P0113,plant,albizia chinensis
+P0114,plant,albizzia lebbeck
+P0115,plant,albizia odoratissima
+P0116,plant,albizia procera
+P0117,plant,allamanda cathartica
+P0118,plant,allium cepa
+P0119,plant,allium sativum
+P0120,plant,ziziphus rugosa
+P0121,plant,zizyphus oenoplia
+P0122,plant,ziziphus jujuba
+P0123,plant,zingiber zerumbet
+P0124,plant,zingiber officinale
+P0125,plant,zingiber montanum
+P0126,plant,zeuxine strateumatica
+P0127,plant,zea mays
+P0128,plant,zanthoxylum rhetsa
+P0129,plant,zanthoxylum nitidum
+P0130,plant,zanonia indica
+P0131,plant,xylyocarpus moluccensis
+P0132,plant,xylocarpus granatum
+P0133,plant,tamilnadia uliginosa
+P0134,plant,catunaregam spinosa
+P0135,plant,xanthium strumarium
+P0136,plant,wrightia arborea
+P0137,plant,woodfordia fruticosa
+P0138,plant,withania somnifera
+P0139,plant,wikstroemia indica
+P0140,plant,sphagneticola calendulacea
+P0141,plant,dregea volubilis
+P0142,plant,vitis pentagona
+P0143,plant,vitex trifolia
+P0144,plant,vitex pinnata
+P0145,plant,vitex peduncularis
+P0146,plant,vitex negundo
+P0147,plant,viscum cruciatum
+P0148,plant,vigna unguiculata
+P0149,plant,vigna radiata
+P0150,plant,vigna mungo
+P0151,plant,chrysopogon zizanioides
+P0152,plant,vernonia patula
+P0153,plant,vanda tessellata
+P0154,plant,vallisneria spiralis
+P0155,plant,uvaria hamiltonii
+P0156,plant,drimia indica
+P0157,plant,urena lobata
+P0158,plant,urena sinuata
+P0159,plant,uraria picta
+P0160,plant,uraria lagopodioides
+P0161,plant,typhonium trilobatum
+P0162,plant,typha elephantina
+P0163,plant,tylophora indica
+P0164,plant,triumfetta rhomboidea
+P0165,plant,trigonella foenum-graecum
+P0166,plant,tridax procumbens
+P0167,plant,trichosanthes dioica
+P0168,plant,trichosanthes cucumerina
+P0169,plant,trichosanthes bracteata
+P0170,plant,tribulus terrestris
+P0171,plant,trianthema portulacastrum
+P0172,plant,mallotus polycarpus
+P0173,plant,trevesia palmata
+P0174,plant,trema orientalis
+P0175,plant,trapa natans
+P0176,plant,tragia involucrata
+P0177,plant,torenia asiatica
+P0178,plant,toona ciliata
+P0179,plant,toddalia asiatica
+P0180,plant,tinospora crispa
+P0181,plant,tinospora sinensis
+P0182,plant,tiliacora racemosa
+P0183,plant,thunbergia grandiflora
+P0184,plant,cascabela thevetia
+P0185,plant,thespesia populnea
+P0186,plant,terminalia citrina
+P0187,plant,terminalia chebula
+P0188,plant,terminalia catappa
+P0189,plant,terminalia bellirica
+P0190,plant,terminalia arjuna
+P0191,plant,tephrosia purpurea
+P0192,plant,tectona grandis
+P0193,plant,tamarix indica
+P0194,plant,tamarix dioica
+P0195,plant,tamarindus indica
+P0196,plant,tagetes erecta
+P0197,plant,tacca integrifolia
+P0198,plant,tabernaemontana divaricata
+P0199,plant,syzygium nervosum
+P0200,plant,syzygium jambos
+P0201,plant,syzygium fruticosum
+P0202,plant,syzygium cumini
+P0203,plant,symplocos racemosa
+P0204,plant,suregada multiflora
+P0205,plant,strychnos nux-vomica
+P0206,plant,strobilanthes auriculatus
+P0207,plant,striga asiatica
+P0208,plant,streblus asper
+P0209,plant,stereospermum chelonoides
+P0210,plant,stereospermum tetragonum
+P0211,plant,sterculia villosa
+P0212,plant,sterculia foetida
+P0213,plant,stephania japonica
+P0214,plant,stephania glabra
+P0215,plant,stachytarpheta indica
+P0216,plant,spondias pinnata
+P0217,plant,spinacia oleracea
+P0218,plant,acmella paniculata
+P0219,plant,sphaeranthus indicus
+P0220,plant,sonneratia caseolaris
+P0221,plant,sonchus wightianus
+P0222,plant,solanum virginianum
+P0223,plant,solanum violaceum
+P0224,plant,solanum torvum
+P0225,plant,solanum sisymbrifolium
+P0226,plant,solanum americanum
+P0227,plant,solanum melongena
+P0228,plant,solanum erianthum
+P0229,plant,smilax zeylanica
+P0230,plant,smilax perfoliata
+P0231,plant,smilax glabra
+P0232,plant,sida orientalis
+P0233,plant,sida cordifolia
+P0234,plant,sida cordata
+P0235,plant,sida acuta
+P0236,plant,shorea robusta
+P0237,plant,setaria italica
+P0238,plant,seseli diffusum
+P0239,plant,sesbania aculeata
+P0240,plant,scoparia dulcis
+P0241,plant,scindapsus officinalis
+P0242,plant,schoenoplectus articulatus
+P0243,plant,schoenoplectus grossus
+P0244,plant,scaphium wallichii
+P0245,plant,saussurea affinis
+P0246,plant,sarcochlamys pulcherrima
+P0247,plant,sapindus mukorossi
+P0248,plant,sansevieria roxburghiana
+P0249,plant,sambucas javanica
+P0250,plant,salvia plebeia
+P0251,plant,salix tetrasperma
+P0252,plant,sagittaria sagittifolia
+P0253,plant,saccharum spontaneum
+P0254,plant,saccharum arundinaceum
+P0255,plant,rungia pectinata
+P0256,plant,rumex vesicarius
+P0257,plant,rumex maritimus
+P0258,plant,ruellia suffruticosa
+P0259,plant,rourea commutata
+P0260,plant,ricinus communis
+P0261,plant,rhynchotechum ellipticum
+P0262,plant,rhizophora mucronata
+P0263,plant,rhinacanthus nasuta
+P0264,plant,reinwardtia indica
+P0265,plant,rauvolfia tetraphylla
+P0266,plant,rauvolfia serpentina
+P0267,plant,ranunculus sceleratus
+P0268,plant,oxyceros longiflorus
+P0269,plant,aidia densiflora
+P0270,plant,combretum indicum
+P0271,plant,punica granatum
+P0272,plant,pueraria tuberosa
+P0273,plant,pterygota alata
+P0274,plant,pterospermum acerifolium
+P0275,plant,psidium guajava
+P0276,plant,premna corymbosa
+P0277,plant,premna esculenta
+P0278,plant,pouzolzia zeylanica
+P0279,plant,pothos scandens
+P0280,plant,portulaca oleracea
+P0281,plant,polygonum plebeium
+P0282,plant,polygala arvensis
+P0283,plant,monoon longifolium
+P0284,plant,polianthes tuberosa
+P0285,plant,pogostemon pubescence
+P0286,plant,pogostemon benghalense
+P0287,plant,plumeria rubra
+P0288,plant,plumbago zeylanica
+P0289,plant,pithecellobium dulce
+P0290,plant,archidendron clypearia
+P0291,plant,pisum sativum
+P0292,plant,pistia stratiotes
+P0293,plant,piper retrofractum
+P0294,plant,piper nigrum
+P0295,plant,piper longum
+P0296,plant,piper betel
+P0297,plant,picrasma javanica
+P0298,plant,physalis minima
+P0299,plant,phyllanthus virgatus
+P0300,plant,phyllanthus urinaria
+P0301,plant,phyllanthus reticulatus
+P0302,plant,phyllanthus maderaspatensis
+P0303,plant,phyllanthus emblica
+P0304,plant,phyllanthus amarus
+P0305,plant,phyllanthus acidus
+P0306,plant,phyla nodiflora
+P0307,plant,phragmites karka
+P0308,plant,phoenix sylvestris
+P0309,plant,phlogacanthus thyrsiflorus
+P0310,plant,persicaria orientalis
+P0311,plant,persicaria hydropiper
+P0312,plant,persicaria glabra
+P0313,plant,persicaria barbata
+P0314,plant,pericamphylus glaucus
+P0315,plant,pergularia daemia
+P0316,plant,peperomia pellucida
+P0317,plant,euphorbia tithymaloides
+P0318,plant,pavetta indica
+P0319,plant,passiflora foetida
+P0320,plant,parsonia spiralis
+P0321,plant,pandanus odorifer
+P0322,plant,paederia lanuginosa
+P0323,plant,paederia foetida
+P0324,plant,oxystelma secamone
+P0325,plant,oxalis corniculata
+P0326,plant,oryza sativa
+P0327,plant,orthosiphon aristatus
+P0328,plant,oroxylum indicum
+P0329,plant,orobanche aegyptiaca
+P0330,plant,opuntia elatior
+P0331,plant,ophiorrhiza rugosa
+P0332,plant,operculina turpethum
+P0333,plant,ocimum tenuiflorum
+P0334,plant,ocium gratissimum
+P0335,plant,ocimum basilicum
+P0336,plant,ocimum americanum
+P0337,plant,discladium squarrosum
+P0338,plant,nymphoides hydrophylla
+P0339,plant,nymphaea nouchali
+P0340,plant,nyctanthes arbor-tristis
+P0341,plant,nipa fruticans
+P0342,plant,nigella sativa
+P0343,plant,nicotiana tabacum
+P0344,plant,nicotiana rustica
+P0345,plant,nerium oleander
+P0346,plant,nelumbo nucifera
+P0347,plant,neonauclea sessilifolia
+P0348,plant,rorippa indica
+P0349,plant,myrica esculenta
+P0350,plant,mussaenda roxburghii
+P0351,plant,mussaenda glabrata
+P0352,plant,musa paradisiaca
+P0353,plant,musa ornata
+P0354,plant,murraya paniculata
+P0355,plant,murdania nudiflora
+P0356,plant,mucuna monosperma
+P0357,plant,morinda citrifolia
+P0358,plant,morinda angustifolia
+P0359,plant,monochoria vaginalis
+P0360,plant,monochoria hastata
+P0361,plant,momordica cochinchinensis
+P0362,plant,momordica charantea
+P0363,plant,mollugo pentaphylla
+P0364,plant,molineria capitulata
+P0365,plant,mitragyna parvifolia
+P0366,plant,mimusops elengi
+P0367,plant,mikania cordata
+P0368,plant,michelia champaca
+P0369,plant,meyna spinosa
+P0370,plant,mesua nagessarium
+P0371,plant,merremia vitifolia
+P0372,plant,memecylon umbellatum
+P0373,plant,melothria heterophylla
+P0374,plant,melochia corchorifolia
+P0375,plant,melilotus alba
+P0376,plant,melia sempervirens
+P0377,plant,melastoma malabathricum
+P0378,plant,martynia annua
+P0379,plant,marsdenia tinctora
+P0380,plant,maranta arundinacea
+P0381,plant,manilkara zapota
+P0382,plant,manilkara hexandra
+P0383,plant,manihot esculenta
+P0384,plant,mangifera laurina
+P0385,plant,mangifera indica
+P0386,plant,mallotus roxburghianus
+P0387,plant,mallotus philippinensis
+P0388,plant,maesa indica
+P0389,plant,maesa acuminata
+P0390,plant,madhuca longifolia
+P0391,plant,macrotyloma uniflorum
+P0392,plant,macrosolen cochinchinensis
+P0393,plant,macaranga denticulata
+P0394,plant,lygodium microphyllum
+P0395,plant,lygodium japonicum
+P0396,plant,lygodium flexuosum
+P0397,plant,lygodium circinatum
+P0398,plant,lycopersicon lycopersicum
+P0399,plant,luvunga scandens
+P0400,plant,luffa cylindrica
+P0401,plant,luffa acutangula
+P0402,plant,ludwigia adscendens
+P0403,plant,litsea monopetala
+P0404,plant,litsea lancifolia
+P0405,plant,litsea glutionsa
+P0406,plant,litchi chinesis
+P0407,plant,linum usitatissimum
+P0408,plant,lindenbergia indica
+P0409,plant,limnophila indica
+P0410,plant,leucas zeylanica
+P0411,plant,leucas lavandulifolia
+P0412,plant,leucas cephalotes
+P0413,plant,leucas aspera
+P0414,plant,leonurus sibiricus
+P0415,plant,lens culinaris
+P0416,plant,leea macrophylla
+P0417,plant,leea indica
+P0418,plant,leea asiatica
+P0419,plant,leea aequata
+P0420,plant,lawsonia inermis
+P0421,plant,launaea sarmentosa
+P0422,plant,launaea aspleniifolia
+P0423,plant,lasia spinosa
+P0424,plant,dendrocnide sinuata
+P0425,plant,lantana camara
+P0426,plant,lannea coromandelica
+P0427,plant,lagerstroemia indica
+P0428,plant,lageneria siceraria
+P0429,plant,lablab purpureus
+P0430,plant,kalanchoe pinnata
+P0431,plant,kaempferia rotunda
+P0432,plant,kaempferia parviflora
+P0433,plant,alpinia sessilis
+P0434,plant,justicia japonica
+P0435,plant,justicia gendarussa
+P0436,plant,jatropha gossypifolia
+P0437,plant,jatropha curcas
+P0438,plant,jasminum scandens
+P0439,plant,jasminum sambac
+P0440,plant,jasminum angustifolium
+P0441,plant,ixora nigricans
+P0442,plant,ixora cuneifolia
+P0443,plant,ixora coccinea
+P0444,plant,ixora pavetta
+P0445,plant,isodon lophanthoides
+P0446,plant,ipomoea quamoclit
+P0447,plant,ipomoea pes
+P0448,plant,ipomoea pes-caprae
+P0449,plant,ipomoea obscura
+P0450,plant,ipomoea maxima
+P0451,plant,ipomoea mauritiana
+P0452,plant,ipomoea batatus
+P0453,plant,ipomoea aquatica
+P0454,plant,ipomoea alba
+P0455,plant,indigofera tinctoria
+P0456,plant,imperata cylindrica
+P0457,plant,impatiens balsamina
+P0458,plant,ichnocarpus frutescens
+P0459,plant,hyptis suaveolens
+P0460,plant,hypericum japonicum
+P0461,plant,hymenodictyon orixensis
+P0462,plant,hygroryza aristata
+P0463,plant,hygrophila auriculata
+P0464,plant,hydrolea zeylanica
+P0465,plant,hydnocarpus kurzii
+P0466,plant,hybanthus enneaspermus
+P0467,plant,hoya parasitica
+P0468,plant,hopea odorata
+P0469,plant,homalomena aromatica
+P0470,plant,holarrhena pubescence
+P0471,plant,hiptage benghalensis
+P0472,plant,hibiscus tilliaceus
+P0473,plant,hibiscus surattensis
+P0474,plant,hibiscus sabdariffa
+P0475,plant,hibiscus rosa-sinensis
+P0476,plant,hibiscus mutabilis
+P0477,plant,hibiscus canabinus
+P0478,plant,schefflera hypoleuca
+P0479,plant,hemigraphis hirta
+P0480,plant,hemidesmus indicus
+P0481,plant,helminthostachys zeylanica
+P0482,plant,heliotropium indicum
+P0483,plant,helianthus annus
+P0484,plant,hedyotis scandens
+P0485,plant,oldenlandia diffusa
+P0486,plant,oldenlandia corymbosa
+P0487,plant,hedychium coronarium
+P0488,plant,peristylus constrictus
+P0489,plant,gynocardia ororata
+P0490,plant,gymnopetalum chinense
+P0491,plant,grewia asiatica
+P0492,plant,grewia sclerophylla
+P0493,plant,grewia nervosa
+P0494,plant,grangea maderespatana
+P0495,plant,gossypium herbacium
+P0496,plant,gomphrena globosa
+P0497,plant,gnetum montanum
+P0498,plant,laphangium luteoalbum
+P0499,plant,glycosmis pentaphylla
+P0500,plant,gloriosa superba
+P0501,plant,glochidion lanceolarium
+P0502,plant,glinus oppositifolius
+P0503,plant,garuga pinnata
+P0504,plant,gardenia resinifera
+P0505,plant,gardenia jasminoides
+P0506,plant,gardenia coronaria
+P0507,plant,ceriscoides campanulata
+P0508,plant,garcinia xanthochymus
+P0509,plant,garcinia cowa
+P0510,plant,foeniculum vulgare
+P0511,plant,floscopa scandens
+P0512,plant,flemingia strobilifera
+P0513,plant,flemingia macrophylla
+P0514,plant,flacourtia jangomas
+P0515,plant,flacourtia indica
+P0516,plant,firmiana colorata
+P0517,plant,ficus semicordata
+P0518,plant,ficus religiosa
+P0519,plant,ficus hispida
+P0520,plant,ficus benjamina
+P0521,plant,ficus benghalensis
+P0522,plant,feronia limonia
+P0523,plant,shirakiopsis indica
+P0524,plant,excoecaria agallocha
+P0525,plant,euryale ferox
+P0526,plant,eurya acuminata
+P0527,plant,euphorbia tirucalli
+P0528,plant,euphorbia thymifolia
+P0529,plant,euphorbia hirta
+P0530,plant,euphorbia antiquorum
+P0531,plant,ayapana triplinervis
+P0532,plant,eupatorium odoratum
+P0533,plant,graphorchis campestris
+P0534,plant,etlingera linguiformis
+P0535,plant,erythrina variegata
+P0536,plant,hippochaete debilis
+P0537,plant,entada rheedii
+P0538,plant,cissampelos pareira
+P0539,plant,cissus adnata
+P0540,plant,enhydra fluctuans
+P0541,plant,emilia sonchifolia
+P0542,plant,embelia ribes
+P0543,plant,elsholtzia stachyodes
+P0544,plant,eleusine indica
+P0545,plant,elephantopus scaber
+P0546,plant,elaeocarpus sphaericus
+P0547,plant,elaeocarpus floribundus
+P0548,plant,eichhornia crassipes
+P0549,plant,ecbolium viride
+P0550,plant,dysoxylum hamiltonii
+P0551,plant,pogostemon auricularius
+P0552,plant,putranjiva roxburghii
+P0553,plant,drynaria quercifolia
+P0554,plant,drosera burmanii
+P0555,plant,dodonaea viscosa
+P0556,plant,dipterocarpus turbinatus
+P0557,plant,dipterocarpus gracilis
+P0558,plant,dipterocarpus alatus
+P0559,plant,diploclisia glaucescens
+P0560,plant,diospyros montana
+P0561,plant,diosocorea pentaphylla
+P0562,plant,dioscorea hispida
+P0563,plant,dioscorea hamiltonii
+P0564,plant,dioscorea bulbifera
+P0565,plant,dioscorea belophylla
+P0566,plant,dioscorea alata
+P0567,plant,dimocarpus longan
+P0568,plant,dillenia pentagyna
+P0569,plant,dillenia indica
+P0570,plant,digera alternifolia
+P0571,plant,desmodium triflorum
+P0572,plant,desmodium styracifolium
+P0573,plant,phyllodium pulchellum
+P0574,plant,desmodium heterocarpon
+P0575,plant,desmodium gangeticum
+P0576,plant,derris trifoliata
+P0577,plant,derris robusta
+P0578,plant,derris indica
+P0579,plant,derris elliptica
+P0580,plant,dendrophthoe falcata
+P0581,plant,dendrocalamus strictus
+P0582,plant,daucus carota
+P0583,plant,datura metel
+P0584,plant,dalbergia volubilis
+P0585,plant,dalbergia stipulacea
+P0586,plant,dalbergia spinosa
+P0587,plant,dalbergia sissoo
+P0588,plant,dalbergia latifolia
+P0589,plant,dalbergia lanceolaria
+P0590,plant,dactyloctenium aegyptium
+P0591,plant,cyperus scariosus
+P0592,plant,cyperus rotundus
+P0593,plant,cyperus iria
+P0594,plant,cyperus articulatus
+P0595,plant,cynometra ramiflora
+P0596,plant,cynodon dactylon
+P0597,plant,cymbopogon citratus
+P0598,plant,cymbidium aloifolium
+P0599,plant,cuscuta reflexa
+P0600,plant,cuscuta hyalina
+P0601,plant,curcuma zedoaria
+P0602,plant,curcuma longa
+P0603,plant,curcuma caesia
+P0604,plant,curcuma aromatica
+P0605,plant,curcuma angustifolia
+P0606,plant,curcuma amada
+P0607,plant,curculigo orchioides
+P0608,plant,cuminum cyminum
+P0609,plant,cullen corylifolia
+P0610,plant,cucurbita maxima
+P0611,plant,cucumis sativus
+P0612,plant,cucumis melo
+P0613,plant,cryptolepis dubia
+P0614,plant,cryptocoryne spiralis
+P0615,plant,croton tiglium
+P0616,plant,croton persimilis
+P0617,plant,croton caudatus
+P0618,plant,croton bonplandianum
+P0619,plant,crotalaria verrucosa
+P0620,plant,crotalaria spectabilis
+P0621,plant,crotalaria retusa
+P0622,plant,crotalaria prostrata
+P0623,plant,crotalaria pallida
+P0624,plant,crotalaria juncea
+P0625,plant,crotalaria calycina
+P0626,plant,crotalaria albida
+P0627,plant,crotalaria alata
+P0628,plant,crossandra infundibuliformis
+P0629,plant,crinum viviparum
+P0630,plant,crinum asiaticum
+P0631,plant,crateva religiosa
+P0632,plant,crassocephalum crepidioides
+P0633,plant,cheilocostus speciosus
+P0634,plant,coriandrum sativum
+P0635,plant,cordia dichotoma
+P0636,plant,corchorus olitorius
+P0637,plant,corchorus fasicularis
+P0638,plant,corchorus capsularis
+P0639,plant,commiphora madagascariensis
+P0640,plant,commelina suffruticosa
+P0641,plant,commelina paludosa
+P0642,plant,commelina diffusa
+P0643,plant,commelina benghalensis
+P0644,plant,colocasia esculenta
+P0645,plant,colocasia affinis
+P0646,plant,plectranthus amboinicus
+P0647,plant,coix lachryma
+P0648,plant,cocos nucifera
+P0649,plant,cocculus hirsutus
+P0650,plant,coccinia grandis
+P0651,plant,clitoria tarnetea
+P0652,plant,clerodendrum laevifolium
+P0653,plant,clerodendrum infortunatum
+P0654,plant,volkameria inermis
+P0655,plant,clerodendrum indicum
+P0656,plant,cleome viscosa
+P0657,plant,cleome gynandra
+P0658,plant,clausena heptaphylla
+P0659,plant,clausena excavata
+P0660,plant,citrus maxima
+P0661,plant,citrus aurantifolia
+P0662,plant,citrullus lanatus
+P0663,plant,cissus repens
+P0664,plant,cissus rependa
+P0665,plant,cissus quadrangularis
+P0666,plant,cissus elongata
+P0667,plant,cissus assamica
+P0668,plant,allium tuberosum
+P0669,plant,allophylus dimorphus
+P0670,plant,alocasia indica
+P0671,plant,aloe barbadensis
+P0672,plant,alpinia calcarata
+P0673,plant,alpinia conchigera
+P0674,plant,alpinia malaccensis
+P0675,plant,alpinia nigra
+P0676,plant,alstonia scholaris
+P0677,plant,alternanthera sessilis
+P0678,plant,amaranthus spinosus
+P0679,plant,amaranthus viridis
+P0680,plant,amischophacelus axillaris
+P0681,plant,ammannia baccifera
+P0682,plant,amomum aromaticum
+P0683,plant,amomum costatum
+P0684,plant,amoora cuculata
+P0685,plant,amorphophallus campanulatus
+P0686,plant,ampelocissus barbata
+P0687,plant,ampelocissus latifolia
+P0688,plant,anacardium occidentale
+P0689,plant,anagallis arvensis
+P0690,plant,anamirta cocculus
+P0691,plant,ananas sativus
+P0692,plant,andrographis paniculata
+P0693,plant,anisomeles indica
+P0694,plant,annona reticulata
+P0695,plant,annona squamosa
+P0696,plant,anodendron manubriatum
+P0697,plant,anthocephalus chinensis
+P0698,plant,antidesma roxburghii
+P0699,plant,aphanamixis polystachya
+F0001,formulation,tripalcurn
+F0002,formulation,trikatucurn
+F0003,formulation,sitopaladicurn
+F0004,formulation,hingbastakcurn
+F0005,formulation,abipatikarcurn
+F0006,formulation,candraprabbati
+F0007,formulation,arogyabardinibati
+F0008,formulation,sanjibanibati
+F0009,formulation,tripalgugulu
+F0010,formulation,tripalgrit
+F0011,formulation,brahmigrit
+F0012,formulation,palgrit
+F0013,formulation,mahanarayantail
+F0014,formulation,anutail
+F0015,formulation,dasamularist
+F0016,formulation,arjunarist
+F0017,formulation,asokarist
+F0018,formulation,cyabanpras
+F0019,formulation,agastyharitakirasayan
+F0020,formulation,mahamanjistadikbat
+F0021,formulation,rasnairandadikbat
+F0022,formulation,godantibasm
+F0023,formulation,prabalpisti
+F0024,formulation,yasadbasm
+F0025,formulation,lohbasm
+F0026,formulation,sbarnbasm
+F0027,formulation,kaisoregugulu
+F0028,formulation,yogarajgugulu
+F0029,formulation,simhanadgugulu
+F0030,formulation,goksuradigugulu
+F0031,formulation,kancanargugulu
+F0032,formulation,abayarist
+F0033,formulation,amritarist
+F0034,formulation,kutajarist
+F0035,formulation,sarasbatarist
+F0036,formulation,kumaryasab
+F0037,formulation,basabaleh
+F0038,formulation,citrakaharitaki
+F0039,formulation,mahatiktakgrit
+F0040,formulation,kalyanakgrit
+F0041,formulation,dadimastakcurn
+F0042,formulation,talisadicurn
+F0043,formulation,eladibati
+F0044,formulation,kadiradibati
+F0045,formulation,labangadibati
+F0046,formulation,krimikutarras
+F0047,formulation,tribubankirtiras
+F0048,formulation,basantkusumakarras
+F0049,formulation,sadbindutail
+F0050,formulation,jatyaditail
+F0051,formulation,saptamritloh
+F0052,formulation,mahalaksmibilasras
+F0053,formulation,batagajankusras
+F0054,formulation,agnitundibati
+F0055,formulation,icabediras
+F0056,formulation,anandabairabras
+F0057,formulation,lasunadibati
+F0058,formulation,citrakadibati
+F0059,formulation,sankbati
+F0060,formulation,dasamulkbat
+F0061,formulation,barunadikbat
+F0062,formulation,draksadikasayam
+F0063,formulation,gandarbahastadikasayam
+F0064,formulation,narayancurn
+F0065,formulation,pancakolcurn
+F0066,formulation,kusmandabaleh
+F0067,formulation,brahmrasayan
+F0068,formulation,bilbadileham
+F0069,formulation,kotamcukaditailam
+F0070,formulation,kumkumaditailam
+F0071,formulation,nilibringaditailam
+F0072,formulation,sukumaramgritam
+F0073,formulation,dadimadigrit
+F0074,formulation,abrakbasm
+F0075,formulation,sankbasm
+F0076,formulation,mandurbasm
+F0077,formulation,smritisagarras
+F0078,formulation,ekangbirras
+F0079,formulation,pradarantakloh
+F0080,formulation,nabayasloh
+F0081,formulation,punarnabadimandur
+F0082,formulation,lagusutsekarras
+F0083,formulation,saribadyasab
+F0084,formulation,punarnabasab
+F0085,formulation,draksasab
+F0086,formulation,lohasab
+F0087,formulation,pipalyasab
+F0088,formulation,patyadikbat
+F0089,formulation,maharasnadikbat
+F0090,formulation,pancatiktgritgugulu
+F0091,formulation,amritotaramkasayam
+F0092,formulation,kusmandrasayan
+F0093,formulation,manibadrgud
+F0094,formulation,narikellaban
+F0095,formulation,pancagabygrit
+F0096,formulation,danbantaramgulik
+F0097,formulation,betumarangulik
+F0098,formulation,pusyanugcurn
+F0099,formulation,gangadarcurn
+F0100,formulation,ajamodadicurn
+F0101,formulation,sudarsancurn
+F0102,formulation,danbantaramtailam
+F0103,formulation,ksirabaltailam
+F0104,formulation,laksaditailam
+F0105,formulation,muriben
+F0106,formulation,pindtailam
+F0107,formulation,sukumaramkasayam
+F0108,formulation,baranadikasayam
+F0109,formulation,danadanayanadikasayam
+F0110,formulation,gulucyadikasayam
+F0111,formulation,elakanadikasayam
+F0112,formulation,rajaprabartinibati
+F0113,formulation,krimimudgarras
+F0114,formulation,nityanandras
+F0115,formulation,sbarnbasantmaltiras
+F0116,formulation,makaradbajbati
+F0117,formulation,sbarnmaksikbasm
+F0118,formulation,hajrulyahudbasm
+F0119,formulation,kaharubpisti
+F0120,formulation,akikpisti
+F0121,formulation,datupostikcurn
+F0122,formulation,haridrkand
+F0123,formulation,draksabaleh
+F0124,formulation,mahsudarsancurn
+F0125,formulation,bilbadigutik
+F0126,formulation,samirpanagras
+F0127,formulation,batabidbansanras
+F0128,formulation,prataplankesbarras
+F0129,formulation,rasamaniky
+F0130,formulation,hingulesbarras
+F0131,formulation,karpasastyaditailam
+F0132,formulation,balasbagandaditailam
+F0133,formulation,sahacaraditailam
+F0134,formulation,eladitailam
+F0135,formulation,nalpamaraditailam
+F0136,formulation,patolamuladikbat
+F0137,formulation,palatrikadikbat
+F0138,formulation,brihatyadikasayam
+F0139,formulation,indukantamkasayam
+F0140,formulation,bidangarist
+F0141,formulation,rohitakarist
+F0142,formulation,jirakaristam
+F0143,formulation,gugulutiktakamgritam
+F0144,formulation,draksadileham
+F0145,formulation,madusnuhirasayan
+F0146,formulation,mahasudarsancurn
+F0147,formulation,byosadibati
+F0148,formulation,maricyadibati
+F0149,formulation,gandakrasayan
+F0150,formulation,danbantaramkasayam
+F0151,formulation,brihatbatcintamaniras
+F0152,formulation,kamadugrasbitmukt
+F0153,formulation,sutsekarras
+F0154,formulation,nabaratnrajmrigankras
+F0155,formulation,tamrbasm
+F0156,formulation,bangbasm
+F0157,formulation,nagbasm
+F0158,formulation,suktibasm
+F0159,formulation,kapardikbasm
+F0160,formulation,datriloh
+F0161,formulation,tapyadiloh
+F0162,formulation,balarist
+F0163,formulation,bidaryadyasab
+F0164,formulation,patrangasab
+F0165,formulation,baranadigritam
+F0166,formulation,indukantamgritam
+F0167,formulation,mahatripalgrit
+F0168,formulation,dasamulharitakileham
+F0169,formulation,asanabilbaditailam
+F0170,formulation,balahataditailam
+F0171,formulation,karpuraditailam
+F0172,formulation,patolakaturohinyadikasayam
+F0173,formulation,punarnabadikasayam
+F0174,formulation,gugulutiktakamkasayam
+F0175,formulation,rasnasaptakamkasayam
+F0176,formulation,punarnabadyarist
+F0177,formulation,babularist
+F0178,formulation,pudinark
+F0179,formulation,yabanyark
+F0180,formulation,astangabaleh
+F0181,formulation,ardrakkandabaleh
+F0182,formulation,erandpak
+F0183,formulation,kalyanabaleh
+F0184,formulation,pugkandaparah
+F0185,formulation,byagriharitaki
+F0186,formulation,sribahusalgud
+F0187,formulation,angamardaprasamankasaycurn
+F0188,formulation,arkadikbatcurn
+F0189,formulation,asmariharkasaycurn
+F0190,formulation,kutajastakkbatcurn
+F0191,formulation,krmignkasaycurn
+F0192,formulation,guducyadigankbatcurn
+F0193,formulation,gojihbadikbatcurn
+F0194,formulation,trnapancamulkbatcurn
+F0195,formulation,tripalkbatcurnsotarog
+F0196,formulation,tripalkasaycurn
+F0197,formulation,darbyadikbatcurn
+F0198,formulation,debadarbadikbatcurn
+F0199,formulation,danyapancakkbatcurn
+F0200,formulation,nimbadikbatcurn
+F0201,formulation,patyadikbatsadangcurn
+F0202,formulation,palatrikadikbatcurn
+F0203,formulation,masabaladikbatcurn
+F0204,formulation,mutrabirecaniykasaycurn
+F0205,formulation,mutrasangrahaniykasaycurn
+F0206,formulation,rasnasaptakkbatcurn
+F0207,formulation,batsakadikbatcurn
+F0208,formulation,barunadikbatcurn
+F0209,formulation,sbasaharkasaycurn
+F0210,formulation,stanyajanankasaycurn
+F0211,formulation,stanyasodankasaycurn
+F0212,formulation,pancamrtlohgugulu
+F0213,formulation,punarnabgugulu
+F0214,formulation,arjungrt
+F0215,formulation,brhatasbagandgrt
+F0216,formulation,brhacagaladygrt
+F0217,formulation,satabaryadigrt
+F0218,formulation,agnimukcurn
+F0219,formulation,asbagandadicurn
+F0220,formulation,astangalabancurn
+F0221,formulation,katpaladicurn
+F0222,formulation,dasansamskarcurn
+F0223,formulation,naraccurn
+F0224,formulation,nasikcurn
+F0225,formulation,pancanimbcurn
+F0226,formulation,palasabijadicurn
+F0227,formulation,musalicurn
+F0228,formulation,lagugangadarcurn
+F0229,formulation,lagulaicurn
+F0230,formulation,labangadicurn
+F0231,formulation,bidangadicurn
+F0232,formulation,samasarkarcurn
+F0233,formulation,sarasbatcurn
+F0234,formulation,apamargksartail
+F0235,formulation,asbagandtail
+F0236,formulation,kubjaprasaranitail
+F0237,formulation,ksartail
+F0238,formulation,guducyaditail
+F0239,formulation,dasamultail
+F0240,formulation,pancaguntail
+F0241,formulation,pipalyaditail
+F0242,formulation,brhanmaricadytail
+F0243,formulation,madyamnarayantail
+F0244,formulation,maricadytail
+F0245,formulation,mahalaksaditail
+F0246,formulation,musikadytail
+F0247,formulation,bayucaysurendrtail
+F0248,formulation,bisnutail
+F0249,formulation,byagritail
+F0250,formulation,sambukadytail
+F0251,formulation,hingbaditail
+F0252,formulation,astisandanaklep
+F0253,formulation,gandakadymalahar
+F0254,formulation,paradadilep
+F0255,formulation,brdiharlep
+F0256,formulation,sbetmalaham
+F0257,formulation,abaybati
+F0258,formulation,arkbati
+F0259,formulation,arsognibati
+F0260,formulation,kutajaganbati
+F0261,formulation,jbaragnigutik
+F0262,formulation,draksadigutik
+F0263,formulation,boladibati
+F0264,formulation,bubanesbarbati
+F0265,formulation,mahasankbati
+F0266,formulation,mahagandakbati
+F0267,formulation,sarpagandaganbati
+F0268,formulation,sarbatobadrbati
+F0269,formulation,samsamanibatiguduciganbati
+F0270,formulation,sukabirecanbati
+F0271,formulation,nayanamrtanjan
+F0272,formulation,nagarjunanjan
+F0273,formulation,tamrparpati
+F0274,formulation,sbetparpatiksarparpati
+F0275,formulation,jaharamoharpisti
+F0276,formulation,akikbasm
+F0277,formulation,jaharamoharbasm
+F0278,formulation,spatikbasm
+F0279,formulation,hajarulayahudbasm
+F0280,formulation,baratikbasm
+F0281,formulation,taramandurgud
+F0282,formulation,tripalmandur
+F0283,formulation,sotarimandur
+F0284,formulation,ajirnakantakras
+F0285,formulation,arsakutarras
+F0286,formulation,amabatariras
+F0287,formulation,unmadagajakesariras
+F0288,formulation,kanakasundarras
+F0289,formulation,kasturibairabras
+F0290,formulation,kancanabrras
+F0291,formulation,kantabalabras
+F0292,formulation,kamadudrasmoktikyukt
+F0293,formulation,kalakutras
+F0294,formulation,krabyadras
+F0295,formulation,krmikutarras
+F0296,formulation,gandamalkandanras
+F0297,formulation,garbapalras
+F0298,formulation,garbacintamaniras
+F0299,formulation,gulmakalanalras
+F0300,formulation,grahanikapatras
+F0301,formulation,candramsuras
+F0302,formulation,jalodarariras
+F0303,formulation,jabaharmohar
+F0304,formulation,jbarankusraska
+F0305,formulation,tarakesbarras
+F0306,formulation,tribikramras
+F0307,formulation,dantodbedgadantakras
+F0308,formulation,naracras
+F0309,formulation,nagarjunabrras
+F0310,formulation,nidrodayras
+F0311,formulation,nrpatibalabras
+F0312,formulation,pancananras
+F0313,formulation,piyusabaliras
+F0314,formulation,puspadanbras
+F0315,formulation,purnacandrras
+F0316,formulation,pratapalankesbarras
+F0317,formulation,pradarantakras
+F0318,formulation,prabalpancamrtras
+F0319,formulation,balarkras
+F0320,formulation,brhadagnikumarras
+F0321,formulation,brhatcandrodaymakaradbajpurn
+F0322,formulation,brhatpurnacandrras
+F0323,formulation,brhatbangesbarras
+F0324,formulation,brhatbidyadarabrras
+F0325,formulation,brhacrngarabrras
+F0326,formulation,brahmibati
+F0327,formulation,manmatabrras
+F0328,formulation,mahajbarankusras
+F0329,formulation,mahatarunarkras
+F0330,formulation,mahbatbidbamsanras
+F0331,formulation,manikyras
+F0332,formulation,mehamudgarras
+F0333,formulation,yakuti
+F0334,formulation,lagusutasekarras
+F0335,formulation,lilabilasras
+F0336,formulation,bajrakapatras
+F0337,formulation,basantatilakras
+F0338,formulation,sbasakasacintamaniras
+F0339,formulation,sirahsuladibajrras
+F0340,formulation,srngarabrras
+F0341,formulation,srijayamangalras
+F0342,formulation,sriramabanras
+F0343,formulation,sutasekarras
+F0344,formulation,smrtisagarras
+F0345,formulation,sbacandabairabras
+F0346,formulation,hemagarbpotaliras
+F0347,formulation,hemanatras
+F0348,formulation,hiranyagarbapotaliras
+F0349,formulation,guduciloh
+F0350,formulation,nabayaslohcurn
+F0351,formulation,brhatbisamajbarantakloh
+F0352,formulation,brhatsarbajbaraharloh
+F0353,formulation,yakrtplihariloh
+F0354,formulation,yogaraj
+F0355,formulation,raktapitantakloh
+F0356,formulation,satamulyadiloh
+F0357,formulation,silajitbadiloh
+P0700,plant,aquilaria malaccensis
+P0701,plant,garcinia pedunculata
+P0702,plant,cajanus cajan
+P0703,plant,acacia arabica
+P0704,plant,cannabis sativa
+P0705,plant,argyreia nervosa
+P0706,plant,alhagi pseudalhagi
+P0707,plant,celastrus paniculatus
+P0708,plant,anthocephalus cadamba
+P0709,plant,wedelia calendulacea
+P0710,plant,phoenix dactylifera
+P0711,plant,nerium indicum
+P0712,plant,pongamia pinnata
+P0713,plant,hibiscus abelmoschus
+P0714,plant,quercus infectoria
+P0715,plant,euphorbia neriifolia
+P0716,plant,phaseolus radiatus
+P0717,plant,randia dumetorum
+P0718,plant,aconitum ferox
+P0719,plant,grewia hirsuta
+P0720,plant,prunsus cerasoides
+P0721,plant,butea monosperma
+P0722,plant,callicarpa macrophylla
+P0723,plant,inula racemosa
+P0724,plant,convolvulus pluricaulis
+P0725,plant,eupatorium triplinerve
+P0726,plant,bambusa bambos
+P0727,plant,calamus rotang
+P0728,plant,urginea indica
+P0729,plant,jasminum grandiflorum
+P0730,plant,camellia sinensis
+P0731,plant,digitalis purpurea
+P0732,plant,melia azedarach
+P0733,plant,luffa echinata
+P0734,plant,diospyros peregrina
+P0735,plant,aristolochia indica
+P0736,plant,tamarix gallica
+P0737,plant,leptadenia reticulata
+P0738,plant,barleria prionitis
+P0739,plant,pistacia integerrima
+P0740,plant,cichorium intybus
+P0741,plant,pandanus tectorius
+P0742,plant,asteracantha longifolia
+P0743,plant,blumea lacera
+P0744,plant,litsea glutinosa
+P0745,plant,teramnus labialis
+P0746,plant,phaseolus trilobus
+P0747,plant,artemisia maritima
+P0748,plant,carica papaya
+P0749,plant,ficus lacor
+P0750,plant,salvadora persica
+P0751,plant,elaeocarpus ganitrus
+P0752,plant,saccharum munja
+P0753,plant,ceratophyllum demersum
+P0754,plant,argemone mexicana
+P0755,plant,colchicum luteum
+P0756,plant,vetiveria zizanioides
+D0001,disease,hyperacidity
+D0002,disease,duodenalulcergastriculcerdugu
+D0003,disease,haematemesismalenduetopepticulcerdisease
+D0004,disease,indigestion
+D0005,disease,dysentery
+D0006,disease,diarhoe
+D0007,disease,constipation
+D0008,disease,pileshemorhoids
+D0009,disease,nosebomiting
+D0010,disease,helmintiasis
+D0011,disease,dyspepsianorexi
+D0012,disease,hepatitis
+D0013,disease,cirhosisofliber
+D0014,disease,comoncoldpratisyay
+D0015,disease,influenz
+D0016,disease,bhupingcog
+D0017,disease,pneumoni
+D0018,disease,broncitis
+D0019,disease,broncialastm
+D0020,disease,rhinitis
+D0021,disease,dysuri
+D0022,disease,retentionofurine
+D0023,disease,stoneintekidneyorurinaryblader
+D0024,disease,haematuri
+D0025,disease,bedbetingnocturnalenuresis
+D0026,disease,frequencyofmicturition
+D0027,disease,uti
+D0028,disease,diabetesincipidus
+D0029,disease,diabetesmelitus
+D0030,disease,scabieskospacrpam
+D0031,disease,ringbormdad
+D0032,disease,eczemdermatitisbicarcik
+D0033,disease,acnebulgarisbron
+D0034,disease,psoriasisckakust
+D0035,disease,leucodermbitiligosetkust
+D0036,disease,urticarisitopito
+D0037,disease,gonorhoe
+D0038,disease,firongosypilis
+D0039,disease,leucorhoesetoprodorpid
+D0040,disease,dysmenorhoe
+D0041,disease,sutikrogpuerperaldisease
+D0042,disease,oligomenorhoe
+D0043,disease,losofmemory
+D0044,disease,paralysis
+D0045,disease,insomni
+D0046,disease,rheumatoidartritis
+D0047,disease,sciaticlumbago
+D0048,disease,nerbosdebility
+D0049,disease,rheumatism
+D0050,disease,gotbatrakt
+F0358,formulation,amolokiemblicoficinalis
+F0359,formulation,gulonctinosporcordifoli
+F0360,formulation,jostimoduglycirhizglabr
+F0361,formulation,datrilohbabn
+F0362,formulation,amalokirasayandasangkbat
+F0363,formulation,amlapitantoklohras
+F0364,formulation,narikalkarlabanorharitokikando
+F0365,formulation,sank
+F0366,formulation,amlapitantakcurn
+F0367,formulation,tablilbilas
+F0368,formulation,sulantaksankadicurn
+F0369,formulation,sularajlohsulbozriniboti
+F0370,formulation,kudabatigurik
+F0371,formulation,durbcynoboldactylon
+F0372,formulation,kukurmutcelsicoromandelian
+F0373,formulation,satamulayadiloh
+F0374,formulation,usirasab
+F0375,formulation,samudrayuasiradicurn
+F0376,formulation,sonitargalras
+F0377,formulation,kandamlaxi
+F0378,formulation,yabanitracyspermumamiroxburgianum
+F0379,formulation,badrmutcyperusrotundus
+F0380,formulation,adazingiberoficinalaerocksalt
+F0381,formulation,pudinleafjirfruit
+F0382,formulation,brihatagnikumerrasagni
+F0383,formulation,mohagnimohasankbati
+F0384,formulation,tabagnitundinarasar
+F0385,formulation,jamaniark
+F0386,formulation,hingastakcurntrifolcarn
+F0387,formulation,agnimukbaskarlabon
+F0388,formulation,kutajholarhenantidyesenteric
+F0389,formulation,kacibelaeglemarmelos
+F0390,formulation,kiruieuporbihirt
+F0391,formulation,prasaronipaederifoetid
+F0392,formulation,tankunicentelasiatic
+F0393,formulation,bicikalmussapientum
+F0394,formulation,dalimpunicgranapum
+F0395,formulation,moharajnripotibolab
+F0396,formulation,citrakgurik
+F0397,formulation,kutajaganamrakasi
+F0398,formulation,pijusboliras
+F0399,formulation,amasayantakcurn
+F0400,formulation,kutajabaleh
+F0401,formulation,grincoconutdab
+F0402,formulation,belaeglemarmelos
+F0403,formulation,mundispaebantusindicus
+F0404,formulation,jayapalmyristicfragrans
+F0405,formulation,jircumimumcyminum
+F0406,formulation,morifoenipulumbulgare
+F0407,formulation,bubanesbar
+F0408,formulation,moharajnripatibalab
+F0409,formulation,mustokarist
+F0410,formulation,tabpranesbarraskarpurrasatisar
+F0411,formulation,pancamritbijoyparpoti
+F0412,formulation,mohagnbak
+F0413,formulation,brigangadercurn
+F0414,formulation,ahipenasob
+F0415,formulation,haritakiterminalicebul
+F0416,formulation,sonpatcasiogustifolisenleabes
+F0417,formulation,isapgulpalantagoobat
+F0418,formulation,angurkismisbitisbinifer
+F0419,formulation,erandoricimuscomumis
+F0420,formulation,haritokikand
+F0421,formulation,abayboti
+F0422,formulation,icabedirasmarasras
+F0423,formulation,obayterminalicebul
+F0424,formulation,durbcynodondactylon
+F0425,formulation,amalakipylantusemblic
+F0426,formulation,bhitepumkinbenincashispid
+F0427,formulation,sesamesidsjageryharitakiginger
+F0428,formulation,arsaharbati
+F0429,formulation,candraprobgurik
+F0430,formulation,sonitargolcakrabartyras
+F0431,formulation,prandgurik
+F0432,formulation,kasisabytel
+F0433,formulation,amalakiemblicoficinalis
+F0434,formulation,lebucitruslemon
+F0435,formulation,cotoelacieletaricardamomum
+F0436,formulation,gingerzingiberoficinalae
+F0437,formulation,nutmagmyristicfragrans
+F0438,formulation,bacjastimadu
+F0439,formulation,eladigurik
+F0440,formulation,brisadbajrasspecialyinpregnancy
+F0441,formulation,kumudasbarbamanamritras
+F0442,formulation,gurucyadikbat
+F0443,formulation,birangembliribes
+F0444,formulation,nimbazadiractindic
+F0445,formulation,anarasananassatibus
+F0446,formulation,palasbutemonosperm
+F0447,formulation,bayetgetuclarodendruminfortunatum
+F0448,formulation,natkaranjcaesalpinibonduc
+F0449,formulation,teurioperculinturpetum
+F0450,formulation,birangloh
+F0451,formulation,krimigatinikrimimudgarras
+F0452,formulation,kitariras
+F0453,formulation,kalamegasob
+F0454,formulation,suntizingiberaficinale
+F0455,formulation,amalakipylamtusemblic
+F0456,formulation,pipulpiperlongum
+F0457,formulation,jamanijircumimumcymimun
+F0458,formulation,sandablabanlemonharitaki
+F0459,formulation,mohagnibati
+F0460,formulation,brihatagnikumarras
+F0461,formulation,mustakarist
+F0462,formulation,jamanijatamangsikarpuradyark
+F0463,formulation,labangadikayagnibati
+F0464,formulation,hazmolbaskarlaban
+F0465,formulation,narsarbati
+F0466,formulation,rohitakapanamixispolystacy
+F0467,formulation,buiamlpylantusniruri
+F0468,formulation,arharcajanuscajanleafmulrepanussatibusjuice
+F0469,formulation,katkipicorhizkuro
+F0470,formulation,haridrcurcumlongasamlatmicasicordatleafnimleafkalomeg
+F0471,formulation,pitrajapanomixispolystacy
+F0472,formulation,kakmacisolanumnigrum
+F0473,formulation,setodranleucaslinifoli
+F0474,formulation,mohapipanpakpitantakrasloh
+F0475,formulation,arogybardini
+F0476,formulation,rohitokarist
+F0477,formulation,kalomegasob
+F0478,formulation,candanasob
+F0479,formulation,datrirasayanayaskriti
+F0480,formulation,kalomegandrograpispeniculat
+F0481,formulation,punanarnabboerhabibifus
+F0482,formulation,gulanctinosporcordifoli
+F0483,formulation,jakridariloh
+F0484,formulation,barisosanras
+F0485,formulation,pitantokrasloh
+F0486,formulation,kalamegasab
+F0487,formulation,punarnabadyaristpunarnabasob
+F0488,formulation,rohitakloh
+F0489,formulation,loknatras
+F0490,formulation,amlokypylanpusemblic
+F0491,formulation,tulsiocimumsanctum
+F0492,formulation,basakadatodbasic
+F0493,formulation,gingergingiberoficinale
+F0494,formulation,kalijirnigelsatib
+F0495,formulation,eucalyptusbapor
+F0496,formulation,naradylaksmibilasmahalaksmibilas
+F0497,formulation,draskadikbat
+F0498,formulation,candramritras
+F0499,formulation,mustardoilincroniccase
+F0500,formulation,labongoocimumamericamum
+F0501,formulation,kalijirtermaric
+F0502,formulation,gingerlongpeperblackpeper
+F0503,formulation,nisingbitesnegundo
+F0504,formulation,laksmibilasnaradymahalaksmibilas
+F0505,formulation,tabkapketu
+F0506,formulation,mritunjoyros
+F0507,formulation,pipalayadikbat
+F0508,formulation,basakadatodbasik
+F0509,formulation,drygrapesdraksbitisbinifer
+F0510,formulation,termericgolmaric
+F0511,formulation,kucabrusprecatorius
+F0512,formulation,sypbasokarist
+F0513,formulation,puskaradicurn
+F0514,formulation,sapestancordidicotom
+F0515,formulation,himgucamparmusk
+F0516,formulation,naradiymahalaksmibilas
+F0517,formulation,slesbsylendrros
+F0518,formulation,brihatsarcandonadyoil
+F0519,formulation,dronpuspileucascepalotes
+F0520,formulation,antomultyloporindic
+F0521,formulation,drakdrygrapspepertearmaricblackpeper
+F0522,formulation,gingerpipalamlokihoritoki
+F0523,formulation,kucilstrycnosnuxbomic
+F0524,formulation,basantilokkasrosnilkantros
+F0525,formulation,candramritros
+F0526,formulation,baskaristbasadikbat
+F0527,formulation,brihatbasabaleh
+F0528,formulation,kanakasobdrakasob
+F0529,formulation,jastimaduglycyrhizglabr
+F0530,formulation,drunpuspilecasasper
+F0531,formulation,kalkasundcasisoper
+F0532,formulation,kantikarisolamumxantocarpum
+F0533,formulation,duturdaturalb
+F0534,formulation,frytsftermariccurntsfbuteralitlejageryorsugar
+F0535,formulation,bacacoruscalamus
+F0536,formulation,haritokyrocksaltgingerjagery
+F0537,formulation,sbaskascintamonisbascintamoniros
+F0538,formulation,sbaskutarrossbasbairob
+F0539,formulation,subarnpuspasugarasbosontatilakkasras
+F0540,formulation,konakasobdrakasob
+F0541,formulation,mohdrakaristbasakarist
+F0542,formulation,bargigur
+F0543,formulation,cyabanprasagastyrasyon
+F0544,formulation,kalizirnigelsatib
+F0545,formulation,pudinmentarbensis
+F0546,formulation,karpurcinamomumcampor
+F0547,formulation,naradiymahalakasmibilas
+F0548,formulation,laksmibilas
+F0549,formulation,citrakarataki
+F0550,formulation,mentoleucalyptusbapor
+F0551,formulation,daskadikbat
+F0552,formulation,sarabindutel
+F0553,formulation,amritdarcamtormentoltymolrecipe
+F0554,formulation,goksurtribulusterestris
+F0555,formulation,soscucumissatibus
+F0556,formulation,radunipimpinelanisum
+F0557,formulation,piajaliumcep
+F0558,formulation,kusabalah
+F0559,formulation,barunadayloh
+F0560,formulation,candanasab
+F0561,formulation,tarakesarros
+F0562,formulation,pancotrinmulrutofkuskassarbeniku
+F0563,formulation,patarkucibryopylumcalycinum
+F0564,formulation,mulrapanussatibus
+F0565,formulation,punarnabboerhabidifus
+F0566,formulation,goksurabigurik
+F0567,formulation,mohesbarbati
+F0568,formulation,brbangesersbarnabang
+F0569,formulation,boruncretibreligios
+F0570,formulation,silajatuaspalt
+F0571,formulation,kulatkalaidolicosbiflorus
+F0572,formulation,gugulucomipormukul
+F0573,formulation,tisilinumusitatisimum
+F0574,formulation,baronadyloh
+F0575,formulation,pasanbinpasanbajrras
+F0576,formulation,gakuradigugulu
+F0577,formulation,panctrinomulkat
+F0578,formulation,silajatubotik
+F0579,formulation,silajitrockexudationbitumin
+F0580,formulation,gurucitinosporcordifoli
+F0581,formulation,marigold
+F0582,formulation,goksmurtribulusterestris
+F0583,formulation,sonitargalrossilajatbadiloh
+F0584,formulation,gakradidikbatcurn
+F0585,formulation,kusabaleh
+F0586,formulation,tabbrhbangesor
+F0587,formulation,candraprabboti
+F0588,formulation,oneglasbhitepumpkinjuicecanbegibeneberyday
+F0589,formulation,concselbasmcobriesel
+F0590,formulation,alaxatibepurgatibepreparationenemofcastoroil
+F0591,formulation,telakuccociniindic
+F0592,formulation,jambijsyzygiumcumini
+F0593,formulation,birangembeliribes
+F0594,formulation,dalimpunicgranatum
+F0595,formulation,drypanifal
+F0596,formulation,amolokigingerblackpeper
+F0597,formulation,candrprabbotimg
+F0598,formulation,jambadyrist
+F0599,formulation,berangloh
+F0600,formulation,hemnatsomnatras
+F0601,formulation,sbarnsindur
+F0602,formulation,bacacorscalamus
+F0603,formulation,lolagenarisicerari
+F0604,formulation,gokuradiguriktarakasorros
+F0605,formulation,saribadyarist
+F0606,formulation,jambadyarist
+F0607,formulation,candrakantiros
+F0608,formulation,brsomnetros
+F0609,formulation,goksmurkattribulusterestris
+F0610,formulation,bangicucumbersid
+F0611,formulation,saplnympaenocali
+F0612,formulation,henseg
+F0613,formulation,apangacyrantesasper
+F0614,formulation,garlickalijir
+F0615,formulation,gakuradigugulucandraprabbati
+F0616,formulation,subarnbasantamalatiantibiotic
+F0617,formulation,punarnabmandur
+F0618,formulation,candanasobusirasob
+F0619,formulation,tripalcurntocorectconstipation
+F0620,formulation,telakuccociniindiccordifoli
+F0621,formulation,jamsyzygiumcumini
+F0622,formulation,jagodumurficusracemos
+F0623,formulation,turmericamlokipulpofmangosid
+F0624,formulation,bangsalocanbanbusbambos
+F0625,formulation,bahumutrantakros
+F0626,formulation,hemnatros
+F0627,formulation,soamnatros
+F0628,formulation,gaganadiloh
+F0629,formulation,nimazadiractindic
+F0630,formulation,gudmargymnemsylbestraesaptarangagud
+F0631,formulation,metitrigonelfoenumgraecum
+F0632,formulation,karelmomordiccarante
+F0633,formulation,silajatuaspaltgummg
+F0634,formulation,basantkusumakarros
+F0635,formulation,jambudyaristsugarfri
+F0636,formulation,nimbadicurn
+F0637,formulation,tabcanprab
+F0638,formulation,haridrcurcumlong
+F0639,formulation,mehedilabsoniinermis
+F0640,formulation,anantmulsaribhemidesmusindcus
+F0641,formulation,kamomegandrograpispaniculat
+F0642,formulation,kalizirnimpat
+F0643,formulation,purifiedsulpur
+F0644,formulation,saribadirist
+F0645,formulation,monjistasob
+F0646,formulation,nimbadikbat
+F0647,formulation,bojrboti
+F0648,formulation,gandakmalam
+F0649,formulation,maricadioil
+F0650,formulation,nimoil
+F0651,formulation,garlicaliumsatibam
+F0652,formulation,papaycaricpapay
+F0653,formulation,akandcalotropisgigantes
+F0654,formulation,kalomegtulsipatdurbagaskalizirnimpat
+F0655,formulation,sulpurpurifiedbaselinbisbax
+F0656,formulation,majupalpurifiedsulpurmosturedoil
+F0657,formulation,pancnimbcurn
+F0658,formulation,nimbadimanjistadikbat
+F0659,formulation,tabdbadasayas
+F0660,formulation,narayanros
+F0661,formulation,sudgandak
+F0662,formulation,dadrudalangamdakadimalamdadrugnlep
+F0663,formulation,nimazadarectindic
+F0664,formulation,nisindbitexnegundo
+F0665,formulation,durbgasnimpattulsipat
+F0666,formulation,kalomegandrograpispaniculat
+F0667,formulation,kadiracacicatecu
+F0668,formulation,duturcopersulpetafterpurified
+F0669,formulation,aloeberaloebarbadensisturifiedsulpur
+F0670,formulation,guriciharidrkoer
+F0671,formulation,udaybaskar
+F0672,formulation,pancatiktgritgugul
+F0673,formulation,saribadyaristmanjistabikbat
+F0674,formulation,brmaricyadioilbringarajoilsomrajigurucyaditel
+F0675,formulation,upasam
+F0676,formulation,rasmanikyincroniccase
+F0677,formulation,gandokmalamdasangprolepparadadimalham
+F0678,formulation,tripalpobder
+F0679,formulation,haridrcuercumlong
+F0680,formulation,mehedilabsoniinermisleafsimulbombaxceibkant
+F0681,formulation,gritokuamrialoeberbadensis
+F0682,formulation,sbetsarishaludmasurdal
+F0683,formulation,sbetcandansantalumalbum
+F0684,formulation,freskotbelferonilimoni
+F0685,formulation,papaylemon
+F0686,formulation,trifolcurn
+F0687,formulation,kodirarist
+F0688,formulation,manitkyros
+F0689,formulation,saribadyrist
+F0690,formulation,nimoilmaricadioil
+F0691,formulation,karanjpongomipinat
+F0692,formulation,somrajbernoniantelmintc
+F0693,formulation,janglibadamterminalicatop
+F0694,formulation,grurcikoerharidrkalijir
+F0695,formulation,kasondisidradissulperpurified
+F0696,formulation,cakundicasitorsidkandurcociniindic
+F0697,formulation,manikoros
+F0698,formulation,saribadyristmanjistadikbat
+F0699,formulation,gurucadiloh
+F0700,formulation,ninbadicurnanantamulcurn
+F0701,formulation,handmarut
+F0702,formulation,tabsangibanikust
+F0703,formulation,asbagandadikbat
+F0704,formulation,moricadinimsomrazioilolibeoilsesameoilkuspraksas
+F0705,formulation,syupasam
+F0706,formulation,buckidanculencorylifoli
+F0707,formulation,somrajbernonicinere
+F0708,formulation,balataksemecrpusanacardiun
+F0709,formulation,kadiracacicatecutulsiocimumsanctumbringarajecliptalbsandalbudapangbasmmansil
+F0710,formulation,nimleafkalijir
+F0711,formulation,kurciholarhenantidysentericpubescence
+F0712,formulation,boherterminelibeleric
+F0713,formulation,purifiedharitalkucraktacitamul
+F0714,formulation,sbetariras
+F0715,formulation,anantmulsalsbibitakadikbat
+F0716,formulation,somrazioilgunjoil
+F0717,formulation,saribadyristkadirarist
+F0718,formulation,tabarogybardini
+F0719,formulation,sbitrpancanantelsbitarlep
+F0720,formulation,sbetcandansamtalumalbum
+F0721,formulation,mundispaerantusindicus
+F0722,formulation,nimazadirectindic
+F0723,formulation,adagingiberoficinalis
+F0724,formulation,tulsiradisgairik
+F0725,formulation,gurucadikandakadyloh
+F0726,formulation,haridrkandsitpitari
+F0727,formulation,biresbarras
+F0728,formulation,sutasekarrasarogybardiniraskamadugras
+F0729,formulation,amritadikbat
+F0730,formulation,kababcinipipercubeb
+F0731,formulation,dryamlokihoney
+F0732,formulation,supariareccatecu
+F0733,formulation,koeracacicatecu
+F0734,formulation,katanoteamarantusspinosus
+F0735,formulation,gerumatibolerubrfitkirialum
+F0736,formulation,gokurkatbalrut
+F0737,formulation,brihatbangesar
+F0738,formulation,sbarnabangbangastak
+F0739,formulation,candanasabmehabazrrasyan
+F0740,formulation,pasanbededicantanadicurn
+F0741,formulation,pramehsetukandarpras
+F0742,formulation,tripolkbat
+F0743,formulation,tabmehakulantakbiskulantak
+F0744,formulation,cobcinismilaxcin
+F0745,formulation,anantomulhemidesmusindicus
+F0746,formulation,apamargacyrantesasper
+F0747,formulation,akandcalotropisgigate
+F0748,formulation,mandarflober
+F0749,formulation,dumarficusracemos
+F0750,formulation,dubgras
+F0751,formulation,bringarajcameliapamarg
+F0752,formulation,citrakplumbagozeylanicrutpomegranatetribarkapangleafnimleafbark
+F0753,formulation,tabraskarpurboyrobras
+F0754,formulation,manikyoras
+F0755,formulation,sypsaribadyaristnanjistkbat
+F0756,formulation,pancatiktgritgagulu
+F0757,formulation,cobciniabalehcurn
+F0758,formulation,candraprabbatikras
+F0759,formulation,pramehcinpamoni
+F0760,formulation,basanttilakbasantakusumakarrasprameh
+F0761,formulation,eladyaristamritadiharitokyadikbat
+F0762,formulation,palasleabesbabultribanyantribarkhenplantsidsmangotrifitkirialum
+F0763,formulation,satamuliasparagusracimosus
+F0764,formulation,buiamlpylentusnirurilod
+F0765,formulation,egsel
+F0766,formulation,talmaknhygropyloriculat
+F0767,formulation,dumurficushispid
+F0768,formulation,koetbelleafdalimleafsatamulikumari
+F0769,formulation,prodantakrasloh
+F0770,formulation,asoakgrit
+F0771,formulation,syppatrangasab
+F0772,formulation,tabsilajut
+F0773,formulation,pusyanugcurnpugkand
+F0774,formulation,tabratnaprab
+F0775,formulation,tabsibani
+F0776,formulation,candankalyani
+F0777,formulation,asoksaracindic
+F0778,formulation,olotkambalabromogust
+F0779,formulation,gritakumarialoebarbadensis
+F0780,formulation,katanoteamarontusspinosus
+F0781,formulation,daturdaturindic
+F0782,formulation,cotonplantrutbark
+F0783,formulation,sesamesid
+F0784,formulation,lemongrasrutgrabeolensblackpeper
+F0785,formulation,tabrajaprobortanirajakalyan
+F0786,formulation,sypasokaristlaboni
+F0787,formulation,tabkankayangurik
+F0788,formulation,kumarkalpadrumgrit
+F0789,formulation,kumariasar
+F0790,formulation,tabkaragbarti
+F0791,formulation,pradayarilohras
+F0792,formulation,brihotisolanumindicum
+F0793,formulation,kontokarisolanumxantocarpum
+F0794,formulation,jaypalnutmegmyristicfragrans
+F0795,formulation,mustcyperusrotundus
+F0796,formulation,metitrigonelfoenumgraecumbijgandabadulikalijir
+F0797,formulation,noteforincreasingbrestmilksecretionkalijir
+F0798,formulation,sutikaharrossutikbalabros
+F0799,formulation,brhzirokadomodak
+F0800,formulation,sypdasamularistsutikdasamulkbat
+F0801,formulation,debdarbadikbatzirokarist
+F0802,formulation,nastpuspantakros
+F0803,formulation,candrangsuros
+F0804,formulation,saribadicurn
+F0805,formulation,candan
+F0806,formulation,banarlaticasifistul
+F0807,formulation,tabrjaprabartani
+F0808,formulation,sypasokaristlaksmanarist
+F0809,formulation,tabrajakalyan
+F0810,formulation,sypdasamularist
+F0811,formulation,lohasob
+F0812,formulation,brahmibacopmonier
+F0813,formulation,gajordocuscarot
+F0814,formulation,golaprosadamascenes
+F0815,formulation,jatamangsinardostacysjatamansi
+F0816,formulation,sarsbatsarasratcurn
+F0817,formulation,bilbaidykalyancurn
+F0818,formulation,brahmiksirkalyancagaladygrit
+F0819,formulation,brpurnacandrmurcantakras
+F0820,formulation,brahmisanjibanirasyan
+F0821,formulation,asbagendbitanisomnifor
+F0822,formulation,kacsupariareccatecu
+F0823,formulation,erondoricinusconunis
+F0824,formulation,daturdaturstramoniunpurifiedbijhingoferulfoetidlatex
+F0825,formulation,saticurcumzoederituberarjunterminalearjunbark
+F0826,formulation,rasarajras
+F0827,formulation,akangabirnagendrboti
+F0828,formulation,jogendrras
+F0829,formulation,brihatbatcintamoni
+F0830,formulation,asbagandaristdasamularist
+F0831,formulation,baladimasbaladikbat
+F0832,formulation,hangsadicagaladygrit
+F0833,formulation,saptaprastamohamastelnarayantelmohabataritelboltel
+F0834,formulation,sarpagandrobolfiserpentin
+F0835,formulation,brahmibacamloki
+F0836,formulation,longpeperpiperlongum
+F0837,formulation,jaypalmyristicfragranssidsatamuliasparagusracemosus
+F0838,formulation,tulsiocimumsanctumasbagandbitanisomnifer
+F0839,formulation,susnisakbholeplantbuikusmandbij
+F0840,formulation,sarpagandcurntincture
+F0841,formulation,tabnidrakar
+F0842,formulation,nibaronsarpagandgan
+F0843,formulation,brdasamulbayucsuraendrtelpusprajprasoronilaksmibilastel
+F0844,formulation,tabmohalakibilassbarnsindur
+F0845,formulation,cintamonicaturmukcaturajras
+F0846,formulation,gugulucomipormukulgumsilajatu
+F0847,formulation,prosaronipaederifoetid
+F0848,formulation,barelsidcordifoli
+F0849,formulation,rasnbandroxburgi
+F0850,formulation,garlicaliumsatibum
+F0851,formulation,karpuroilolibeoil
+F0852,formulation,sajinmoringoleifer
+F0853,formulation,nisindbitexnigundo
+F0854,formulation,punornobboerhabidifus
+F0855,formulation,erondricinuscomunis
+F0856,formulation,akandcalotropisgigante
+F0857,formulation,tabbrihatbatgagankusbatgajendrsing
+F0858,formulation,tabnagendr
+F0859,formulation,sypbatarirasayan
+F0860,formulation,mohayogarajsinganadgugulu
+F0861,formulation,moharasanpind
+F0862,formulation,sypprasaronisandan
+F0863,formulation,rasnasobmohrasnadikbat
+F0864,formulation,brhadaradloh
+F0865,formulation,moharasanadikbat
+F0866,formulation,mohnarayonambatritailcastoroiljoinoil
+F0867,formulation,pancananraslohambatariboti
+F0868,formulation,erondoricinuscomunis
+F0869,formulation,daturdaturmetelalb
+F0870,formulation,adalongpeperbutermilkmustardoilcurds
+F0871,formulation,agoraquilarimalacensisagaloc
+F0872,formulation,clobelongmustardoil
+F0873,formulation,longpepercobsurinecastoroil
+F0874,formulation,tabyogorajgugulu
+F0875,formulation,tabnagandrbrihatbatgojangkus
+F0876,formulation,sbalparasunpind
+F0877,formulation,sribisnurasbatgajangkuscintamoni
+F0878,formulation,brihatcagaladygrit
+F0879,formulation,prasaranisandan
+F0880,formulation,erondpak
+F0881,formulation,singanadgugulu
+F0882,formulation,tahbatarigugulu
+F0883,formulation,astakadbtelbatrajtel
+F0884,formulation,saindabadytelkubjprasarani
+F0885,formulation,brahamibacopmonier
+F0886,formulation,sotomuliasparagusracemosus
+F0887,formulation,asbagandbitanisomnifer
+F0888,formulation,panpiperbetel
+F0889,formulation,bringorajbebeliacalendulace
+F0890,formulation,golaprosdamascen
+F0891,formulation,kejurpoenixsytbestris
+F0892,formulation,labangclobeeugenicaryopylus
+F0893,formulation,brihatpurnocandroros
+F0894,formulation,srikrisncaturmukros
+F0895,formulation,jogendroros
+F0896,formulation,asbagandarist
+F0897,formulation,sonjibonibrahmirasayan
+F0898,formulation,makardbajrasyan
+F0899,formulation,sarsbatbilbaidycurn
+F0900,formulation,sidmakardbaj
+F0901,formulation,indranibitexnegundo
+F0902,formulation,garlicgingerajamadtermeric
+F0903,formulation,agoraquilariagaloc
+F0904,formulation,karangpongamipinat
+F0905,formulation,tripalgmsulpurpurifiedgmgugulupurifiedgmcastoroilgmgingerpobder
+F0906,formulation,ulatcandalgloriossuperb
+F0907,formulation,tabmohyogorajgugulu
+F0908,formulation,hingastakcurn
+F0909,formulation,tabbrihatbatgojangkuslaskmibilasbat
+F0910,formulation,jogendrros
+F0911,formulation,bolaristdasamulkbatrasnasob
+F0912,formulation,prosaronisandan
+F0913,formulation,singanadgugulutribityadibati
+F0914,formulation,batrakositel
+F0915,formulation,saindabadytel
+F0916,formulation,horitokitripol
+F0917,formulation,daturdaturalbmetel
+F0918,formulation,manjistrubicordifoli
+F0919,formulation,asbatficusreligis
+F0920,formulation,bencrataebnurbal
+F0921,formulation,asbarmularistolociindic
+F0922,formulation,gurucyabiloh
+F0923,formulation,batraktatantakrosbrhbatraktantakloh
+F0924,formulation,kaisorgugulu
+F0925,formulation,pancatiktgrit
+F0926,formulation,bolarist
+F0927,formulation,monjistkbatmanjistasob
+F0928,formulation,gurucyaditel
+D0051,disease,kascog
+D0052,disease,tamaksbasbroncialastm
+D0053,disease,amlapit
+D0054,disease,jalodarascites
+D0055,disease,amabatrheumatoidartritis
+D0056,disease,jbarfeber
+D0057,disease,denguefeber
+D0058,disease,panduanemi
+D0059,disease,ekakustpsoriasis
+D0060,disease,kamaljondice
+D0061,disease,hypotyroidism
+D0062,disease,madumehdiabetesmelitus
+D0063,disease,stolyobesity
+D0064,disease,arshaemorhoidspiles
+D0065,disease,atisardiarohe
+D0066,disease,bagandarfistulinano
+D0067,disease,krimiintestinalborminfestation
+D0068,disease,parikartikfisureinanopainfuldefecation
+D0069,disease,anidrinsomni
+D0070,disease,apasmarepilepsy
+D0071,disease,bisaddepresibedisorders
+D0072,disease,asmariurinarycalculus
+D0073,disease,mutragatcronicrenalfailure
+D0074,disease,mutrastilbenignprostatichyperplasi
+D0075,disease,asrugdarmenometrorhgi
+D0076,disease,kastartabdysmenorhoe
+D0077,disease,kastartabbitheabybliding
+D0078,disease,sbetsrableucorhoe
+D0079,disease,ababahukfrozensolder
+D0080,disease,katigrahlumbago
+D0081,disease,gridrasisciatic
+D0082,disease,acutestrokeremotestlebelreferencetohigercentreisnotposible
+D0083,disease,paksagat
+D0084,disease,aearlystagesofresidualstrokekapanuband
+D0085,disease,bearlystagesofresidualstrokepitanuband
+D0086,disease,claterstagesofstrokeoncronicityandbatpredominance
+D0087,disease,sandigatbatosteoartritis
+D0088,disease,bataraktgot
+D0089,disease,abisyandconjunctibitis
+D0090,disease,adimantglocom
+D0091,disease,dantabestperiodontitis
+D0092,disease,mukapakstomatitis
+D0093,disease,pratisyayrhinitis
+D0094,disease,sirasulheadace
+F0929,formulation,bassbaras
+F0930,formulation,bibitakikbat
+F0931,formulation,bibitakicurnpipalicurn
+F0932,formulation,yastimaducurnsitopaladicurn
+F0933,formulation,kantakarigrit
+F0934,formulation,pipalyadigrit
+F0935,formulation,rasngrit
+F0936,formulation,dasmulkbat
+F0937,formulation,agastyharitaki
+F0938,formulation,bascurn
+F0939,formulation,trinapancmulpipalidraksakasaysidksir
+F0940,formulation,gojihbadikbat
+F0941,formulation,draksadileh
+F0942,formulation,kantakaryadikbat
+F0943,formulation,trikatubas
+F0944,formulation,sitopaladibarangi
+F0945,formulation,pipaliroastedbittiltail
+F0946,formulation,debadaruharitakimustpipalisunticurn
+F0947,formulation,candramrutras
+F0948,formulation,bagotargutik
+F0949,formulation,candrmrutras
+F0950,formulation,kantakariabaleh
+F0951,formulation,samirapanagras
+F0952,formulation,saticurn
+F0953,formulation,draksarist
+F0954,formulation,barangyadiabaleh
+F0955,formulation,srungyadicurn
+F0956,formulation,byagriharitakiabaleh
+F0957,formulation,agastyharitakiabaleh
+F0958,formulation,kapaketuras
+F0959,formulation,mrigasringbasm
+F0960,formulation,eladigutik
+F0961,formulation,sbasakutarras
+F0962,formulation,malsindur
+F0963,formulation,sringarabrras
+F0964,formulation,sbaskascintamaniras
+F0965,formulation,suntisidjal
+F0966,formulation,candrasurbijkbat
+F0967,formulation,satyadicurn
+F0968,formulation,barangyadikbat
+F0969,formulation,dasamulrasayan
+F0970,formulation,agastyrasayan
+F0971,formulation,bidaryadikasay
+F0972,formulation,bayugutik
+F0973,formulation,danbantargutik
+F0974,formulation,nayopayamkbat
+F0975,formulation,bidaryadigrit
+F0976,formulation,somasab
+F0977,formulation,dasamulkatutrayadikasay
+F0978,formulation,sbasakascimtamaniras
+F0979,formulation,kanakasab
+F0980,formulation,piplayasab
+F0981,formulation,sirisarist
+F0982,formulation,subarnamalinibasant
+F0983,formulation,sbasakutarmisransbasakutarraspartsutasekarraspartandkarpuradicurnpart
+F0984,formulation,laxmibilasras
+F0985,formulation,mrityunjayras
+F0986,formulation,bardamanpipaliprayog
+F0987,formulation,cyabanprasabaleh
+F0988,formulation,malnagmisranmalsindurpartnaggutipartabrakbasmpartsringbasmpart
+F0989,formulation,prabakrbati
+F0990,formulation,sunticurn
+F0991,formulation,amalakicurn
+F0992,formulation,yastimaducurn
+F0993,formulation,sibaksarpacancurn
+F0994,formulation,kamadudras
+F0995,formulation,prabalpancamritras
+F0996,formulation,prabalbasm
+F0997,formulation,patoladikbat
+F0998,formulation,kalyanakksar
+F0999,formulation,bumyamalaki
+F1000,formulation,katukarohini
+F1001,formulation,kumari
+F1002,formulation,punarnabadicurn
+F1003,formulation,haritaki
+F1004,formulation,indrayan
+F1005,formulation,punarnabastakkbat
+F1006,formulation,gomutrharitakicurn
+F1007,formulation,silajatucurn
+F1008,formulation,citrakgrit
+F1009,formulation,jalodaradiras
+F1010,formulation,arogyabardiniras
+F1011,formulation,sunti
+F1012,formulation,trikatu
+F1013,formulation,must
+F1014,formulation,sadangpaniy
+F1015,formulation,gomutrharitaki
+F1016,formulation,ajmodadicurn
+F1017,formulation,amrutadikasay
+F1018,formulation,amapacanbati
+F1019,formulation,erandtail
+F1020,formulation,rasnapancakkbat
+F1021,formulation,rasanasaptakkbat
+F1022,formulation,sobagyasuntipak
+F1023,formulation,amabatarirasaboidmilkandgringram
+F1024,formulation,bisatindukbati
+F1025,formulation,batabidbamsras
+F1026,formulation,amritbalatakabaleh
+F1027,formulation,gugulutiktakamkasay
+F1028,formulation,nagaradikbat
+F1029,formulation,guducyadikbat
+F1030,formulation,parpatakkbat
+F1031,formulation,samsamanibati
+F1032,formulation,jbaramurariras
+F1033,formulation,patyadikbatinsamjbarofmoretandays
+F1034,formulation,sanjibinibati
+F1035,formulation,amrutotaramkbat
+F1036,formulation,tribubanakirtirasbati
+F1037,formulation,anandbairabras
+F1038,formulation,jayamangalras
+F1039,formulation,kalingadikasay
+F1040,formulation,trunpancamulkasay
+F1041,formulation,akikapisti
+F1042,formulation,bunimbadikbat
+F1043,formulation,naradiylaxmibilasras
+F1044,formulation,talisadycurn
+F1045,formulation,karpuradicurn
+F1046,formulation,jbaraharkasay
+F1047,formulation,barihatkasturibairabras
+F1048,formulation,mrutyunjayras
+F1049,formulation,laxminarayanras
+F1050,formulation,tulasisbaras
+F1051,formulation,sudarsanganabati
+F1052,formulation,ksudradikbat
+F1053,formulation,ayus
+F1054,formulation,kirattiktakadikbat
+F1055,formulation,bisamjbarantakloh
+F1056,formulation,sarbjbaraharloh
+F1057,formulation,brihatkasturibairabras
+F1058,formulation,pipalicurn
+F1059,formulation,cosastpraharipipali
+F1060,formulation,gudharitaki
+F1061,formulation,draksadikasay
+F1062,formulation,punarnabadikasay
+F1063,formulation,dadimadygrit
+F1064,formulation,bidangadiloh
+F1065,formulation,sbarnamaksikbasm
+F1066,formulation,kasisbasm
+F1067,formulation,sarib
+F1068,formulation,haridr
+F1069,formulation,kadir
+F1070,formulation,guduci
+F1071,formulation,manjist
+F1072,formulation,manjistadikbat
+F1073,formulation,mahatiktakkbat
+F1074,formulation,pancatiktakamgrit
+F1075,formulation,kadirarist
+F1076,formulation,aragbadarist
+F1077,formulation,manibadrgudam
+F1078,formulation,kumarisbaras
+F1079,formulation,katuki
+F1080,formulation,kalameg
+F1081,formulation,draksadikbat
+F1082,formulation,basaguducyadikbat
+F1083,formulation,tiktakamkbat
+F1084,formulation,patolakaturohinyadikbat
+F1085,formulation,mandurbatak
+F1086,formulation,kancnargugulu
+F1087,formulation,byosadigugulu
+F1088,formulation,barunsigrukbat
+F1089,formulation,sudgugulu
+F1090,formulation,baranadikbat
+F1091,formulation,gomutrharitakibati
+F1092,formulation,arogyabardinirasbati
+F1093,formulation,tribritlehy
+F1094,formulation,makandikalamegasbagndandbrahmi
+F1095,formulation,bijayasaradikbat
+F1096,formulation,katakakadiradikasay
+F1097,formulation,niskatakadikasay
+F1098,formulation,nisamalaki
+F1099,formulation,mamajakganbati
+F1100,formulation,saptrgangyadibati
+F1101,formulation,tripal
+F1102,formulation,sibgutik
+F1103,formulation,tribangbasm
+F1104,formulation,bidangcurn
+F1105,formulation,medohargugulu
+F1106,formulation,arogyabardini
+F1107,formulation,apamargtandul
+F1108,formulation,loharist
+F1109,formulation,silajatu
+F1110,formulation,tripaladitail
+F1111,formulation,haritakicurn
+F1112,formulation,draks
+F1113,formulation,aragbad
+F1114,formulation,castoroil
+F1115,formulation,piplayadigrit
+F1116,formulation,takrarist
+F1117,formulation,suranbatak
+F1118,formulation,erandbristharitaki
+F1119,formulation,arogybardinibati
+F1120,formulation,kankayanbati
+F1121,formulation,erandamulkbat
+F1122,formulation,atibiscurn
+F1123,formulation,bilbamulcurn
+F1124,formulation,mustcurn
+F1125,formulation,dadimpaltbakcurn
+F1126,formulation,kutajcurn
+F1127,formulation,balacaturbadrcurn
+F1128,formulation,bruhatgangadar
+F1129,formulation,mustakaranjadikasay
+F1130,formulation,karpurasab
+F1131,formulation,pancamrutparpatikalp
+F1132,formulation,karpurras
+F1133,formulation,picbastisalmalilodrbatankurandyastimadukalkmixedbitgimilkhoney
+F1134,formulation,gugulupancapalc
+F1135,formulation,yogarajcurn
+F1136,formulation,trayodasanggugulu
+F1137,formulation,sodasanaggugulu
+F1138,formulation,saptabimsatigugulu
+F1139,formulation,palasbijadicurn
+F1140,formulation,kampilakcurn
+F1141,formulation,parasikyabanicurn
+F1142,formulation,krimimudagarras
+F1143,formulation,bidangabaleh
+F1144,formulation,krimignbati
+F1145,formulation,paribadrerytrinindicpatrsbaras
+F1146,formulation,putikaranjsbaras
+F1147,formulation,sarpagandganabati
+F1148,formulation,jatipalcurn
+F1149,formulation,sarpagandcurn
+F1150,formulation,pipalimulcurn
+F1151,formulation,tagar
+F1152,formulation,mamsyadikbat
+F1153,formulation,sarsbatarist
+F1154,formulation,mansyadikbat
+F1155,formulation,baccurn
+F1156,formulation,satabaricurn
+F1157,formulation,lasunkalk
+F1158,formulation,smrutisagarras
+F1159,formulation,jatamansyark
+F1160,formulation,manasmitrbati
+F1161,formulation,mahakalyanakgrit
+F1162,formulation,kusmandasbrasgrit
+F1163,formulation,pancagandcurn
+F1164,formulation,surbanbasantmalatiras
+F1165,formulation,subarnbrahmibati
+F1166,formulation,bac
+F1167,formulation,brahmi
+F1168,formulation,asbagand
+F1169,formulation,sankapuspi
+F1170,formulation,kusmand
+F1171,formulation,jyotismatitail
+F1172,formulation,sarasbataristbitgold
+F1173,formulation,unmadagajkesariras
+F1174,formulation,kalyangrit
+F1175,formulation,goksurcurn
+F1176,formulation,punarnabcurn
+F1177,formulation,guducicurn
+F1178,formulation,parnabijcurn
+F1179,formulation,pasanbedcurn
+F1180,formulation,rasayancurn
+F1181,formulation,asmariharkbat
+F1182,formulation,punarabastakkbat
+F1183,formulation,trinapancamulkbat
+F1184,formulation,sudsilajatu
+F1185,formulation,goksuradikasay
+F1186,formulation,pasanabedadicurn
+F1187,formulation,usiradicurn
+F1188,formulation,palasksar
+F1189,formulation,barunadigrit
+F1190,formulation,bumyamalakicurn
+F1191,formulation,gokusuradigugulu
+F1192,formulation,punarabastakkbatah
+F1193,formulation,sigrukbat
+F1194,formulation,silajityadibati
+F1195,formulation,bastyamayantakgrit
+F1196,formulation,danyakhim
+F1197,formulation,barunkbat
+F1198,formulation,hingabadicurn
+F1199,formulation,mustakcurn
+F1200,formulation,goksuradigrit
+F1201,formulation,pasanabedadigrit
+F1202,formulation,stiradigrit
+F1203,formulation,cangerigrit
+F1204,formulation,nagakesarlodrsuntimocaras
+F1205,formulation,lodrcurn
+F1206,formulation,sudspatik
+F1207,formulation,asoksidksirapak
+F1208,formulation,bolparpati
+F1209,formulation,pancabalkalkbat
+F1210,formulation,satabarigrit
+F1211,formulation,trunakanatmanipisti
+F1212,formulation,bahusalgud
+F1213,formulation,erandbristharitakigmbitsuntigm
+F1214,formulation,hingbadicurn
+F1215,formulation,hingbadigutik
+F1216,formulation,caturbijcurn
+F1217,formulation,dasamulkbatbittiloil
+F1218,formulation,milkmedicatedbitdasamul
+F1219,formulation,debadarbyadikbat
+F1220,formulation,rajahprabartanibati
+F1221,formulation,pradarariloh
+F1222,formulation,patrangasb
+F1223,formulation,patadikbat
+F1224,formulation,karpasamulasab
+F1225,formulation,satapuspkbat
+F1226,formulation,spatikbasmbitsudgandak
+F1227,formulation,copacinicurn
+F1228,formulation,darbyadikbat
+F1229,formulation,nyagrodadikbat
+F1230,formulation,nimbpatrkbat
+F1231,formulation,tripalkbatbittakrorcobsurinespatikcurn
+F1232,formulation,guducitripalanddantikbat
+F1233,formulation,candankbatlodrkbat
+F1234,formulation,bartioffinepobderoflodryastimaduandmadu
+F1235,formulation,bartioffinepobderofnimbtripalspatikandmadu
+F1236,formulation,datakyaditail
+F1237,formulation,nyagrodkasaypicu
+F1238,formulation,karanjtail
+F1239,formulation,dupanofsaralguguluandyabbitgrut
+F1240,formulation,haridranddaruharidr
+F1241,formulation,asbagandcurn
+F1242,formulation,balcurn
+F1243,formulation,rasncurn
+F1244,formulation,copcini
+F1245,formulation,dasamulkasay
+F1246,formulation,karpasastyditail
+F1247,formulation,ksirabalabarti
+F1248,formulation,gugulutiktakamkbat
+F1249,formulation,prasaranyadikasay
+F1250,formulation,bidaryadikbat
+F1251,formulation,danbantaramkbat
+F1252,formulation,gugulutiktakgrit
+F1253,formulation,nirgunditail
+F1254,formulation,bisagarbtail
+F1255,formulation,batabidbamsanras
+F1256,formulation,prasarinitail
+F1257,formulation,karpasastyditailkuzhampu
+F1258,formulation,parinatkeryaditail
+F1259,formulation,asbagandpipalimulcurn
+F1260,formulation,rasnasaptakamkasay
+F1261,formulation,saptasaramkasay
+F1262,formulation,erandamulkasay
+F1263,formulation,erandbijksirpak
+F1264,formulation,sahacaraditailmadyampak
+F1265,formulation,erandtailgandarbahastadierandtailnimbamritadierandtail
+F1266,formulation,sobagysuntipak
+F1267,formulation,danbantaramtailabarti
+F1268,formulation,muribensahacarditailkuzhampukarpasastyditailkuzhampuprasarinitailbisagarbtaildanbntaramtailkuzhampunirgundyaditailksirbaltail
+F1269,formulation,amrutbalatakabaleh
+F1270,formulation,ekangabirras
+F1271,formulation,rasn
+F1272,formulation,copacini
+F1273,formulation,erandbijksirapak
+F1274,formulation,parijatpatrsbaras
+F1275,formulation,sahacaradikasay
+F1276,formulation,maharasnadikasay
+F1277,formulation,plainbariostypesofprocesederandtail
+F1278,formulation,sahacarditailbaltailkarpasastyaditaildanbntaramtail
+F1279,formulation,danbantarmtailabarti
+F1280,formulation,subarnamuktadigutik
+F1281,formulation,danbantaramgutik
+F1282,formulation,rasnalpinigalangalcurn
+F1283,formulation,brahmicurn
+F1284,formulation,sankapuspicurn
+F1285,formulation,gugulu
+F1286,formulation,astabargamkasay
+F1287,formulation,danadanayanadikasay
+F1288,formulation,gandarbahastadikasay
+F1289,formulation,rasonpind
+F1290,formulation,rasonadikasay
+F1291,formulation,balsidcordifolicurn
+F1292,formulation,kapikacumucunprurienscurn
+F1293,formulation,satabariasparagusracemosuscurn
+F1294,formulation,debadarucedrusdeodarcurn
+F1295,formulation,suntigingercurn
+F1296,formulation,jatamansinardostacysjatamamsicurn
+F1297,formulation,brahmibacopmoniericurn
+F1298,formulation,sankupuspimusaendrfrondos
+F1299,formulation,copcinismilaxcin
+F1300,formulation,rasonadikbat
+F1301,formulation,sadaranamcurnam
+F1302,formulation,sahacaraditail
+F1303,formulation,karpasastyaditail
+F1304,formulation,plainorbariosprocesederandricinuscomunistail
+F1305,formulation,brahmidraksadikbat
+F1306,formulation,subarnmuktadigutik
+F1307,formulation,tiktakmahatiktakkalyanakamgrit
+F1308,formulation,brahmibacopmonierigrit
+F1309,formulation,sundibaladikbat
+F1310,formulation,rasndasamuladigritam
+F1311,formulation,ksirabaldanbantarammaharajaprasrinitailabarti
+F1312,formulation,karpasastyditailsahacaraditaildanbantahrtailmahanarayantail
+F1313,formulation,karpasastyditailkuzhampudanbantaramtailkuzhampusahacaraditailkuzhampuprabanjanamtailkuzhambu
+F1314,formulation,ksirabltailbaltail
+F1315,formulation,kotamcukaditail
+F1316,formulation,pindtail
+F1317,formulation,bisamustitail
+F1318,formulation,brihatbatacintamani
+F1319,formulation,batagajankusaras
+F1320,formulation,batabidbamsaras
+F1321,formulation,sudbistinduk
+F1322,formulation,suntiharitakicurn
+F1323,formulation,rasnadikbat
+F1324,formulation,rasnerandadikbat
+F1325,formulation,mahyogarajgugulu
+F1326,formulation,narsimhcurn
+F1327,formulation,amritbalatak
+F1328,formulation,kokilaksamkasayam
+F1329,formulation,lagumanjistadikbat
+F1330,formulation,tripalkbat
+F1331,formulation,amrutadikbat
+F1332,formulation,ksirabaltail
+F1333,formulation,brhatmanjistadikbat
+F1334,formulation,amrutadigugulu
+F1335,formulation,panctiktgugulugrit
+F1336,formulation,sukumargrit
+F1337,formulation,maduyastyaditailam
+F1338,formulation,grihdumadilep
+F1339,formulation,nagaradilep
+F1340,formulation,dasamulksir
+F1341,formulation,sahacaraditailpindtaildanbantaramtailksirabaltail
+F1342,formulation,silajaturasayan
+F1343,formulation,pipali
+F1344,formulation,ampacanbati
+F1345,formulation,basakadikbat
+F1346,formulation,brihatbasakadikbat
+F1347,formulation,basanimbadikbat
+F1348,formulation,optacareeyedrops
+F1349,formulation,nayanamrutnetrabindu
+F1350,formulation,itoneeyedrops
+F1351,formulation,netrparisektripalyabkutyastimadubaslodrtankan
+F1352,formulation,sahacaradigrit
+F1353,formulation,tiktakgrit
+F1354,formulation,goksuraditripalgugulu
+F1355,formulation,tikatakgrit
+F1356,formulation,brihatkusmandabaleh
+F1357,formulation,satabaripak
+F1358,formulation,pancbalkalkbat
+F1359,formulation,ksiribrikskasay
+F1360,formulation,dasanasanskarcurn
+F1361,formulation,kalakcurn
+F1362,formulation,pitakcurn
+F1363,formulation,irimedaditail
+F1364,formulation,kadiradigutik
+F1365,formulation,sudgairikcurnandyastimaducurn
+F1366,formulation,pratisaranbittankansaindablaban
+F1367,formulation,pratisaranbitdarbigangairik
+F1368,formulation,ksodrhoney
+F1369,formulation,jatipatr
+F1370,formulation,sbadistbirecancurn
+F1371,formulation,tripalkbatmixedbitdarbiguducimrudbikjatipatr
+F1372,formulation,pancapalabkbat
+F1373,formulation,pancatiktkbat
+F1374,formulation,lagubasantamalatiras
+F1375,formulation,citrakharitakiabaleh
+F1376,formulation,draksableh
+F1377,formulation,naradiylaksmibilasras
+F1378,formulation,subarnabasantmaliniras
+F1379,formulation,sringyadicurn
+F1380,formulation,puskarmulcurn
+F1381,formulation,sbaskutarras
+F1382,formulation,eladicurn
+F1383,formulation,maricadigutik
+F1384,formulation,gogrit
+F1385,formulation,sadabindutailnasy
+F1386,formulation,dasamultailforabyangonscalp
+D0095,disease,malari
+D0096,disease,raspreparationscomonlypracticedinpaksagat
+D0097,disease,dyslipidemi
+D0098,disease,got
+D0099,disease,nonalcoholicfatyliberdisease
+D0100,disease,obesity
+F1387,formulation,nisamalakicurn
+F1388,formulation,asanadikbat
+F1389,formulation,katakakadiradikasayamornisakatakadikasayam
+F1390,formulation,silajatuprayog
+F1391,formulation,candraprabbatiorarogyabardinibati
+F1392,formulation,basantakusumakarrasortribangabasm
+F1393,formulation,darbyadigrittripalgrit
+F1394,formulation,nyagrodadicurn
+F1395,formulation,nabakgugulu
+F1396,formulation,briksamlcurn
+F1397,formulation,byosadiguguluah
+F1398,formulation,ayaskriti
+F1399,formulation,stolyaharkasaysahasryog
+F1400,formulation,medoharbidangadiloham
+F1401,formulation,tryusanadiloham
+F1402,formulation,asanadikasay
+F1403,formulation,guducikbat
+F1404,formulation,guducisbaras
+F1405,formulation,rasnaerandadikbat
+F1406,formulation,ksirbaltail
+F1407,formulation,amritadytail
+F1408,formulation,balaguducyaditail
+F1409,formulation,sbayambugugulu
+F1410,formulation,jibaniygrit
+F1411,formulation,grihadumadilep
+F1412,formulation,pipalirasayan
+F1413,formulation,cyabanapras
+F1414,formulation,dasamulaharitakirasayan
+F1415,formulation,baisbanarcurn
+F1416,formulation,palatrikadikasay
+F1417,formulation,basguducyadikasay
+F1418,formulation,citrakadigutik
+F1419,formulation,sibgulik
+F1420,formulation,katukicurn
+F1421,formulation,tribritcurn
+F1422,formulation,erandbristaharitaki
+F1423,formulation,patolkaturohinyadikasay
+F1424,formulation,patoladicurn
+F1425,formulation,dasamulharitakilehy
+F1426,formulation,citrakgud
+F1427,formulation,lodrasab
+F1428,formulation,gugulutiktakkasay
+F1429,formulation,baranadikasay
+F1430,formulation,baradikasay
+F1431,formulation,tripalkasay
+F1432,formulation,nabakgugulubrmedorog
+F1433,formulation,medohargugulurasatantrasar
+F1434,formulation,ksaradiloham
+F1435,formulation,amritadigugulu
+F1436,formulation,brihatmanjistadikbat
+D0101,disease,dermatitis
+D0102,disease,psoriasis
+D0103,disease,urticari
+D0104,disease,bitiligo
+F1437,formulation,aragbadaristastangahridayam
+F1438,formulation,kadiraristbaisajyaratnabali
+F1439,formulation,haridrakandpakbaisajyaratnabali
+F1440,formulation,manibadryogmanibadrgudastangahridayam
+F1441,formulation,madusnuhirasayanmadusnuhyadirasayansahasrayog
+F1442,formulation,aragbadadikbatcurnastangahridayam
+F1443,formulation,manjistadikasaycurnsahasrayogam
+F1444,formulation,patolakaturohinyadikbatcurnastangahridayam
+F1445,formulation,kaisorgugulusarngdrsamhit
+F1446,formulation,arogyabardinibatirasrasendrasarasangrah
+F1447,formulation,gandakrasayanyogaratnakaram
+F1448,formulation,pancatiktgritbaisajyaratnabali
+F1449,formulation,tiktakgritastangahridayam
+F1450,formulation,kalyanakgritastangahridayam
+F1451,formulation,pancanimbcurnbaisajyaratnabali
+F1452,formulation,maricaditailsarngdarsamhit
+F1453,formulation,nalpamaraditailsahasrayogam
+F1454,formulation,somarajitailbaisajyaratnabali
+F1455,formulation,dasanglepbaisajyaratnabali
+F1456,formulation,gandakadymalaharrasatarangini
+F1457,formulation,patolamuladikbatkappradankustrogbititcinganduzing
+F1458,formulation,kustagndasaimanigankbat
+F1459,formulation,aragbadadikbat
+F1460,formulation,guducyadikasay
+F1461,formulation,kadirastakamkbat
+F1462,formulation,arogyabardinigutik
+F1463,formulation,dusibisarigutik
+F1464,formulation,aragbadaristam
+F1465,formulation,patadicurn
+F1466,formulation,guducisatb
+F1467,formulation,tribrutcurn
+F1468,formulation,bunimbadicurn
+F1469,formulation,tiktakagritam
+F1470,formulation,mahatiktakagritam
+F1471,formulation,aragbadagritam
+F1472,formulation,mahabajrakagritam
+F1473,formulation,pancatiktakagugulugrit
+F1474,formulation,kalyanakagrit
+F1475,formulation,aragbadaranallepan
+F1476,formulation,nimbaharidradicurn
+F1477,formulation,dantapalbrigtitinctorirbrkerbitpalakerpreparedbybanupakincoconutoi
+F1478,formulation,brhatmaricyadioil
+F1479,formulation,lajalukeram
+F1480,formulation,jibantyadiyamakam
+F1481,formulation,gugulumaricaditailsuryatapi
+F1482,formulation,candanaditail
+F1483,formulation,satadotgrit
+F1484,formulation,tubarakrasayanbalatakrasayan
+F1485,formulation,guducitinosporcordifoli
+F1486,formulation,sudgairik
+F1487,formulation,muktasuktibasm
+F1488,formulation,duralabadikasayam
+F1489,formulation,pancatiktkasay
+F1490,formulation,sitapitbanjaniras
+F1491,formulation,candrakalras
+F1492,formulation,nimbaditail
+F1493,formulation,eladitail
+F1494,formulation,haridrakand
+F1495,formulation,yabanyadicurnam
+F1496,formulation,sitapitbanjanras
+F1497,formulation,patolkaturohinyadikasayam
+F1498,formulation,durbadytail
+F1499,formulation,brihatmaricyaditailam
+F1500,formulation,nimbaditailam
+F1501,formulation,durbharidrkalklep
+F1502,formulation,lagumalinibasantras
+F1503,formulation,ardraksbaras
+F1504,formulation,kadirkbatkadirsarisalsoefectibeinadoseofgtotalday
+F1505,formulation,patolmuladikbat
+F1506,formulation,pancnimbadicurn
+F1507,formulation,tripaladicurn
+F1508,formulation,bakucicurn
+F1509,formulation,sasilekbati
+F1510,formulation,byosadigutik
+F1511,formulation,abalgujadigutik
+F1512,formulation,amrutgugulu
+F1513,formulation,mahatiktkgrit
+F1514,formulation,madbasab
+F1515,formulation,kanakbindbarist
+F1516,formulation,talakesbarras
+F1517,formulation,mahamaricyaditail
+F1518,formulation,tubaraktail
+F1519,formulation,aragabadaditail
+F1520,formulation,somrajitail
+F1521,formulation,manahsiladilep
+F1522,formulation,tripaladilep
+F1523,formulation,nilotpaladilep
+F1524,formulation,bakucilep
+D0105,disease,jalodar
+D0106,disease,apasmar
+D0107,disease,asrigdar
+D0108,disease,dermatopytosis
+F1525,formulation,kadiradikbat
+F1526,formulation,gandakrasayanam
+F1527,formulation,madusnuhicurn
+F1528,formulation,haridrakandpak
+F1529,formulation,mahabalatakabaleh
+F1530,formulation,amritgugulu
+F1531,formulation,nimbadigrit
+F1532,formulation,panctiktgrit
+F1533,formulation,arogybardinibatiras
+F1534,formulation,edgajadilep
+F1535,formulation,dadrugnlep
+F1536,formulation,nalpamaraditail
+F1537,formulation,brananasaktail
+F1538,formulation,dadrubidrabanmalahar
+F1539,formulation,nimbcurn
+F1540,formulation,pancabalkalcurn
+F1541,formulation,tankanbasm

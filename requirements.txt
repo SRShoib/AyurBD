@@ -17,5 +17,7 @@ imagehash>=4.3
 matplotlib>=3.8
 pymupdf>=1.24
 pdfplumber>=0.11
+openai>=3.60      # KB extraction LLM (provider set in .env)
+pytesseract>=0.3.13  # BD_TG OCR cross-check; needs the Tesseract 5 binary installed
 pytest>=8.0
 ruff>=0.4

@@ -1,0 +1,110 @@
+# Bangla names of the KB diseases: SEARCH VOCABULARY ONLY (Bengali script + common romanised
+# lay terms), so a Bangla query finds the disease. Never used as remedy content.
+# Drafted by Claude (2026-11-30) as agreed in the Phase 2 plan; the researcher corrects it.
+# Keyed by disease id (kb/registry/ids.csv is append-only, so ids are stable).
+reviewed: false
+names:
+  D0001: {bn: [অম্লতা, অ্যাসিডিটি, গ্যাস্ট্রিক], bn_roman: [ombol, acidity, gastric]}
+  D0002: {bn: [পেপটিক আলসার, পাকস্থলীর ঘা, ডিওডেনাল আলসার], bn_roman: [ulcer, gastric ulcer]}
+  D0003: {bn: [রক্তবমি, কালো পায়খানা], bn_roman: [rokto bomi, kalo paykhana]}
+  D0004: {bn: [বদহজম, অজীর্ণ], bn_roman: [bodhojom, ojirno]}
+  D0005: {bn: [আমাশয়, আমাশা], bn_roman: [amashoy, amasha]}
+  D0006: {bn: [ডায়রিয়া, পাতলা পায়খানা], bn_roman: [diarrhoea, patla paykhana]}
+  D0007: {bn: [কোষ্ঠকাঠিন্য, কোষ্ঠবদ্ধতা], bn_roman: [koshthokathinno, kosto kathinno]}
+  D0008: {bn: [অর্শ, পাইলস, অর্শরোগ], bn_roman: [orsho, piles]}
+  D0009: {bn: [বমি বমি ভাব, বমি], bn_roman: [bomi bomi vab, bomi]}
+  D0010: {bn: [কৃমি, পেটে কৃমি], bn_roman: [krimi, pete krimi]}
+  D0011: {bn: [অরুচি, ক্ষুধামন্দা, বদহজম], bn_roman: [oruchi, khudha monda]}
+  D0012: {bn: [হেপাটাইটিস, যকৃতের প্রদাহ], bn_roman: [hepatitis]}
+  D0013: {bn: [লিভার সিরোসিস, যকৃতের সিরোসিস], bn_roman: [cirrhosis]}
+  D0014: {bn: [সর্দি, ঠান্ডা লাগা, প্রতিশ্যায়], bn_roman: [sordi, thanda laga]}
+  D0015: {bn: [ইনফ্লুয়েঞ্জা, ফ্লু], bn_roman: [influenza, flu]}
+  D0016: {bn: [হুপিং কাশি, ঘুংড়ি কাশি], bn_roman: [whooping cough, ghungri kashi]}
+  D0017: {bn: [নিউমোনিয়া], bn_roman: [niumonia]}
+  D0018: {bn: [ব্রংকাইটিস, কাশি], bn_roman: [bronchitis, kashi]}
+  D0019: {bn: [হাঁপানি, অ্যাজমা], bn_roman: [hapani, asthma]}
+  D0020: {bn: [রাইনাইটিস, নাক দিয়ে পানি পড়া, সর্দি], bn_roman: [rhinitis, sordi]}
+  D0021: {bn: [প্রস্রাবে জ্বালাপোড়া, মূত্রকৃচ্ছ্র], bn_roman: [proshrabe jala pora]}
+  D0022: {bn: [প্রস্রাব আটকে যাওয়া, মূত্রাঘাত], bn_roman: [proshrab atke jawa]}
+  D0023: {bn: [কিডনিতে পাথর, মূত্রথলিতে পাথর, পাথরি], bn_roman: [kidney te pathor, pathri]}
+  D0024: {bn: [প্রস্রাবে রক্ত], bn_roman: [proshrabe rokto]}
+  D0025: {bn: [বিছানায় প্রস্রাব, শয্যামূত্র], bn_roman: [bichanay proshrab]}
+  D0026: {bn: [ঘন ঘন প্রস্রাব], bn_roman: [ghono ghono proshrab]}
+  D0027: {bn: [প্রস্রাবের সংক্রমণ, ইউটিআই], bn_roman: [proshraber songkromon, uti]}
+  D0028: {bn: [ডায়াবেটিস ইনসিপিডাস, বহুমূত্র], bn_roman: [diabetes insipidus]}
+  D0029: {bn: [ডায়াবেটিস, বহুমূত্র, মধুমেহ], bn_roman: [diabetes, dayabetis, modhumeho]}
+  D0030: {bn: [খোস পাঁচড়া, পামা, চুলকানি], bn_roman: [khos pachra, chulkani]}
+  D0031: {bn: [দাদ], bn_roman: [dad, daud]}
+  D0032: {bn: [একজিমা, বিচর্চিকা, চর্মরোগ], bn_roman: [eczema, ekjima]}
+  D0033: {bn: [ব্রণ, মুখে ব্রণ], bn_roman: [bron, brono]}
+  D0034: {bn: [সোরিয়াসিস, একাকুষ্ঠ], bn_roman: [psoriasis, soriasis]}
+  D0035: {bn: [শ্বেতী, শ্বেতকুষ্ঠ, ধবল], bn_roman: [sheti, shetkushtho, dhobol]}
+  D0036: {bn: [আমবাত, শীতপিত্ত, চুলকানি ফুসকুড়ি], bn_roman: [amobat, shitopitto]}
+  D0037: {bn: [গনোরিয়া], bn_roman: [gonoria]}
+  D0038: {bn: [সিফিলিস, ফিরঙ্গ], bn_roman: [siphilis, firongo]}
+  D0039: {bn: [শ্বেতপ্রদর, সাদা স্রাব], bn_roman: [shwetoprodor, sada srab]}
+  D0040: {bn: [মাসিকের ব্যথা, কষ্টার্তব], bn_roman: [masiker betha]}
+  D0041: {bn: [প্রসূতি রোগ, সূতিকা রোগ], bn_roman: [sutika rog]}
+  D0042: {bn: [অনিয়মিত মাসিক, কম মাসিক], bn_roman: [oniyomito masik]}
+  D0043: {bn: [স্মৃতিশক্তি কমে যাওয়া, ভুলে যাওয়া], bn_roman: [smritishokti kome jawa]}
+  D0044: {bn: [প্যারালাইসিস, পক্ষাঘাত], bn_roman: [paralysis, pokkhaghat]}
+  D0045: {bn: [অনিদ্রা, ঘুম না হওয়া], bn_roman: [onidra, ghum na howa]}
+  D0046: {bn: [রিউমাটয়েড আর্থ্রাইটিস, আমবাত, বাত], bn_roman: [baat, amobat]}
+  D0047: {bn: [সায়াটিকা, কোমর ব্যথা, গৃধ্রসী], bn_roman: [sciatica, komor betha]}
+  D0048: {bn: [স্নায়বিক দুর্বলতা], bn_roman: [snayobik durbolota]}
+  D0049: {bn: [বাত, বাতের ব্যথা], bn_roman: [baat, bater betha]}
+  D0050: {bn: [গেঁটে বাত, বাতরক্ত], bn_roman: [gete baat, batrokto]}
+  D0051: {bn: [কাশি, কাস], bn_roman: [kashi, kash]}
+  D0052: {bn: [হাঁপানি, তমক শ্বাস, অ্যাজমা], bn_roman: [hapani, asthma]}
+  D0053: {bn: [অম্লপিত্ত, অ্যাসিডিটি, বুক জ্বালা], bn_roman: [omlopitto, acidity, buk jala]}
+  D0054: {bn: [জলোদর, পেটে পানি জমা], bn_roman: [jolodor, pete pani]}
+  D0055: {bn: [আমবাত, রিউমাটয়েড আর্থ্রাইটিস], bn_roman: [amobat]}
+  D0056: {bn: [জ্বর], bn_roman: [jor, jwor]}
+  D0057: {bn: [ডেঙ্গু জ্বর], bn_roman: [dengue]}
+  D0058: {bn: [রক্তস্বল্পতা, পাণ্ডু, অ্যানিমিয়া], bn_roman: [roktoswolpota, anemia]}
+  D0059: {bn: [সোরিয়াসিস, একাকুষ্ঠ], bn_roman: [psoriasis]}
+  D0060: {bn: [জন্ডিস, কামলা, ন্যাবা], bn_roman: [jondis, naba]}
+  D0061: {bn: [হাইপোথাইরয়েডিজম, থাইরয়েড], bn_roman: [thyroid]}
+  D0062: {bn: [ডায়াবেটিস, মধুমেহ], bn_roman: [diabetes, modhumeho]}
+  D0063: {bn: [স্থূলতা, মোটা হওয়া, ওজন বেশি], bn_roman: [sthulota, mota howa]}
+  D0064: {bn: [অর্শ, পাইলস], bn_roman: [orsho, piles]}
+  D0065: {bn: [ডায়রিয়া, অতিসার, পাতলা পায়খানা], bn_roman: [diarrhoea, otisar]}
+  D0066: {bn: [ভগন্দর, ফিস্টুলা], bn_roman: [bhogondor, fistula]}
+  D0067: {bn: [কৃমি], bn_roman: [krimi]}
+  D0068: {bn: [ফিশার, মলদ্বারে ফাটল, পরিকর্তিকা], bn_roman: [fissure]}
+  D0069: {bn: [অনিদ্রা, ঘুম না হওয়া], bn_roman: [onidra]}
+  D0070: {bn: [মৃগী, অপস্মার], bn_roman: [mrigi]}
+  D0071: {bn: [বিষণ্ণতা, ডিপ্রেশন], bn_roman: [bishonnota, depression]}
+  D0072: {bn: [মূত্রপাথরি, কিডনিতে পাথর, অশ্মরী], bn_roman: [pathri]}
+  D0073: {bn: [কিডনি বিকল, মূত্রাঘাত], bn_roman: [kidney bikol]}
+  D0074: {bn: [প্রোস্টেট বড় হওয়া], bn_roman: [prostate]}
+  D0075: {bn: [অতিরিক্ত মাসিক, রক্তপ্রদর, অসৃগদর], bn_roman: [roktoprodor]}
+  D0076: {bn: [মাসিকের ব্যথা, কষ্টার্তব], bn_roman: [masiker betha]}
+  D0077: {bn: [মাসিকের ব্যথা ও অতিরিক্ত রক্তপাত], bn_roman: []}
+  D0078: {bn: [শ্বেতপ্রদর, সাদা স্রাব], bn_roman: [shwetoprodor, sada srab]}
+  D0079: {bn: [ফ্রোজেন শোল্ডার, কাঁধ জমে যাওয়া], bn_roman: [frozen shoulder]}
+  D0080: {bn: [কোমর ব্যথা, কটিগ্রহ], bn_roman: [komor betha]}
+  D0081: {bn: [সায়াটিকা, গৃধ্রসী], bn_roman: [sciatica]}
+  D0082: {bn: [স্ট্রোক], bn_roman: [stroke]}
+  D0083: {bn: [পক্ষাঘাত, স্ট্রোক], bn_roman: [pokkhaghat, stroke]}
+  D0084: {bn: [স্ট্রোক], bn_roman: [stroke]}
+  D0085: {bn: [স্ট্রোক], bn_roman: [stroke]}
+  D0086: {bn: [স্ট্রোক], bn_roman: [stroke]}
+  D0087: {bn: [অস্টিওআর্থ্রাইটিস, হাঁটু ব্যথা, সন্ধিবাত], bn_roman: [hatu betha]}
+  D0088: {bn: [গেঁটে বাত, বাতরক্ত], bn_roman: [gete baat]}
+  D0089: {bn: [চোখ ওঠা, কনজাংটিভাইটিস], bn_roman: [chokh otha]}
+  D0090: {bn: [গ্লুকোমা, চোখে চাপ], bn_roman: [glaucoma]}
+  D0091: {bn: [মাড়ির রোগ, দাঁতের মাড়ি ফোলা], bn_roman: [marir rog]}
+  D0092: {bn: [মুখে ঘা, মুখপাক], bn_roman: [mukhe gha]}
+  D0093: {bn: [সর্দি, প্রতিশ্যায়, নাক দিয়ে পানি পড়া], bn_roman: [sordi]}
+  D0094: {bn: [মাথাব্যথা, শিরঃশূল], bn_roman: [matha betha]}
+  D0095: {bn: [ম্যালেরিয়া], bn_roman: [malaria]}
+  D0097: {bn: [রক্তে চর্বি বেশি, কোলেস্টেরল], bn_roman: [cholesterol]}
+  D0098: {bn: [গেঁটে বাত, গাউট], bn_roman: [gete baat, gout]}
+  D0099: {bn: [ফ্যাটি লিভার, যকৃতে চর্বি], bn_roman: [fatty liver]}
+  D0100: {bn: [স্থূলতা, মোটা হওয়া], bn_roman: [mota howa, obesity]}
+  D0101: {bn: [চর্মরোগ, একজিমা, ডার্মাটাইটিস], bn_roman: [eczema]}
+  D0102: {bn: [সোরিয়াসিস], bn_roman: [psoriasis]}
+  D0103: {bn: [আমবাত, শীতপিত্ত], bn_roman: [amobat]}
+  D0104: {bn: [শ্বেতী, ধবল], bn_roman: [sheti, dhobol]}
+  D0108: {bn: [দাদ, ছত্রাক সংক্রমণ], bn_roman: [dad, daud]}

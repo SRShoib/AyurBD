@@ -1,0 +1,246 @@
+{
+ "pages": 71,
+ "table_pages": 41,
+ "reference_only_pages": [
+  68,
+  69,
+  70
+ ],
+ "rows": 702,
+ "diseases": 50,
+ "unclear_cells": 0,
+ "rows_with_unclear": 0,
+ "dose_inferred": 44,
+ "dose_inferred_suspect": 30,
+ "dose_ambiguous": 4,
+ "form_ambiguous": 39,
+ "route_ambiguous": 21,
+ "dose_suspect": 52,
+ "route_conflict": 20,
+ "note_scope_block": 624,
+ "ocr_disagreements": 4,
+ "rows_blocked_by_red_flags": 169,
+ "diseases_by_red_flag": {
+  "Cirrhosis of Liver": {
+   "rows": 16,
+   "pages": [
+    29
+   ],
+   "red_flags": [
+    "liver_disease"
+   ]
+  },
+  "Firongo (Syphilis)": {
+   "rows": 18,
+   "pages": [
+    52
+   ],
+   "red_flags": [
+    "std"
+   ]
+  },
+  "Gonorrhoea": {
+   "rows": 18,
+   "pages": [
+    51,
+    52
+   ],
+   "red_flags": [
+    "std"
+   ]
+  },
+  "Haematemesis & malena due to peptic ulcer disease": {
+   "rows": 10,
+   "pages": [
+    23
+   ],
+   "red_flags": [
+    "severe_bleeding",
+    "blood_in_stool"
+   ]
+  },
+  "Haematuria": {
+   "rows": 14,
+   "pages": [
+    38
+   ],
+   "red_flags": [
+    "haematuria"
+   ]
+  },
+  "Hepatitis": {
+   "rows": 16,
+   "pages": [
+    28,
+    29
+   ],
+   "red_flags": [
+    "liver_disease"
+   ]
+  },
+  "Leucorrhoea (Seto Prodor)-PID": {
+   "rows": 19,
+   "pages": [
+    54
+   ],
+   "red_flags": [
+    "pid"
+   ]
+  },
+  "Paralysis": {
+   "rows": 15,
+   "pages": [
+    60
+   ],
+   "red_flags": [
+    "stroke"
+   ]
+  },
+  "Pneumonia": {
+   "rows": 7,
+   "pages": [
+    32
+   ],
+   "red_flags": [
+    "pneumonia"
+   ]
+  },
+  "Retention of Urine": {
+   "rows": 12,
+   "pages": [
+    36,
+    37
+   ],
+   "red_flags": [
+    "urinary_retention"
+   ]
+  },
+  "Sutika Roga (Puerperal disease)": {
+   "rows": 16,
+   "pages": [
+    56
+   ],
+   "red_flags": [
+    "postpartum"
+   ]
+  },
+  "Whooping cough": {
+   "rows": 8,
+   "pages": [
+    32
+   ],
+   "red_flags": [
+    "whooping_cough"
+   ]
+  }
+ },
+ "diseases_not_flagged": [
+  "Acne vulgaris (Bron)",
+  "Bed Wetting (Nocturnal enuresis)",
+  "Bronchial asthma",
+  "Bronchitis",
+  "Common cold (pratisyaya)",
+  "Constipation",
+  "Diabetes incipidus",
+  "Diabetes melitus",
+  "Diarrhoea",
+  "Duodenal Ulcer & Gastric Ulcer (DU & GU)",
+  "Dysentery",
+  "Dysmenorrhoea",
+  "Dyspepsia / Anorexia",
+  "Dysuria",
+  "Eczema/Dermatitis (Vicharchika)",
+  "Frequency of Micturition",
+  "Gout (Bat rakta)",
+  "Helminthiasis",
+  "Hyper acidity",
+  "Indigestion",
+  "Influenza",
+  "Insomnia",
+  "Leucoderma/ Vitiligo (Shet kustha)",
+  "Loss of memory",
+  "Nausea & Vomiting",
+  "Nervous debility",
+  "Oligomenorrhoea",
+  "Piles/ Hemorrhoids",
+  "Psoriasis (Cka-Kushta)",
+  "Rheumatism",
+  "Rheumatoid Arthritis",
+  "Rhinitis",
+  "Ringworm (Dad)",
+  "Scabies ( Khosh pachra/pama)",
+  "Sciatica/ Lumbago",
+  "Stone in the Kidney or Urinary bladder",
+  "UTI",
+  "Urticaria (Shitopitto)"
+ ],
+ "rows_with_hazard": 50,
+ "hazard_rows_by_kind": {
+  "practitioner_only": 18,
+  "dose_dependent": 11,
+  "toxic": 15,
+  "heavy_metal": 7
+ },
+ "hazard_rows_by_id": {
+  "abrus_precatorius": {
+   "kind": "toxic",
+   "rows": 3
+  },
+  "bach": {
+   "kind": "practitioner_only",
+   "rows": 8
+  },
+  "bhallataka": {
+   "kind": "practitioner_only",
+   "rows": 1
+  },
+  "datura": {
+   "kind": "toxic",
+   "rows": 7
+  },
+  "erando_oil": {
+   "kind": "dose_dependent",
+   "rows": 11
+  },
+  "gloriosa_superba": {
+   "kind": "toxic",
+   "rows": 1
+  },
+  "handa_maruta": {
+   "kind": "toxic",
+   "rows": 1
+  },
+  "haratala": {
+   "kind": "heavy_metal",
+   "rows": 5
+  },
+  "makaradhwaja": {
+   "kind": "heavy_metal",
+   "rows": 2
+  },
+  "manashila": {
+   "kind": "practitioner_only",
+   "rows": 1
+  },
+  "opium": {
+   "kind": "practitioner_only",
+   "rows": 2
+  },
+  "parada": {
+   "kind": "practitioner_only",
+   "rows": 1
+  },
+  "sarpagandha": {
+   "kind": "practitioner_only",
+   "rows": 3
+  },
+  "strychnos_nux_vomica": {
+   "kind": "toxic",
+   "rows": 3
+  },
+  "swarna_sindur": {
+   "kind": "practitioner_only",
+   "rows": 2
+  }
+ }
+}
