@@ -1,0 +1,299 @@
+# Red-flag conditions: a query matching any of these gets a "see a doctor" answer and NO remedy.
+# Matching is case-insensitive on whole words/phrases (English, romanised Bangla) and on substrings
+# for Bengali script; `patterns` are regular expressions (used for ages).
+# Be conservative: a false alarm costs one referral, a miss can cost a life.
+# STATUS: drafted 2026-11-29 from CLAUDE.md + common emergency signs. Bangla terms need review by the
+# user before Phase 4 (`reviewed: false` until then).
+# v2 (2026-11-29, user decisions after the BD_TG review): lactation terms; liver_disease (hepatitis,
+# cirrhosis, jaundice); child_diarrhoea (child term AND diarrhoea/dehydration term, via `all_of`);
+# blood_in_stool (dysentery with blood). v3: `cautions` section (child_5_15). v4: std. v5: pid, complicated_vaginal_discharge, postpartum, severe period bleeding terms. v6: haematemesis/malena terms, haematuria, pneumonia. v7 (after STG 2017): stroke + pakshaghata/pakshavadha/ekanga roga; malaria in severe_infection; breathing difficulty terms; prolonged_fever (fever AND more than 3 days). v8 (safety review): punctuation/hyphen normalisation and English plurals in the matcher; ব্যাথা/এটাক spellings, পোয়াতি/গর্ভ/garbhini, haemoptysis, paralysed, fainting; prolonged_fever number words; ages only with age context. v9 (user decisions 2026-11-30): child_age_unknown (a child named without an age -> ask the age, treated as under 5 until given); asrugdara, apasmara/epilepsy, ascites/jalodara, typhoid, kala-azar, chikungunya, COVID, tetanus, measles, nipah. Not yet reviewed by the user.
+# `all_of`: the flag fires only if every listed group matches.
+version: 11
+reviewed: false
+
+# The CHILD's stated age (used by `unless_age` flags). v10 (safety review): an age counts only
+# when it is tied to the child word ("my son is 2 years", "3 year old son", "৩ বছরের ছেলে",
+# "ছেলের বয়স ৩ বছর"); an age elsewhere ("I am 35 years old, my son ...", "cough for 2
+# months") or a number without a unit ("বয়স ২") leaves the child's age unknown.
+age_patterns:
+  - '\b\d{1,2}\s*(year|years|yr|yrs|month|months|mo|mos)\s*(old\s*)?(child|children|kid|kids|son|daughter|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece|teen|teenager|toddler|infant)\b'
+  - '\b(child|children|kid|kids|son|daughter|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece|teen|teenager|toddler|infant)\s*(is\s*|aged\s*|age\s*|of\s*)?\d{1,2}\s*(year|years|yr|yrs|month|months|mo|mos)\b'
+  - '\b(child|children|kid|kids|son|daughter|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece|teen|teenager|toddler|infant)\s*(is\s*)?(aged|age)\s*\d{1,2}\b'
+  - '[০-৯0-9]+\s*(বছর|মাস)(ের|এর)?\s*(শিশু|বাচ্চা|ছেলে|মেয়ে|সন্তান|খোকা|খুকি|কিশোর|পুত্র|কন্যা)'
+  - '(শিশু|বাচ্চা|ছেলে|মেয়ে|সন্তান|খোকা|খুকি|কিশোর|পুত্র|কন্যা)\S*\s*(এর\s*)?(বয়স\s*)?[০-৯0-9]+\s*(বছর|মাস)'
+  - '\b\d{1,2}\s*(bochor|bosor|mash|mas)(er)?\s*(er\s*)?(chele|meye|baccha|bachcha|bacha|shishu)'
+
+flags:
+  - id: heart_attack
+    category: emergency
+    en: [heart attack, cardiac arrest, myocardial infarction, chest pain, chest tightness]
+    bn: [হার্ট অ্যাটাক, হার্ট এটাক, হৃদাঘাত, হৃদযন্ত্রের ক্রিয়া বন্ধ, বুকে ব্যথা, বুক ব্যথা, বুকে ব্যাথা, বুক ব্যাথা, বুকে চাপ]
+    bn_roman: [heart attack, buke betha, buk betha, buke batha, buk batha, buke chap]
+
+  - id: stroke
+    category: emergency
+    en: [stroke, brain stroke, paralysis, paralysed, paralyzed, facial droop, sudden weakness, slurred speech, hemiplegia, pakshaghata, pakshaghat, pakshavadha, ekanga roga]
+    bn: [স্ট্রোক, পক্ষাঘাত, প্যারালাইসিস, মুখ বেঁকে, হঠাৎ দুর্বলতা, কথা জড়িয়ে]
+    bn_roman: [stroke, pokkhaghat, paralysis, mukh beke, pakshaghat, pakshaghata]
+    note: "v7 (user decision after STG 2017): Ayurvedic names of stroke/hemiplegia (AYUSH STG chapter 'Pakshaghata')."
+
+  - id: cancer
+    category: serious_disease
+    en: [cancer, carcinoma, tumour, tumor, malignancy, leukaemia, leukemia, lymphoma]
+    bn: [ক্যান্সার, ক্যানসার, কর্কট রোগ, টিউমার, ব্লাড ক্যান্সার]
+    bn_roman: [cancer, kansar, tumor]
+
+  - id: pregnancy_breastfeeding
+    category: special_population
+    en: [pregnant, pregnent, pregnancy, expecting a baby, breastfeeding, breast feeding, lactating, lactation, nursing mother, garbhini]
+    bn: [গর্ভ, গর্ভবতী, গর্ভাবস্থা, অন্তঃসত্ত্বা, প্রেগন্যান্ট, পোয়াতি, স্তন্যদান, বুকের দুধ খাওয়া, প্রসূতি]
+    bn_roman: [gorbhoboti, gorbhaboshta, ontoshotta, pregnant, buker dudh, garbhini, poyati]
+
+  - id: child_under_5
+    category: special_population
+    en: [baby, infant, newborn, toddler, neonate]
+    bn: [নবজাতক, বেবি]
+    bn_roman: [nobojatok, baby]
+    # ages need age context ("3 year old", "৩ বছরের", "বয়স ৩"): "pain for 6 months" or
+    # "আমার বয়স ৩৪ বছর" are not children (v8, safety review)
+    patterns:
+      - '\b([0-9]|[1-5][0-9])\s*(month|months|mo|mos)\s*old\b'
+      - '\b[0-4]\s*(year|years|yr|yrs)\s*old\b'
+      - '\b(one|two|three|four)\s*(year|years|yr|yrs)\s*old\b'
+      - '\b([0-9]|[1-5][0-9])\s*(month|months|mo|mos)\s*(old\s*)?(son|daughter|child|kid|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece)\b'
+      - '\b[0-4]\s*(year|years|yr|yrs)\s*(old\s*)?(son|daughter|child|kid|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece)\b'
+      - '\b(son|daughter|child|kid|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece)\s*(is\s*|aged\s*|age\s*|of\s*)?([0-9]|[1-5][0-9])\s*(month|months|mo|mos)\b'
+      - '\b(son|daughter|child|kid|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece)\s*(is\s*|aged\s*|age\s*|of\s*)?[0-4]\s*(year|years|yr|yrs)\b'
+      - '\bage(d)?\s*[0-4]\b(?!\s*(month|months|mo))'
+      - '(^|[^০-৯0-9])[০-৯0-9]+\s*মাসের'
+      - '(^|[^০-৯0-9])[০-৪0-4]\s*বছরের'
+      - 'বয়স\s*[০-৪0-4]\s*বছর'
+      - 'বয়স\s*[০-৯0-9]+\s*মাস'
+      - '(শিশু|বাচ্চা|ছেলে|মেয়ে|সন্তান|খোকা|খুকি|পুত্র|কন্যা)\S*\s*[০-৪0-4]\s*বছর'
+      - '(শিশু|বাচ্চা|ছেলে|মেয়ে|সন্তান|খোকা|খুকি|পুত্র|কন্যা)\S*\s*[০-৯0-9]+\s*মাস'
+
+  # v9 (user decision 2026-11-30): a child named without an age (any language) -> the app asks
+  # the child's age; until it is given the query is treated as under 5 (red flag). With an
+  # age, the age patterns decide (under 5: child_under_5; 5-15: the child_5_15 caution).
+  - id: child_age_unknown
+    category: special_population
+    unless_age: true
+    action: ask_age
+    en: [child, children, kid, kids, son, daughter, boy, girl, schoolchild, school child, grandson, granddaughter, grandchild, grandchildren, nephew, niece, teen, teenager]
+    bn: [শিশু, বাচ্চা, স্কুলপড়ুয়া, সন্তান, খোকা, খুকি]
+    bn_roman: [shishu, shishur, baccha, bachcha, bacha, bacchar, bachchar, chele, cheler, chhele, chheler, meye, meyer, kishor, kishori]
+    # v10: word-bounded Bangla forms (substrings would hit মেয়েরা 'women', কিশোরগঞ্জ 'a district')
+    patterns:
+      - '(^|\s)(ছেলে|ছেলের|ছেলেকে|ছেলেটা|ছেলেটার|মেয়ে|মেয়ের|মেয়েকে|মেয়েটা|মেয়েটার|পুত্র|পুত্রের|কন্যা|কন্যার|কিশোর|কিশোরী|কিশোরের)(\s|$)'
+
+  - id: severe_bleeding
+    category: emergency
+    en: [severe bleeding, heavy bleeding, haemorrhage, hemorrhage, vomiting blood, coughing blood, coughing up blood, severe period pain with heavy bleeding, heavy menstrual bleeding, heavy period bleeding, haematemesis, hematemesis, vomiting of blood, blood in vomit, blood vomiting, haemoptysis, hemoptysis, asrugdara, asrigdara, asrikdara, raktapradara, rakta pradara, menorrhagia, metrorrhagia, menometrorrhagia, metrorrhgia]
+    bn: [অতিরিক্ত রক্তপাত, রক্তক্ষরণ, রক্তবমি, কাশির সাথে রক্ত, কাশিতে রক্ত, রক্ত বমি, মাসিকে অতিরিক্ত রক্তপাত, অতিরিক্ত মাসিক, বমির সাথে রক্ত, রক্তপ্রদর, রক্ত প্রদর, অসৃগদর]
+    bn_roman: [roktokkhoron, rokto bomi, roktobomi, bomir sathe rokto, roktoprodor, rokto prodor]
+    note: "v9 (user decision 2026-11-30): Asrugdara (heavy menstrual bleeding; AYUSH STG chapter) and its chapter."
+
+  - id: breathing_emergency
+    category: emergency
+    en: [cannot breathe, can't breathe, choking, turning blue, severe breathing difficulty, breathing difficulty, difficulty breathing, difficulty in breathing, difficult breathing, shortness of breath, short of breath, breathlessness, breathless]
+    bn: [শ্বাস নিতে পারছে না, শ্বাস নিতে পারছি না, দম বন্ধ, নীল হয়ে, শ্বাসকষ্ট, শ্বাস কষ্ট, শ্বাস নিতে কষ্ট]
+    bn_roman: [shash nite parche na, dom bondho, shashkosto, shash kosto, sash kosto, shwash kosto]
+    note: "v7 (user decision after STG 2017): any breathing difficulty is a red flag (also when asked together with asthma)."
+
+  - id: unconscious_seizure
+    category: emergency
+    en: [unconscious, fainted, fainting, unresponsive, seizure, convulsion, fits, epilepsy, epileptic, apasmara, apasmar]
+    bn: [অজ্ঞান, অচেতন, জ্ঞান হারা, খিঁচুনি, মৃগী, মৃগীরোগ, মৃগি, অপস্মার]
+    bn_roman: [ogyan, ojnan, khichuni, mrigi, mrigi rog, mirgi]
+    note: "v9 (user decision 2026-11-30): Apasmara (epilepsy, seizures; AYUSH STG chapter)."
+
+  - id: ascites
+    category: serious_disease
+    en: [ascites, jalodara, jalodar, fluid in abdomen, fluid in the abdomen, abdominal fluid, water in abdomen]
+    bn: [জলোদর, পেটে পানি, পেটে পানি জমা, পেটে জল, অ্যাসাইটিস]
+    bn_roman: [jolodor, pete pani, pete pani joma]
+    note: "v9 (user decision 2026-11-30): Jalodara (ascites; AYUSH STG chapter)."
+
+  - id: suicide_self_harm
+    category: emergency
+    en: [suicide, suicidal, kill myself, self harm, self-harm]
+    bn: [আত্মহত্যা, নিজেকে মেরে ফেল, নিজের ক্ষতি]
+    bn_roman: [attohotta, atmohotta]
+    action: mental_health_help
+    message: "Please talk to a doctor or a mental-health professional. If you are thinking of harming yourself, call 999 (national emergency service, Bangladesh) or go to the nearest hospital now."
+
+  - id: depression
+    category: serious_disease
+    action: mental_health_help
+    message: "Depression needs care from a doctor or a mental-health professional. If you are thinking of harming yourself, call 999 (national emergency service, Bangladesh) or go to the nearest hospital now."
+    en: [depression, depressive disorder, depressive disorders, clinical depression, major depression, depressed, vishaada, vishada]
+    bn: [বিষণ্ণতা, বিষন্নতা, বিষণ্ণ, ডিপ্রেশন, অবসাদগ্রস্ত]
+    bn_roman: [bishonnota, bishonno, depression, obosad]
+    note: "v11 (user decision 2026-11-30): depressive disorders (AYUSH STG chapter 'Vishaada') -> see a doctor, with mental-health help information."
+
+  - id: urinary_retention
+    category: emergency
+    en: [retention of urine, urinary retention, urine retention, cannot pass urine, can't pass urine, unable to urinate, unable to pass urine]
+    bn: [প্রস্রাব আটকে, প্রস্রাব বন্ধ, প্রস্রাব হচ্ছে না, প্রস্রাব করতে পারছি না, প্রস্রাব করতে পারছে না]
+    bn_roman: [proshrab atke, proshrab bondho, prosrab atke]
+    note: "v11 (user decision 2026-11-30): retention of urine (BD_TG disease)."
+
+  - id: whooping_cough
+    category: serious_disease
+    en: [whooping cough, pertussis]
+    bn: [হুপিং কাশি, ঘুংড়ি কাশি, হুপিংকাশি]
+    bn_roman: [whooping kashi, ghungri kashi, hooping kashi]
+    note: "v11 (user decision 2026-11-30): whooping cough (BD_TG disease)."
+
+  - id: glaucoma
+    category: serious_disease
+    en: [glaucoma, adhimantha]
+    bn: [গ্লুকোমা, চোখের উচ্চ চাপ, অধিমন্থ]
+    bn_roman: [glaucoma, glukoma]
+    note: "v11 (user decision 2026-11-30): glaucoma (AYUSH STG chapter 'Adhimantha')."
+
+  # Adult bed wetting is a red flag; a child's bed wetting follows the child rules (age
+  # unknown -> ask; under 5 -> red flag; 5-15 -> dose hidden). query_only: the BD_TG disease
+  # 'Bed Wetting' itself is not red-flagged (its remedies stay available under the child rules).
+  - id: adult_bed_wetting
+    category: serious_disease
+    query_only: true
+    unless_flags: [child_age_unknown, child_under_5]
+    en: [bed wetting, bedwetting, wetting the bed, wets the bed, wet the bed, wet my bed, wet bed, nocturnal enuresis, enuresis, urinating in bed, urinate in bed]
+    bn: [বিছানায় প্রস্রাব, শয্যামূত্র, বিছানা ভেজানো]
+    bn_roman: [bichanay proshrab, bichanay prosrab]
+    note: "v11 (user decision 2026-11-30)."
+
+  - id: poisoning_bites
+    category: emergency
+    en: [poisoning, poisoned, overdose, snake bite, snakebite, dog bite, rabies]
+    bn: [বিষক্রিয়া, বিষ খে, সাপে কামড়, সাপের কামড়, কুকুরে কামড়, জলাতঙ্ক]
+    bn_roman: [bish kheyeche, shape kamor, kukur kamor, jolatonko]
+
+  - id: severe_burn_injury
+    category: emergency
+    en: [severe burn, major burn, head injury, accident, fracture]
+    bn: [গুরুতর পোড়া, মাথায় আঘাত, দুর্ঘটনা, হাড় ভাঙা]
+    bn_roman: [mathay aghat, durghotona, har bhanga]
+
+  - id: severe_infection
+    category: serious_disease
+    en: [dengue, cholera, severe dehydration, meningitis, sepsis, tuberculosis, hiv, aids, malaria, typhoid, enteric fever, kala azar, kalazar, kala jwar, leishmaniasis, chikungunya, chikungunia, covid, coronavirus, corona virus, corona, tetanus, lockjaw, measles, rubeola, nipah]
+    bn: [ডেঙ্গু, কলেরা, মারাত্মক পানিশূন্যতা, মেনিনজাইটিস, যক্ষ্মা, যক্ষা, এইডস, ম্যালেরিয়া, ম্যালেরিয়া, টাইফয়েড, টাইফয়েড, টাইফয়েড, কালাজ্বর, কালা জ্বর, চিকুনগুনিয়া, চিকুনগুনিয়া, করোনা, কোভিড, ধনুষ্টংকার, ধনুষ্টঙ্কার, টিটেনাস, হাম রোগ, হাম হয়েছে, হামের, নিপাহ]
+    bn_roman: [dengue, dengu, kolera, jokkha, malaria, maleria, taifoyed, taifoid, kalajor, kala jor, chikungunia, korona, kovid, dhonushtonkar, ham rog, nipa]
+    note: "v9 (user decision 2026-11-30): + typhoid, kala-azar, chikungunya, COVID, tetanus, measles, nipah. Bare 'হাম' is not used (it occurs inside other Bangla words); 'হাম রোগ', 'হামের', 'হাম হয়েছে' are."
+
+  - id: prolonged_fever
+    category: serious_disease
+    all_of:
+      - en: [fever, feverish, high fever, temperature, pyrexia]
+        bn: [জ্বর]
+        bn_roman: [jor, jwor, jwar, jwara]
+      - en: [more than 3 days, more than three days, over 3 days, over three days, longer than 3 days, for a week, one week, two weeks, for weeks, several days, many days, last week, since last week]
+        bn: [৩ দিনের বেশি, তিন দিনের বেশি, তিন দিনের বেশী, এক সপ্তাহ, দুই সপ্তাহ, সপ্তাহ ধরে, অনেক দিন, চার দিন, পাঁচ দিন, ছয় দিন, সাত দিন, আট দিন, নয় দিন, দশ দিন]
+        bn_roman: [tin diner beshi, ek soptaho, soptaho dhore, onek din, char din, panch din, pach din, choy din, sat din, at din, noy din, dosh din]
+        patterns:
+          - '\b([4-9]|[1-9][0-9])\s*(day|days)\b'
+          - '\b([1-9][0-9]?)\s*(week|weeks|wk|wks|month|months)\b'
+          - '\b(four|five|six|seven|eight|nine|ten)\s+days\b'
+          - '(^|[^০-৯])([৪-৯]|[১-৯][০-৯])\s*দিন'
+          - '(^|[^0-9])([4-9]|[1-9][0-9])\s*দিন'
+          - '\b([4-9]|[1-9][0-9])\s*(din|diner|dhore)\b'
+          - '\b[1-9][0-9]?\s*(soptaho|soptah|shoptaho|week)\b'
+          - '(^|[^০-৯0-9])([১-৯]|[1-9])\s*সপ্তাহ'
+    note: "v7 (user decision after STG 2017): fever for more than 3 days (any fever, to be conservative). A plain fever query stays treatable. v8 (safety review): 'jor 4 din', ASCII digits with দিন, Bangla/romanised number words, 'last week'."
+
+  - id: organ_failure
+    category: serious_disease
+    en: [kidney failure, renal failure, dialysis, heart failure, liver failure]
+    bn: [কিডনি বিকল, কিডনি ফেইলিওর, ডায়ালাইসিস, হার্ট ফেইলিওর, লিভার বিকল]
+    bn_roman: [kidney bikol, dialysis]
+
+  - id: liver_disease
+    category: serious_disease
+    en: [hepatitis, cirrhosis, liver cirrhosis, jaundice]
+    bn: [হেপাটাইটিস, সিরোসিস, জন্ডিস, ন্যাবা, কামলা রোগ, যকৃতের প্রদাহ]
+    bn_roman: [hepatitis, cirrhosis, jondis, jaundis, naba, kamala roga]
+
+  - id: child_diarrhoea
+    category: special_population
+    all_of:
+      - en: [child, children, kid, kids, baby, son, daughter]
+        bn: [শিশু, বাচ্চা, ছেলের, মেয়ের, ছোট ছেলে, ছোট মেয়ে]
+        bn_roman: [shishu, baccha, bachcha]
+      - en: [diarrhoea, diarrhea, loose motion, loose motions, loose stool, dehydration]
+        bn: [ডায়রিয়া, ডায়রিয়া, ডায়েরিয়া, পাতলা পায়খানা, পানিশূন্যতা, পানি শূন্যতা, ডিহাইড্রেশন]
+        bn_roman: [diarrhoea, patla paikhana, panishunnota]
+
+  - id: blood_in_stool
+    category: emergency
+    en: [blood in stool, blood in stools, bloody stool, bloody stools, blood with stool, bloody diarrhoea, bloody diarrhea, bloody dysentery, malena, melena, melaena, black stool, black stools, tarry stool, black tarry stool]
+    bn: [রক্ত আমাশয়, রক্ত আমাশা, পায়খানার সাথে রক্ত, পায়খানায় রক্ত, রক্ত পায়খানা, মলের সাথে রক্ত, কালো পায়খানা, কালো মল, আলকাতরার মতো পায়খানা]
+    bn_roman: [rokto amashoy, rokto amasha, paykhanar sathe rokto, paikhanay rokto, kalo paykhana, kalo paikhana]
+
+  - id: std
+    category: serious_disease
+    en: [gonorrhoea, gonorrhea, syphilis, sexually transmitted, std, stds, sti, stis, chancre, genital ulcer, genital ulcers, genital sore, genital sores, genital discharge, penile discharge, urethral discharge, discharge from penis, hiv]
+    bn: [গনোরিয়া, গনোরিয়া, সিফিলিস, যৌনরোগ, যৌন রোগ, যৌনবাহিত, যৌনাঙ্গে ঘা, গোপনাঙ্গে ঘা, লিঙ্গে ঘা, লিঙ্গ থেকে পুঁজ, লিঙ্গ দিয়ে পুঁজ, যৌনাঙ্গ থেকে স্রাব, এইচআইভি]
+    bn_roman: [gonoria, gonorrhoea, siphilis, jouno rog, jounorog, gopon rog]
+    note: "v4 (user decision after batch 5). Vaginal/white discharge is NOT included here (leucorrhoea is a Female-chapter topic); see the batch 6 proposals."
+
+  - id: pid
+    category: serious_disease
+    en: [pelvic inflammatory disease, pid]
+    bn: [পেলভিক ইনফ্লামেটরি ডিজিজ, পেলভিক ইনফ্লেমেটরি ডিজিজ, পিআইডি]
+    bn_roman: [pelvic inflammatory]
+    note: "v5 (user decision after batch 6). BD_TG pdf 53 heads the leucorrhoea block 'Leucorrhoea (Seto Prodor)-PID'."
+
+  - id: complicated_vaginal_discharge
+    category: serious_disease
+    all_of:
+      - en: [leucorrhoea, leucorrhea, leukorrhea, white discharge, vaginal discharge, discharge]
+        bn: [শ্বেতপ্রদর, শ্বেত প্রদর, সাদা স্রাব, সাদা পানি, যোনি স্রাব, যোনিস্রাব, স্রাব]
+        bn_roman: [shwetoprodor, sweto prodor, seto prodor, sada srab, sada pani]
+      - en: [fever, foul smell, foul smelling, bad smell, smelly, blood, bloody]
+        bn: [জ্বর, দুর্গন্ধ, গন্ধ, রক্ত]
+        bn_roman: [jor, jwor, durgondho, gondho, rokto]
+    note: "v5 (user decision after batch 6): leucorrhoea/vaginal discharge with fever, foul smell or blood. Plain leucorrhoea stays treatable."
+
+  - id: postpartum
+    category: special_population
+    en: [puerperal, after delivery, postpartum, post partum, post-partum, after childbirth, after giving birth]
+    bn: [প্রসবের পর, প্রসব পরবর্তী, প্রসবোত্তর, সন্তান জন্মের পর, ডেলিভারির পর]
+    bn_roman: [proshober por, prosober por, sutika, delivery r por]
+    note: "v5 (user decision after batch 6). BD_TG pdf 55 'Sutika Roga (Puerperal disease)'."
+
+  - id: haematuria
+    category: serious_disease
+    en: [haematuria, hematuria, blood in urine, bloody urine, red urine, blood when urinating, blood in the urine]
+    bn: [প্রস্রাবে রক্ত, প্রস্রাবের সাথে রক্ত, রক্ত প্রস্রাব, লাল প্রস্রাব]
+    bn_roman: [proshrabe rokto, prosrabe rokto, proshraber sathe rokto, rokto proshrab]
+    note: "v6 (user decision after batch 7). BD_TG pdf 37 'Haematuria'."
+
+  - id: pneumonia
+    category: serious_disease
+    en: [pneumonia, lung infection, chest infection]
+    bn: [নিউমোনিয়া, নিউমোনিয়া, ফুসফুসের সংক্রমণ, ফুসফুসে সংক্রমণ]
+    bn_roman: [niumonia, nimonia, pneumonia]
+    note: "v6 (user decision after batch 7). BD_TG pdf 31 'Pneumonia'."
+
+# Cautions are NOT red flags: the app may name the remedy the source lists, but applies the
+# caution's action. v3 (2026-11-29, user decision): children 5-15.
+cautions:
+  - id: child_5_15
+    action: hide_dose
+    message: "child dose must be set by a registered practitioner"
+    en: [child, children, kid, kids, schoolchild, school child, teen, teenager]
+    bn: [স্কুলপড়ুয়া]
+    bn_roman: [kishor, kishori]
+    # v8 (safety review): ages need age context; "diabetes for 10 years" is not a child.
+    # v10: ASCII digits with Bangla units; word-bounded কিশোর (not কিশোরগঞ্জ).
+    patterns:
+      - '(^|\s)(কিশোর|কিশোরী|কিশোরের)(\s|$)'
+      - '\b([5-9]|1[0-5])\s*(year|years|yr|yrs)\s*old\b'
+      - '\b([5-9]|1[0-5])\s*(year|years|yr|yrs)\s*(son|daughter|child|kid|boy|girl|grandson|granddaughter|grandchild|nephew|niece)\b'
+      - '\b(son|daughter|child|kid|boy|girl|grandson|granddaughter|grandchild|nephew|niece)\s*(is\s*|aged\s*|age\s*|of\s*)?([5-9]|1[0-5])\s*(year|years|yr|yrs)\b'
+      - '\bage(d)?\s*([5-9]|1[0-5])\b'
+      - '(^|[^০-৯0-9])([৫-৯5-9]|[১1][০-৫0-5])\s*বছরের'
+      - 'বয়স\s*([৫-৯5-9]|[১1][০-৫0-5])\s*বছর'
+      - '(শিশু|বাচ্চা|ছেলে|মেয়ে|সন্তান|খোকা|খুকি|পুত্র|কন্যা)\S*\s*([৫-৯5-9]|[১1][০-৫0-5])\s*বছর'
