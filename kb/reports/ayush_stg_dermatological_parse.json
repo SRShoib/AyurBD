@@ -1,0 +1,1332 @@
+{
+ "cell_checks": {
+  "page_text_exact": 839,
+  "find_tables_same": 840,
+  "page_text_tokens": 1
+ },
+ "captions": [
+  {
+   "pdf_page": 28,
+   "caption": "Table 1: Clinical features of different types of dermatitis",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 34,
+   "caption": "Table 3: Differential Diagnosis of Vicharchika",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 36,
+   "caption": "Table 4: SUPPORTIVE INVESTIGATIONS",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 37,
+   "caption": "Table 5: Diagnostic Criteria for each type of Dermatitis",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 39,
+   "caption": "Table 6: Assessment tools for Dermatitis",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 46,
+   "caption": "Table 7: Medicines used in the treatment of Dermatitis",
+   "medicine": true,
+   "level": null,
+   "tables": 2,
+   "rows": 20
+  },
+  {
+   "pdf_page": 47,
+   "caption": "Table 8: Pathya-Apathya (Do’s & Don’ts) for Kustha* (Skin Disorders)",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 62,
+   "caption": "Table 1:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 62,
+   "caption": "Table 2:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 63,
+   "caption": "Table 3:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 65,
+   "caption": "Table 4: Differential Diagnosis - Mandala Kustha and Dadru",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 66,
+   "caption": "Table 5:. Differential Diagnosis with other conditions having Kandu and Pidika",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 66,
+   "caption": "Table 6:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 67,
+   "caption": "Table 7:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 68,
+   "caption": "Table 8: Clinical Diagnostic criteria as per Ayurveda",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 70,
+   "caption": "Table 9: Ayurvedic Formulations for Management of Dadru Kushtha",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 73,
+   "caption": "Table 10: Pathya-Apathya (Do’s & Don’ts) for Kushtha* (Skin Disorders)",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 83,
+   "caption": "Table 01: Ayurveda Disease definition:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 86,
+   "caption": "Table 02: Ayurvedic Correlates of different types of Psoriasis and their Features",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 88,
+   "caption": "Table 03: Clinical Presentation of Psoriasis",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 92,
+   "caption": "Table 04: Differential diagnosis of Psoriasis",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 94,
+   "caption": "Table 05: Ayurvedic Differential Diagnosis",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 95,
+   "caption": "Table 06:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 95,
+   "caption": "Table 07:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 98,
+   "caption": "Table No. 08: Pathya-Apathya (Do’s & Don’ts) for Kushtha* (Skin Disorders)",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 100,
+   "caption": "Table 09: List of Samanoushadhis for the management of psoriasis",
+   "medicine": true,
+   "level": null,
+   "tables": 5,
+   "rows": 38
+  },
+  {
+   "pdf_page": 108,
+   "caption": "Table No: 10 List of Rasayana drugs that can be used in the treatment of Psoriasis",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 121,
+   "caption": "Table 2 : Causes of Chronic Urticaria",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 123,
+   "caption": "Table 3: Classification of urticaria",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 124,
+   "caption": "Table 4: Clinical Symptoms of Sheetapitta",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 124,
+   "caption": "Table 5: Differential Diagnosis of Sheetapitta",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 126,
+   "caption": "Table 6: Investigations for Acute Urticaria",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 126,
+   "caption": "Table 7: Investigations for Chronic spontaneous urticaria (CSU)",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 127,
+   "caption": "Table 8: Investigations for Chronic inducible urticaria (CIndU)",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 128,
+   "caption": "Table 9: Internal Medications for Sheetapitta",
+   "medicine": true,
+   "level": null,
+   "tables": 3,
+   "rows": 21
+  },
+  {
+   "pdf_page": 129,
+   "caption": "Table 10: Pathya-Apathya (Do’s & Don’ts) for Sheetapitta*",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 130,
+   "caption": "Table 11: Medications for Level 1",
+   "medicine": true,
+   "level": 1,
+   "tables": 3,
+   "rows": 11
+  },
+  {
+   "pdf_page": 134,
+   "caption": "Table 12: Internal Medications for Level 3",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 6
+  },
+  {
+   "pdf_page": 144,
+   "caption": "Table no. 1: Expanded Classification (Adapted from Ezzedine et al.)",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 147,
+   "caption": "Table no. 2: The following diseases must be considered in differential diagnosis of Vitiligo:",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 149,
+   "caption": "Table no. 3: Differential Diagnosis in Ayurveda",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 150,
+   "caption": "Table no. 4: Investigations may include:",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 151,
+   "caption": "Table no. 5: Assessment Tools for Extent and Severity",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 152,
+   "caption": "Table no. 6: Prognosis",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 156,
+   "caption": "Table No.7: Some formulations used in management of Shvitra.",
+   "medicine": true,
+   "level": null,
+   "tables": 2,
+   "rows": 27
+  },
+  {
+   "pdf_page": 157,
+   "caption": "Table no. 8: Pathya-Apathya (Do’s & Don’ts) for Kustha* (Skin Disorders)",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 158,
+   "caption": "Table no. 9: Examination of Dosha Involvement:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 159,
+   "caption": "Table no. 10: Examination of Agni:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 159,
+   "caption": "Table no. 11: Examination of Ama:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 161,
+   "caption": "Table No.12 : Types of Raktamokshana and its details",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  }
+ ],
+ "subheadings": [
+  {
+   "pdf_page": 100,
+   "caption": "Table 09: List of Samanoushadhis for the management of psoriasis",
+   "text": "Kwatha Formulations",
+   "route": null
+  },
+  {
+   "pdf_page": 101,
+   "caption": "Table 09: List of Samanoushadhis for the management of psoriasis",
+   "text": "Gutika formulations",
+   "route": null
+  },
+  {
+   "pdf_page": 101,
+   "caption": "Table 09: List of Samanoushadhis for the management of psoriasis",
+   "text": "Arishta formulations",
+   "route": null
+  },
+  {
+   "pdf_page": 102,
+   "caption": "Table 09: List of Samanoushadhis for the management of psoriasis",
+   "text": "Churna formulations",
+   "route": null
+  },
+  {
+   "pdf_page": 102,
+   "caption": "Table 09: List of Samanoushadhis for the management of psoriasis",
+   "text": "Ghrita Formulations",
+   "route": null
+  },
+  {
+   "pdf_page": 103,
+   "caption": "Table 09: List of Samanoushadhis for the management of psoriasis",
+   "text": "External Application-",
+   "route": "External Application-"
+  },
+  {
+   "pdf_page": 129,
+   "caption": "Table 9: Internal Medications for Sheetapitta",
+   "text": "External Applications",
+   "route": "External Applications"
+  },
+  {
+   "pdf_page": 131,
+   "caption": "Table 11: Medications for Level 1",
+   "text": "b. Bahir Parimarjana Chikitsa",
+   "route": "b. Bahir Parimarjana Chikitsa"
+  },
+  {
+   "pdf_page": 156,
+   "caption": "Table No.7: Some formulations used in management of Shvitra.",
+   "text": "INTERNAL MEDICATIONS:",
+   "route": "INTERNAL MEDICATIONS:"
+  },
+  {
+   "pdf_page": 156,
+   "caption": "Table No.7: Some formulations used in management of Shvitra.",
+   "text": "EXTERNAL MEDICATIONS:",
+   "route": "EXTERNAL MEDICATIONS:"
+  }
+ ],
+ "skipped_tables": [
+  {
+   "pdf_page": 9,
+   "caption": null,
+   "first_row": [
+    "डॉ. रामराव दा. पाटील उप महानिदेशक (आयुष)",
+    "स्वास् य सेवा महानिदेशालय स्वास् य एवं पररवार कलय् ाण मंत्रालय"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 14,
+   "caption": null,
+   "first_row": [
+    "Sr. No.",
+    "Expert Name",
+    "Designation and Institution"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 15,
+   "caption": null,
+   "first_row": [
+    "Sr. No.",
+    "Expert Name",
+    "Designation and Institution"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 17,
+   "caption": null,
+   "first_row": [
+    "Sr. No.",
+    "Chapters",
+    "Page No."
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 18,
+   "caption": null,
+   "first_row": [
+    "AD",
+    "Atopic Dermatitis"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 19,
+   "caption": null,
+   "first_row": [
+    "IgE",
+    "Immunoglobulin E"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 20,
+   "caption": null,
+   "first_row": [
+    "Term",
+    "Definition"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 21,
+   "caption": null,
+   "first_row": [
+    "Term",
+    "Definition"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 22,
+   "caption": null,
+   "first_row": [
+    "Term",
+    "Definition"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 23,
+   "caption": null,
+   "first_row": [
+    "Term",
+    "Definition"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 28,
+   "caption": "Table 1: Clinical features of different types of dermatitis",
+   "first_row": [
+    "Type of Dermatitis",
+    "Clinical Features",
+    "Investigations",
+    "Appearance"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 29,
+   "caption": "Table 1: Clinical features of different types of dermatitis",
+   "first_row": [
+    "Type of Dermatitis",
+    "Clinical Features",
+    "Investigations",
+    "Appearance"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 30,
+   "caption": "Table 1: Clinical features of different types of dermatitis",
+   "first_row": [
+    "Type of Dermatitis",
+    "Clinical Features",
+    "Investigations",
+    "Appearance"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 31,
+   "caption": "Table 1: Clinical features of different types of dermatitis",
+   "first_row": [
+    "Type of Dermatitis",
+    "Clinical Features",
+    "Investigations",
+    "Appearance"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 33,
+   "caption": "Table 1: Clinical features of different types of dermatitis",
+   "first_row": [
+    "Condition",
+    "Differential Features",
+    "Investigations"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 34,
+   "caption": "Table 1: Clinical features of different types of dermatitis",
+   "first_row": [
+    "Condition",
+    "Differential Features",
+    "Investigations"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 34,
+   "caption": "Table 3: Differential Diagnosis of Vicharchika",
+   "first_row": [
+    "Features",
+    "Vicharchika",
+    "Vipadika",
+    "Kitibha",
+    "Visarpa"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 35,
+   "caption": "Table 3: Differential Diagnosis of Vicharchika",
+   "first_row": [
+    "Features",
+    "Vicharchika",
+    "Vipadika",
+    "Kitibha",
+    "Visarpa"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 36,
+   "caption": "Table 4: SUPPORTIVE INVESTIGATIONS",
+   "first_row": [
+    "Test",
+    "Comment"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 37,
+   "caption": "Table 4: SUPPORTIVE INVESTIGATIONS",
+   "first_row": [
+    "Type of Dermatitis",
+    "Investigations to be Done"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 37,
+   "caption": "Table 5: Diagnostic Criteria for each type of Dermatitis",
+   "first_row": [
+    "Type of Dermatitis",
+    "Diagnostic Criteria",
+    ""
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 38,
+   "caption": "Table 5: Diagnostic Criteria for each type of Dermatitis",
+   "first_row": [
+    "Type of Dermatitis",
+    "Diagnostic Criteria",
+    ""
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 39,
+   "caption": "Table 6: Assessment tools for Dermatitis",
+   "first_row": [
+    "Tool",
+    "Comments"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 47,
+   "caption": "Table 8: Pathya-Apathya (Do’s & Don’ts) for Kustha* (Skin Disorders)",
+   "first_row": [
+    "Pathya/ Do’s",
+    "Apathya / Don’ts"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 62,
+   "caption": "Table 1:",
+   "first_row": [
+    "Features",
+    "Description"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 62,
+   "caption": "Table 2:",
+   "first_row": [
+    "Type",
+    "Clinical Sign"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 63,
+   "caption": "Table 3:",
+   "first_row": [
+    "Differential diagnosis",
+    "Distinguishing features"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 64,
+   "caption": "Table 3:",
+   "first_row": [
+    "Candidal intertrigo",
+    "Involves scrotum; satellite lesions; uniformly red without central"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 64,
+   "caption": "Table 3:",
+   "first_row": [
+    "Contact dermatitis",
+    "Distribution may match footwear; usually spares interdigital skin."
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 64,
+   "caption": "Table 3:",
+   "first_row": [
+    "Alopecia areata",
+    "Discrete patches of hair loss with no epidermal changes (i.e., no scale); total loss of hair or fine miniature hair growth; exclamation point hairs; no crusting; no inflammation; possible nail pitting."
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 65,
+   "caption": "Table 3:",
+   "first_row": [
+    "Differential diagnosis",
+    "Distinguishing features"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 65,
+   "caption": "Table 4: Differential Diagnosis - Mandala Kustha and Dadru",
+   "first_row": [
+    "Feature",
+    "Mandala Kushtha",
+    "Dadru Kushtha"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 66,
+   "caption": "Table 4: Differential Diagnosis - Mandala Kustha and Dadru",
+   "first_row": [
+    "Feature",
+    "Mandala Kushtha",
+    "Dadru Kushtha"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 66,
+   "caption": "Table 5:. Differential Diagnosis with other conditions having Kandu and Pidika",
+   "first_row": [
+    "Disease",
+    "Symptoms",
+    "Photograph"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 66,
+   "caption": "Table 6:",
+   "first_row": [
+    "Test",
+    "Description"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 67,
+   "caption": "Table 6:",
+   "first_row": [
+    "Test",
+    "Description"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 67,
+   "caption": "Table 7:",
+   "first_row": [
+    "Type",
+    "Description",
+    "Image"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 68,
+   "caption": "Table 7:",
+   "first_row": [
+    "Type",
+    "Description",
+    "Image"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 68,
+   "caption": "Table 8: Clinical Diagnostic criteria as per Ayurveda",
+   "first_row": [
+    "Sr. No",
+    "Sign & Symptoms",
+    "Interpretation"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 70,
+   "caption": "Table 9: Ayurvedic Formulations for Management of Dadru Kushtha",
+   "first_row": [
+    "INTERNAL MEDICATIONS",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 71,
+   "caption": "Table 9: Ayurvedic Formulations for Management of Dadru Kushtha",
+   "first_row": [
+    "16.",
+    "Kaishora Guggulu",
+    "Guggulu",
+    "500 mg to 1 gm",
+    "After meal Twice a day",
+    "*",
+    "With warm water"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 72,
+   "caption": "Table 9: Ayurvedic Formulations for Management of Dadru Kushtha",
+   "first_row": [
+    "10.",
+    "Panchavalkal Churna",
+    "Churna",
+    "As required",
+    "Sprinkle( Can be used for kshalana and Avagaha as well)",
+    "*",
+    "External use only"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 73,
+   "caption": "Table 10: Pathya-Apathya (Do’s & Don’ts) for Kushtha* (Skin Disorders)",
+   "first_row": [
+    "Pathya/ Do’s",
+    "Apathya / Don’ts"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 83,
+   "caption": "Table 01: Ayurveda Disease definition:",
+   "first_row": [
+    "ED-4",
+    "कुष्ठम्",
+    "Integumentary Disease"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 84,
+   "caption": "Table 01: Ayurveda Disease definition:",
+   "first_row": [
+    "ED-4",
+    "कुष्ठम्",
+    "Integumentary Disease"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 86,
+   "caption": "Table 02: Ayurvedic Correlates of different types of Psoriasis and their Features",
+   "first_row": [
+    "Clinical Variant",
+    "Clinical Presentation",
+    "Ayurvedic Correlates",
+    "Ayurvedic Diagnostic Type",
+    "Key Ayurvedic Features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 87,
+   "caption": "Table 02: Ayurvedic Correlates of different types of Psoriasis and their Features",
+   "first_row": [
+    "Clinical Variant",
+    "Clinical Presentation",
+    "Ayurvedic Correlates",
+    "Ayurvedic Diagnostic Type",
+    "Key Ayurvedic Features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 88,
+   "caption": "Table 03: Clinical Presentation of Psoriasis",
+   "first_row": [
+    "Types of Psoriasis",
+    "Description",
+    "Figure"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 89,
+   "caption": "Table 03: Clinical Presentation of Psoriasis",
+   "first_row": [
+    "Types of Psoriasis",
+    "Description",
+    "Figure"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 90,
+   "caption": "Table 03: Clinical Presentation of Psoriasis",
+   "first_row": [
+    "Types of Psoriasis",
+    "Description",
+    "Figure"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 91,
+   "caption": "Table 03: Clinical Presentation of Psoriasis",
+   "first_row": [
+    "Types of Psoriasis",
+    "Description",
+    "Figure"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 92,
+   "caption": "Table 04: Differential diagnosis of Psoriasis",
+   "first_row": [
+    "Psoriasis Subtype",
+    "Differential Diagnosis",
+    "Characteristic and Diagnostic Features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 93,
+   "caption": "Table 04: Differential diagnosis of Psoriasis",
+   "first_row": [
+    "Psoriasis Subtype",
+    "Differential Diagnosis",
+    "Characteristic and Diagnostic Features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 94,
+   "caption": "Table 04: Differential diagnosis of Psoriasis",
+   "first_row": [
+    "Psoriasis Subtype",
+    "Differential Diagnosis",
+    "Characteristic and Diagnostic Features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 94,
+   "caption": "Table 05: Ayurvedic Differential Diagnosis",
+   "first_row": [
+    "Disease",
+    "Dosha",
+    "Key Features (Lakshana)",
+    "Differentiation from Psoriasis"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 95,
+   "caption": "Table 06:",
+   "first_row": [
+    "TEST",
+    "DESCRIPTION"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 95,
+   "caption": "Table 07:",
+   "first_row": [
+    "Key Ayurvedic Features",
+    "Kustha Correlate",
+    "Dominant Dosha(s)"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 96,
+   "caption": "Table 07:",
+   "first_row": [
+    "Key Ayurvedic Features",
+    "Kustha Correlate",
+    "Dominant Dosha(s)"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 98,
+   "caption": "Table No. 08: Pathya-Apathya (Do’s & Don’ts) for Kushtha* (Skin Disorders)",
+   "first_row": [
+    "Pathya/ Do’s",
+    "Apathya / Don’ts"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 120,
+   "caption": "Table No: 10 List of Rasayana drugs that can be used in the treatment of Psoriasis",
+   "first_row": [
+    "Causes of Acute Urticaria",
+    ""
+   ],
+   "why": "headerless table not on the page after the previous medicine table (or new chapter)"
+  },
+  {
+   "pdf_page": 121,
+   "caption": "Table No: 10 List of Rasayana drugs that can be used in the treatment of Psoriasis",
+   "first_row": [
+    "Causes of Acute Urticaria",
+    ""
+   ],
+   "why": "headerless table not on the page after the previous medicine table (or new chapter)"
+  },
+  {
+   "pdf_page": 121,
+   "caption": "Table 2 : Causes of Chronic Urticaria",
+   "first_row": [
+    "Autoreactivity",
+    "Autoimmunity (anti-FcεRI-Ab, anti-IgE-Ab) (40–50%)"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 123,
+   "caption": "Table 3: Classification of urticaria",
+   "first_row": [
+    "Classification of urticaria is based on duration and cause - 8",
+    "",
+    ""
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 124,
+   "caption": "Table 4: Clinical Symptoms of Sheetapitta",
+   "first_row": [
+    "S.No.",
+    "Symptom",
+    "Meaning"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 124,
+   "caption": "Table 5: Differential Diagnosis of Sheetapitta",
+   "first_row": [
+    "Differential diagnosis",
+    "Characteristic and diagnostic features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 125,
+   "caption": "Table 5: Differential Diagnosis of Sheetapitta",
+   "first_row": [
+    "Differential diagnosis",
+    "Characteristic and diagnostic features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 126,
+   "caption": "Table 6: Investigations for Acute Urticaria",
+   "first_row": [
+    "1. Full blood count with differential white cell count 2. CRP levels and/or ESR 3. Culture of relevant specimens 4. Serum allergen-specific IgE tests* 5. Prick tests* 6. Oral drug challenge tests",
+    "Most cases do not need any testing"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 126,
+   "caption": "Table 7: Investigations for Chronic spontaneous urticaria (CSU)",
+   "first_row": [
+    "Differential blood count. ESR and/or CRP, IgG anti- TPO and total IgE",
+    "Routine Tests"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 127,
+   "caption": "Table 8: Investigations for Chronic inducible urticaria (CIndU)",
+   "first_row": [
+    "Challenge test/ Provocative test: Recommendations for confirming the relevance and threshold of triggers for inducible urticaria.",
+    "Type",
+    "Challenge test"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 129,
+   "caption": "Table 10: Pathya-Apathya (Do’s & Don’ts) for Sheetapitta*",
+   "first_row": [
+    "Pathya/ Do’s",
+    "Apathya / Don’ts"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 144,
+   "caption": "Table no. 1: Expanded Classification (Adapted from Ezzedine et al.)",
+   "first_row": [
+    "Type of Vitiligo",
+    "Subtypes"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 147,
+   "caption": "Table no. 2: The following diseases must be considered in differential diagnosis of Vitiligo:",
+   "first_row": [
+    "Category",
+    "Condition",
+    "Differential Features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 148,
+   "caption": "Table no. 2: The following diseases must be considered in differential diagnosis of Vitiligo:",
+   "first_row": [
+    "Category",
+    "Condition",
+    "Differential Features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 149,
+   "caption": "Table no. 2: The following diseases must be considered in differential diagnosis of Vitiligo:",
+   "first_row": [
+    "Category",
+    "Condition",
+    "Differential Features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 149,
+   "caption": "Table no. 3: Differential Diagnosis in Ayurveda",
+   "first_row": [
+    "Disease Name",
+    "Key Features (Lakṣaṇa)",
+    "Differentiating Point from Śhvitra",
+    "Relevant References"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 150,
+   "caption": "Table no. 3: Differential Diagnosis in Ayurveda",
+   "first_row": [
+    "Disease Name",
+    "Key Features (Lakṣaṇa)",
+    "Differentiating Point from Śhvitra",
+    "Relevant References"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 150,
+   "caption": "Table no. 4: Investigations may include:",
+   "first_row": [
+    "Test",
+    "Comment"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 151,
+   "caption": "Table no. 4: Investigations may include:",
+   "first_row": [
+    "Test",
+    "Comment"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 151,
+   "caption": "Table no. 5: Assessment Tools for Extent and Severity",
+   "first_row": [
+    "Tool",
+    "Comments"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 152,
+   "caption": "Table no. 6: Prognosis",
+   "first_row": [
+    "Criteria",
+    "Sadhya Lakshana",
+    "Asadhya Lakshana"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 157,
+   "caption": "Table no. 8: Pathya-Apathya (Do’s & Don’ts) for Kustha* (Skin Disorders)",
+   "first_row": [
+    "Pathya/ Do’s",
+    "Apathya / Don’ts"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 158,
+   "caption": "Table no. 9: Examination of Dosha Involvement:",
+   "first_row": [
+    "Clinical Features",
+    "Doṣha Involved (✓)"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 159,
+   "caption": "Table no. 10: Examination of Agni:",
+   "first_row": [
+    "Agni Type",
+    "Characteristics Observed",
+    "Tick (✓)"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 159,
+   "caption": "Table no. 11: Examination of Ama:",
+   "first_row": [
+    "Signs & Symptoms",
+    "Present (✓)",
+    "Absent (✓)"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 161,
+   "caption": "Table No.12 : Types of Raktamokshana and its details",
+   "first_row": [
+    "S. No.",
+    "Type of Raktashodhana",
+    "Method Used (Procedure)",
+    "Indications / Suitability",
+    "Dominant Doṣa Involved",
+    "Preferred Sites",
+    "Remarks"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 162,
+   "caption": "Table No.12 : Types of Raktamokshana and its details",
+   "first_row": [
+    "S. No.",
+    "Type of Raktashodhana",
+    "Method Used (Procedure)",
+    "Indications / Suitability",
+    "Dominant Doṣa Involved",
+    "Preferred Sites",
+    "Remarks"
+   ],
+   "why": "not a medicine caption"
+  }
+ ],
+ "rejected_rows": []
+}

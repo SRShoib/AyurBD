@@ -1,0 +1,961 @@
+{
+ "cell_checks": {
+  "page_text_exact": 824,
+  "find_tables_same": 824
+ },
+ "captions": [
+  {
+   "pdf_page": 31,
+   "caption": "Table 1:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 32,
+   "caption": "Table 2: Criteria of diagnosis of Diabetes among non-pregnant individuals",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 33,
+   "caption": "Table 3: Impaired fasting glucose (IFG): FPG 110 mg/dL to 125 mg/dL",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 33,
+   "caption": "Table 5:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 35,
+   "caption": "Table 6: Differential Diagnosis as per Ayurveda: Prameha,Mutrakrichhra,Mutraghata",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 36,
+   "caption": "Table 7: Stages of Management ofMadhumeha (Avasthanusara chikitsa)25",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 37,
+   "caption": "Table 8: Apathyaahara (Unhealthy dietary regimens)",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 37,
+   "caption": "Table 9: Pathya ahara (Healthy dietary regimens)",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 38,
+   "caption": "Table 10: Apathya Vihara (Unhealthy Life Style regimens)",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 38,
+   "caption": "Table 11:Pathya Vihara (Healthy Life Style Regimens)",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 38,
+   "caption": "Table 12: The general guidelines of yoga recommended for T2DM patients",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 41,
+   "caption": "Table 13: Initial Advocacy",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 2
+  },
+  {
+   "pdf_page": 41,
+   "caption": "Table 14: Late advocacy",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 5
+  },
+  {
+   "pdf_page": 42,
+   "caption": "Table 15: The dietary components that are beneficial in the prevention and treatment of Diabetes",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 44,
+   "caption": "Table 16: Drugs to be administered for palliative management",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 5
+  },
+  {
+   "pdf_page": 46,
+   "caption": "Table 17: Single/ Compound formulations effective in the management of T2DM",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 2
+  },
+  {
+   "pdf_page": 55,
+   "caption": "Table 1: Several disease conditions remain as secondary causes for dyslipidemia. They are as follows:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 56,
+   "caption": "Table 2: WHO’s Classification of Adults according to BMI 24",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 56,
+   "caption": "Table 3: Classification of weight by BMI in adult Asians:",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 57,
+   "caption": "Table 4: Diagnostic biochemical parameters for dyslipidemia in adults",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 57,
+   "caption": "Table 5:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 60,
+   "caption": "Table 6: Common Yoga Protocol",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 62,
+   "caption": "Table 7:",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 11
+  },
+  {
+   "pdf_page": 64,
+   "caption": "Table 8:",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 2
+  },
+  {
+   "pdf_page": 65,
+   "caption": "Table 9:",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 6
+  },
+  {
+   "pdf_page": 72,
+   "caption": "Table 1: The following diseases must be considered in differential diagnosis of acute gout:",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 73,
+   "caption": "Table 2:Differential diagnosis of Vatarakta",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 75,
+   "caption": "Table 4:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 76,
+   "caption": "Table 5: Lakshana of different types of Vatarakta.",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 77,
+   "caption": "Table 6: Pathya Apathya",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 78,
+   "caption": "Table 7: Single drugs/Compound Formulations for internal/external medication",
+   "medicine": true,
+   "level": null,
+   "tables": 2,
+   "rows": 20
+  },
+  {
+   "pdf_page": 81,
+   "caption": "Table 8: Compound Formulations for internal/external medication",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 9
+  },
+  {
+   "pdf_page": 82,
+   "caption": "Table 9:",
+   "medicine": true,
+   "level": null,
+   "tables": 2,
+   "rows": 5
+  },
+  {
+   "pdf_page": 92,
+   "caption": "Table 1:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 92,
+   "caption": "Table 2:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 93,
+   "caption": "Table 3:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 94,
+   "caption": "Table 4:",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 97,
+   "caption": "Table 5:",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 11
+  },
+  {
+   "pdf_page": 99,
+   "caption": "Table 6:",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 9
+  },
+  {
+   "pdf_page": 101,
+   "caption": "Table 7: Single herbs/ compound formulation for NAFLD in Level 3",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 113,
+   "caption": "Table 1: Complications and Comorbidities.",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 114,
+   "caption": "Table 2: Differential diagnosis",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 116,
+   "caption": "Table 3: Classification of obesity by BMI in adults",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 117,
+   "caption": "Table 4: Classification of weight by BMI in adult Asians",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 117,
+   "caption": "Table 5:Classification of BMI in children",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 117,
+   "caption": "Table 6:Indian cut-offs for Indicators",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 119,
+   "caption": "Table 7: Pathya Apathya Ahara",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 122,
+   "caption": "Table 8: Management",
+   "medicine": true,
+   "level": null,
+   "tables": 2,
+   "rows": 26
+  }
+ ],
+ "subheadings": [],
+ "skipped_tables": [
+  {
+   "pdf_page": 13,
+   "caption": null,
+   "first_row": [
+    "S. No.",
+    "Expert Name",
+    "Designation and Institution"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 16,
+   "caption": null,
+   "first_row": [
+    "S.No.",
+    "Chapters",
+    "",
+    "Page No."
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 17,
+   "caption": null,
+   "first_row": [
+    "ACR",
+    "Albumin- to- Creatinine Ratio"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 18,
+   "caption": null,
+   "first_row": [
+    "HBA1C",
+    "Glycosylated Haemoglobin"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 19,
+   "caption": null,
+   "first_row": [
+    "OHS",
+    "Obesity Hypoventilation Syndrome"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 20,
+   "caption": null,
+   "first_row": [
+    "S. No.",
+    "Term",
+    "Description"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 21,
+   "caption": null,
+   "first_row": [
+    "S. No.",
+    "Term",
+    "Description"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 22,
+   "caption": null,
+   "first_row": [
+    "S. No.",
+    "Term",
+    "Description"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 23,
+   "caption": null,
+   "first_row": [
+    "S. No.",
+    "Term",
+    "Description"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 24,
+   "caption": null,
+   "first_row": [
+    "S. No.",
+    "Term",
+    "Description"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 31,
+   "caption": "Table 1:",
+   "first_row": [
+    "Condition",
+    "Differential features"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 33,
+   "caption": "Table 3: Impaired fasting glucose (IFG): FPG 110 mg/dL to 125 mg/dL",
+   "first_row": [
+    "NAMC Code",
+    "Symptoms",
+    "Interpretation"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 33,
+   "caption": "Table 5:",
+   "first_row": [
+    "S.N.",
+    "Symptoms",
+    "Meaning"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 34,
+   "caption": "Table 5:",
+   "first_row": [
+    "S.N.",
+    "Symptoms",
+    "Meaning"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 35,
+   "caption": "Table 6: Differential Diagnosis as per Ayurveda: Prameha,Mutrakrichhra,Mutraghata",
+   "first_row": [
+    "S.N.",
+    "Presentation",
+    "Prameha",
+    "Mutrakricchra",
+    "Mutraghata"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 36,
+   "caption": "Table 7: Stages of Management ofMadhumeha (Avasthanusara chikitsa)25",
+   "first_row": [
+    "Sl. No",
+    "Stages",
+    "Pathogenesis",
+    "Predominant Dosha",
+    "Line of Treatment",
+    "Medicine/Dosage"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 37,
+   "caption": "Table 8: Apathyaahara (Unhealthy dietary regimens)",
+   "first_row": [
+    "Sweets",
+    "Sugarcane and its byproducts such as jaggery, sugar, sugar products, honey, soft drinks, payasa / puddings made of jaggery /sugar,dairy foods"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 37,
+   "caption": "Table 9: Pathya ahara (Healthy dietary regimens)",
+   "first_row": [
+    "Time",
+    "",
+    "Diet with method of preparation and quantity",
+    ""
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 38,
+   "caption": "Table 9: Pathya ahara (Healthy dietary regimens)",
+   "first_row": [
+    "Time",
+    "",
+    "Diet with method of preparation and quantity",
+    ""
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 38,
+   "caption": "Table 10: Apathya Vihara (Unhealthy Life Style regimens)",
+   "first_row": [
+    "Physical activities",
+    "Physical inactivity, avoidance of exercises, laziness"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 38,
+   "caption": "Table 11:Pathya Vihara (Healthy Life Style Regimens)",
+   "first_row": [
+    "Physical activities",
+    "Practicing regular exercises, yogasanas such as vajrasana, paschimottanasana, ardhamatsyendrasana and halasana, practice of pranayama, calorie consuming activities (brisk walking, swimming, cycling, etc) for about 30 minutes regularly"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 38,
+   "caption": "Table 12: The general guidelines of yoga recommended for T2DM patients",
+   "first_row": [
+    "Criteria",
+    "Yoga Techniques",
+    "Approximate duration",
+    "Effects"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 39,
+   "caption": "Table 12: The general guidelines of yoga recommended for T2DM patients",
+   "first_row": [
+    "Criteria",
+    "Yoga Techniques",
+    "Approximate duration",
+    "Effects"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 40,
+   "caption": "Table 12: The general guidelines of yoga recommended for T2DM patients",
+   "first_row": [
+    "Criteria",
+    "Yoga Techniques",
+    "Approximate duration",
+    "Effects"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 42,
+   "caption": "Table 15: The dietary components that are beneficial in the prevention and treatment of Diabetes",
+   "first_row": [
+    "Type of Diet",
+    "Name"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 55,
+   "caption": "Table 1: Several disease conditions remain as secondary causes for dyslipidemia. They are as follows:",
+   "first_row": [
+    "S. No.",
+    "Disease condition",
+    "Findings"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 56,
+   "caption": "Table 2: WHO’s Classification of Adults according to BMI 24",
+   "first_row": [
+    "Classification",
+    "BMI",
+    "Risk of comorbidities"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 56,
+   "caption": "Table 3: Classification of weight by BMI in adult Asians:",
+   "first_row": [
+    "Classification",
+    "BMI (kg/m )",
+    "Risk of co- morbidities"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 57,
+   "caption": "Table 4: Diagnostic biochemical parameters for dyslipidemia in adults",
+   "first_row": [
+    "Levels of risk",
+    "TC",
+    "LDL-C",
+    "TG",
+    "HDL-C"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 57,
+   "caption": "Table 5:",
+   "first_row": [
+    "Take/ Pathya",
+    "Avoid/Apathya"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 58,
+   "caption": "Table 5:",
+   "first_row": [
+    "Take/ Pathya",
+    "Avoid/Apathya"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 60,
+   "caption": "Table 6: Common Yoga Protocol",
+   "first_row": [
+    "Sr. No.",
+    "Name of Posture/Procedure",
+    ""
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 61,
+   "caption": "Table 6: Common Yoga Protocol",
+   "first_row": [
+    "Sr. No.",
+    "Name of Posture/Procedure",
+    "",
+    ""
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 72,
+   "caption": "Table 1: The following diseases must be considered in differential diagnosis of acute gout:",
+   "first_row": [
+    "Condition",
+    "Differential Features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 73,
+   "caption": "Table 2:Differential diagnosis of Vatarakta",
+   "first_row": [
+    "Features:",
+    "Vatarakta",
+    "Sandhigatavata",
+    "Amavata"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 73,
+   "caption": "Table 2:Differential diagnosis of Vatarakta",
+   "first_row": [
+    "Test",
+    "Comment"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 74,
+   "caption": "Table 2:Differential diagnosis of Vatarakta",
+   "first_row": [
+    "Test",
+    "Comment"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 75,
+   "caption": "Table 4:",
+   "first_row": [
+    "",
+    "Criteria",
+    "Categories",
+    "Score"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 76,
+   "caption": "Table 5: Lakshana of different types of Vatarakta.",
+   "first_row": [
+    "Sr. No.",
+    "Vataja Vatarakta",
+    "Pittaja Vatarakta",
+    "Kaphaja Vatarakta",
+    "Raktaja Vatarakta",
+    "Dvandavaja Vatarakta"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 77,
+   "caption": "Table 6: Pathya Apathya",
+   "first_row": [
+    "Dos",
+    "Don’ts (Disease aggravating factors)"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 78,
+   "caption": "Table 6: Pathya Apathya",
+   "first_row": [
+    "Dos",
+    "Don’ts (Disease aggravating factors)"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 91,
+   "caption": "Table 9:",
+   "first_row": [
+    "Dosha:",
+    "Vata pradhana Kapha and Vata pradhana Pitta"
+   ],
+   "why": "headerless table not on the page after the previous medicine table (or new chapter)"
+  },
+  {
+   "pdf_page": 92,
+   "caption": "Table 1:",
+   "first_row": [
+    "Abdominal obesity",
+    "Waist circumference > 90 cms in males and > 80 cms in female"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 92,
+   "caption": "Table 2:",
+   "first_row": [
+    "Macro-vesicular steatosis",
+    "Micro-vesicular steatosis"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 93,
+   "caption": "Table 2:",
+   "first_row": [
+    "Macro-vesicular steatosis",
+    "Micro-vesicular steatosis"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 93,
+   "caption": "Table 3:",
+   "first_row": [
+    "Investigations",
+    "Findings",
+    ""
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 94,
+   "caption": "Table 3:",
+   "first_row": [
+    "Investigations",
+    "Findings"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 94,
+   "caption": "Table 4:",
+   "first_row": [
+    "Name of score",
+    "Measuring components",
+    "Utility"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 113,
+   "caption": "Table 1: Complications and Comorbidities.",
+   "first_row": [
+    "SYSTEM",
+    "DISEASES"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 114,
+   "caption": "Table 1: Complications and Comorbidities.",
+   "first_row": [
+    "SYSTEM",
+    "DISEASES"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 114,
+   "caption": "Table 2: Differential diagnosis",
+   "first_row": [
+    "S.No.",
+    "Condition",
+    "Features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 115,
+   "caption": "Table 2: Differential diagnosis",
+   "first_row": [
+    "S.No.",
+    "Condition",
+    "Features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 116,
+   "caption": "Table 3: Classification of obesity by BMI in adults",
+   "first_row": [
+    "CLASSIFICATION",
+    "OBESITY CLASS",
+    "BMI"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 117,
+   "caption": "Table 4: Classification of weight by BMI in adult Asians",
+   "first_row": [
+    "Classification",
+    "BMI (kg/m )"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 117,
+   "caption": "Table 5:Classification of BMI in children",
+   "first_row": [
+    "CLASSIFICATION",
+    "BMI"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 117,
+   "caption": "Table 6:Indian cut-offs for Indicators",
+   "first_row": [
+    "PARAMETER",
+    "INDIAN CUT-OFF MALE",
+    "INDIAN CUT-OFF FEMALE"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 119,
+   "caption": "Table 7: Pathya Apathya Ahara",
+   "first_row": [
+    "AharaVarga",
+    "Pathya",
+    "Apathya"
+   ],
+   "why": "not a medicine caption"
+  }
+ ],
+ "rejected_rows": []
+}

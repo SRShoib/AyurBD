@@ -1,0 +1,42 @@
+# Researcher route rule (decided_by: researcher; user decision 2026-11-29 after STG 2017).
+# Used only for AYUSH STG dose rows whose source prints no route. A route printed by the source
+# (column header 'Orally', sub-heading 'Drugs for external application', caption 'Medicines used
+# for Yoni ...', a cell 'For External Application') always wins and gets route_basis: source.
+# The rule gives route 'oral' (route_basis: rule) only if ALL hold:
+#   1. the printed dosage form names one of the classes below (and nothing in exclude_form_words;
+#      khanda/paka and sattwa added 2026-11-30);
+#   2. an anupana is printed for the row (not empty, not '-');
+#   3. the row is not under an external heading (sub-heading or caption with an external word);
+#   4. the drug name contains none of exclude_name_words.
+# Everything else (oils, granules, liquids, medicated milk, bhasma, ...) stays route-unclear.
+# The English words under each class are the printed English names of that form in the STGs.
+decided_by: researcher
+route: oral
+forms:
+  churna: [churna, choorna, churnam, powder]
+  vati: [vati, vatika, vataka, vatak, gutika, tablet, tablets, tab, tabs]
+  kwatha: [kwatha, kwath, kvatha, kashaya, kashayam, decoction]
+  asava: [asava, asav]
+  arishta: [arishta, arishtha, arista, arisht]
+  avaleha: [avaleha, avaleh, leha, lehya, lehana]
+  ghrita: [ghrita, ghritam, ghee]
+  swarasa: [swarasa, svarasa, juice]
+  # added by user decision 2026-11-30 (same anupana condition)
+  khanda_paka: [khanda, khand, paka, guda paka]
+  sattwa: [sattwa, sattva, satva, satwa]
+exclude_form_words: [taila, tail, oil, lepa, malahara, pichu, varti, nasya, anjana, shirolepa,
+                     gandusha, kavala, external, local, gargle, basti]
+exclude_name_words: [taila, tail, lepa, malahara]
+external_heading_words: [external, local, gargl, nasya, basti, yoni, lepa, application, pichu,
+                         varti, dhupan, anjana, tarpana, kavala, gandusha, nostril, abhyanga,
+                         scalp, mouth, pratisarana, sprinkle, wash, prakshalana, dhavana, drop,
+                         eye drop, ear drop, netra, karna, bindu, seka, dhara, bath, paste,
+                         dhuma, inhal, steam, gurgl]
+# Condition 2 (anupana printed): these values mean nothing is printed, and an anupana cell that
+# holds only timing (after verification of STG 2017: 'After food', 'In empty stomach') is not
+# an anupana. The external words above are also checked in the row's dose, time and duration
+# cells (substring match, so words that occur inside ordinary text, e.g. 'ear', are not listed).
+empty_anupana: ["-", "–", "--", nil, none, "no", "n/a", "na"]
+anupana_timing_phrases: [before food, after food, before meal, after meal, before meals,
+                         after meals, on appetite, in empty stomach, empty stomach, at bed time,
+                         at bedtime, bed time, in the morning, morning, evening, night]

@@ -1,0 +1,9 @@
+# Scope of BD_TG general notes (contraindication column), user decision 2026-11-30:
+# "A note printed across a whole disease applies to both groups."
+# Visual check of all table pages (montages of pdf 21-64): the BD_TG table draws rules only
+# between diseases, never between the 'Single drugs' and 'Compound drugs' groups, so the
+# contraindication cell of a disease is one undivided cell spanning both groups. Every general
+# note is therefore printed across the whole disease and applies to both groups (on that page).
+# Exceptions (a note that belongs to one group only) can be listed here after a human check:
+#   - {pdf_page: 21, disease: "Hyper acidity"}
+group_only: []
