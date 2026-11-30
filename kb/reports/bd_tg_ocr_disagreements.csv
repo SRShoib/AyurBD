@@ -1,0 +1,5 @@
+pdf_page,printed_page,row,drug,field,value,detail
+26,27,2,Lebu (Citrus lemon),dose,1.5-2.5 ml bd/tds for 1-5 days,numbers not in OCR: ['1.5']
+39,40,1,Br. somneth ros,dose,125-250 mg bd for 1-2 wks or as directed by physician.,numbers not in OCR: ['125']
+47,48,2,Trifola churna,dose,3-6 gm for 7-14days.,numbers not in OCR: ['14']
+65,66,15,Triphala 150 gm + Sulphur (Purified) -50 gm + Guggulu (Purified) -50 gm + Castor Oil 50 gm + Ginger powder,dose,Take 250-500 mg as tab bd for 1-2 months,"numbers not in OCR: ['250', '500']"

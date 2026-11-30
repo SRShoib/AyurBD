@@ -1,0 +1,65 @@
+formulation_id,name,source,hazards_added
+F0153,Sutashekhar ras,BD_TG,aconitum_ferox;datura;parada
+F0475,Arogya bardhini,BD_TG,parada
+F0829,Brihat Batchintamoni,BD_TG,rasa_sindura
+F0011,Brahmi ghrita,BD_TG,bach;vacha
+F0089,Moharasanadi kwath,BD_TG,bach;vacha
+F0126,Sameerapannaga Rasa,AYUSH_STG_2017,haratala;manashila;parada
+F0153,Sutashekhara Rasa,AYUSH_STG_2017,aconitum_ferox;datura;parada
+F1010,Arogyavardhini Rasa,AYUSH_STG_2017,parada
+F0055,Icchabhedi Rasa,AYUSH_STG_2017,parada
+F0008,Sanjivani Vati,AYUSH_STG_2017,aconitum_ferox;bach;bhallataka;vacha
+F0054,Agnitundi Vati,AYUSH_STG_2017,aconitum_ferox;parada;strychnos_nux_vomica
+F0029,Simhanada Guggulu,AYUSH_STG_2017,erando_oil
+F0126,Sameerpannaga Rasa,AYUSH_STG_2017,haratala;manashila;parada
+F0008,Sanjivini Vati,AYUSH_STG_2017,aconitum_ferox;bach;bhallataka;vacha
+F0056,Ananda Bhairava Rasa,AYUSH_STG_2017,aconitum_ferox;hingula
+F0047,Tribhuvankirti Rasa,AYUSH_STG_2017,aconitum_ferox;datura;hingula
+F0007,Arogyavardhini Vati,AYUSH_STG_2017,parada
+F0048,Vasanta Kusumakara Rasa,AYUSH_STG_2017,naga_bhasma
+F0006,Chandraprabha Vati,AYUSH_STG_2017,bach;vacha
+F0475,Arogyavardhini,AYUSH_STG_2017,parada
+F0007,Arogyvardhini Vati,AYUSH_STG_2017,parada
+F0056,Anandabhairava Rasa,AYUSH_STG_2017,aconitum_ferox;hingula
+F0059,Shankha Vati,AYUSH_STG_2017,aconitum_ferox
+F0113,Krimimudagara Rasa,AYUSH_STG_2017,parada;strychnos_nux_vomica
+F0046,Krimikuthara Rasa,AYUSH_STG_2017,aconitum_ferox;parada
+F0011,Brahmi Ghrita,AYUSH_STG_2017,bach;vacha
+F0077,Smrutisagar Rasa,AYUSH_STG_2017,bach;haratala;manashila;parada;vacha
+F0067,Brahma Rasayana,AYUSH_STG_2017,bach;vacha
+F1167,Brahmi,AYUSH_STG_2017,bach;vacha
+F0089,Maharasnadi Kwatha,AYUSH_STG_2017,bach;vacha
+F0053,Vatagajankusha Rasa,AYUSH_STG_2017,aconitum_ferox;parada
+F0078,Ekangaveer Rasa,AYUSH_STG_2017,parada
+F1276,Maharasnadi Kashaya,AYUSH_STG_2017,bach;vacha
+F1283,Brahmi Churna,AYUSH_STG_2017,bach;vacha
+F0063,Gandharvahastadi Kashaya,AYUSH_STG_2017,erando_oil
+F0069,Kottamchukkadi Taila,AYUSH_STG_2017,bach;vacha
+F0829,Brihatvatachintamani,AYUSH_STG_2017,rasa_sindura
+F0006,Chandraprabha vati,AYUSH_STG_metabolic,bach;vacha
+F0007,Arogyavardhinivati,AYUSH_STG_metabolic,parada
+F0029,Simhanada Guggulu,AYUSH_STG_metabolic,erando_oil
+F0059,Shankha Vati,AYUSH_STG_metabolic,aconitum_ferox
+F0054,Agnitundi Vati,AYUSH_STG_metabolic,aconitum_ferox;parada;strychnos_nux_vomica
+F1462,Arogyavardhini gutika,AYUSH_STG_dermatological,parada
+F0153,Sutashekara ras,AYUSH_STG_dermatological,aconitum_ferox;datura;parada
+F0007,Arogyavardhini Vati,AYUSH_STG_dermatological,parada
+F0113,Krimimudgara rasa,AYUSH_STG_dermatological,parada;strychnos_nux_vomica
+F1533,Arogya Vardhini Vati/ Rasa,AYUSH_STG_dermatological,parada
+F0006,Chandraprabha Vati,KOSHA,bach
+F0008,Sanjivani Vati,KOSHA,bach
+F0011,Brahmi Ghrita,KOSHA,bach
+F0026,Swarna Bhasma,KOSHA,swarna_sindur
+F0067,Brahma Rasayana,KOSHA,bach
+F0069,Kottamchukkadi Thailam,KOSHA,bach
+F0077,Smritisagar Rasa,KOSHA,bach
+F0089,Maharasnadi Kwath,KOSHA,bach
+F0254,Pāradādi Lepa,AFI,parada
+F0267,Sarpagandhāghana Vaṭī,AFI,sarpagandha
+F0114,Nityānanda Rasa,AFI,hingula
+F0128,Pratāpalaṅkeśvara Rasa,AFI,parada
+F0317,Pradarāntaka Rasa,AFI,haratala
+F0326,Brāhmī Vaṭī,AFI,bach;vacha
+F0053,Vātagajāṅkuśa Rasa,AFI,aconitum_ferox;parada
+F0153,Sūtaśekhara Rasa,AFI,aconitum_ferox;datura;parada
+F0130,Hiṅguleśvara Rasa,AFI,aconitum_ferox;hingula

@@ -1,0 +1,120 @@
+id_a,name_a,id_b,name_b,linked_to
+F0358,Amoloki (Emblica officinalis),F0433,Amalaki(Emblica officinalis),F0358
+F0359,Guloncha (Tinospora cordifolia),F0482,Gulancha ( Tinospora cordifolia),F0359
+F0360,Jostimodhu (Glycirrhiza glabra),F0529,Jastimadhu (glycyrrhiza glabra),F0360
+F0343,Sutashekhara Rasa,F0153,Sutshekhar Rasa,F0153
+F0373,Satamulayadi louha,F0356,Satamulyadi Lauha,F0356
+F0391,Prasaroni (Paederia foetida),F0847,Prosaroni (Paederia foetida),F0391
+F0395,Moharaj Nripoti bollav,F0408,Moharaj Nripatiballav,F0395
+F0409,Mustokarista,F0461,Mustakarista,F0409
+F0450,Biranga louha,F0599,Beranga louha,F0450
+F0453,Kalameghasob,F0477,Kalomeghasob,F0453
+F0453,Kalameghasob,F0486,Kalameghasav,F0453
+F0477,Kalomeghasob,F0486,Kalameghasav,F0453
+F0475,Arogya bardhini,F1106,Arogyavardhini,F0475
+F0007,Arogyavardhini Vati,F1119,Arogyvardhini Vati,F0007
+F0476,Rohitokarist,F0141,Rohitakarishta,F0141
+F0478,Chandanasob,F0560,Chandanasava,F0478
+F0480,Kalomegh ( Andrographis peniculata),F0666,Kalomegh (Andrographis paniculata),F0480
+F0498,Chandramrita ras,F0947,Chandramrut Rasa,F0498
+F0498,Chandramrita ras,F0949,Chandrmrut Rasa,F0498
+F0947,Chandramrut Rasa,F0949,Chandrmrut Rasa,F0498
+F0042,Talishadi Churna,F1044,Talisadya Churna,F0042
+F0516,Naradiya mahalakshmi bilas,F0547,Naradiya mahalakashmi bilas,F0516
+F0528,Kanakasob/Drakhasob,F0540,Konakasob/Drakhasob,F0528
+F0558,Kushabalaha,F0585,Kushabaleha,F0558
+F0559,Barunadaya louha,F0574,Baronadya louha,F0559
+F1090,Varanadi Kwatha,F0061,Varunadi Kwatha,F0061
+F1189,Varunadi Ghrita,F0165,Varanadi Ghritam,F0165
+F1429,Varanadi Kashaya,F0108,Varanadi Kashayam,F0108
+F0565,Punarnava(Boerhaavia diffusa),F0854,Punornoba (Boerhaavia diffusa),F0565
+F0598,Jambadya rista,F0606,Jambadyarist,F0598
+F0605,Sharibadyarist,F0689,Saribadyrist,F0605
+F0644,Sharibadi rista,F0689,Saribadyrist,F0605
+F0629,Neem (Azadiracta indica),F0663,Neem (Azadarecta indica),F0629
+F0629,Neem (Azadiracta indica),F0722,Neem (Azadirecta indica),F0629
+F0663,Neem (Azadarecta indica),F0722,Neem (Azadirecta indica),F0629
+F1492,Nimbadi taila,F1500,Nimbadi tailam,F1492
+F0649,Marichadi oil.,F0244,Maricadya Taila,F0244
+F0651,Garlic (Alium sativam),F0850,Garlic (Allium sativum),F0651
+F0657,Panchnimba Churna,F0225,Pancanimba Curna,F0225
+F0664,Nishinda (Vitex negundo),F0853,Nisinda (Vitex nigundo),F0664
+F0687,Khodirarista,F1075,Khadirarishta,F0687
+F0729,Amritadi kwath,F1331,Amrutadi Kwatha,F0729
+F1334,Amrutadi Guggulu,F1435,Amritadi guggulu,F1334
+F0734,Katanote(Amaranthus spinosus),F0780,Katanote (Amaronthus spinosus),F0734
+F0742,Triphola kwath,F1330,Triphala Kwatha,F0742
+F0763,Shatamuli (Asparagus racimosus),F0886,Sotomuli (Asparagus racemosus),F0763
+F0811,Louhasob,F0086,Lohasava,F0086
+F0812,Brahmi(Bacopa monniera),F0885,Brahami (Bacopa moniera),F0812
+F0821,Aswagendha (Withania somnifora),F0887,Aswagandha (Withania somnifera),F0821
+F0829,Brihat Batchintamoni,F1318,Brihatvatachintamani,F0829
+F0855,Eronda (Ricinus communis),F0868,Erondo (Ricinus communis),F0855
+F0865,Moharasanadi kwath,F0089,Maharasnadi Kwath,F0089
+F0879,Prasarani sandhan,F0912,Prosaroni sandhan,F0879
+F0895,Jogendro ros,F0910,Jogendra ros,F0895
+F0925,Panchatikta ghrita,F1532,Panchtikta Ghrita,F0925
+F0926,Bolarist,F0162,Balarishta,F0162
+F0936,Dashmula Kwatha,F0060,Dasamoola Kwatha,F0060
+F1061,Drakshadi Kashaya,F0062,Drakshadi Kashayam,F0062
+F0951,Sameerapannaga Rasa,F0126,Sameer Pannag Rasa,F0126
+F0955,Shrungyadi Churna,F1379,Shringyadi Churna,F0955
+F0961,Swasakuthara Rasa,F1381,Swasa Kuthara Rasa,F0961
+F0964,Shwaskaschintamani Rasa,F0338,Śvāsakāsacintāmaṇi Rasa,F0338
+F0980,Pipplayasava,F0087,Pippalyasava,F0087
+F0985,Mrityunjaya Rasa,F1048,Mrutyunjaya Rasa,F0985
+F1413,Chyavanaprasha,F0018,Chyawanprash,F0018
+F1062,Punarnavadi Kashaya,F0173,Punarnavadi Kashayam,F0173
+F1016,Ajmodadi Churna,F0100,Ajamodadi Churna,F0100
+F0008,Sanjivani Vati,F1034,Sanjivini Vati,F0008
+F1018,Amapachana Vati,F1344,Aam Pachana Vati,F1018
+F1022,Saubhagyasunthi Paka,F1266,Soubhagya Shunthi Paka,F1022
+F1026,Amrita Bhallataka Avaleha,F1269,Amruta Bhallataka Avaleha,F1026
+F1027,Guggulu Tiktakam Kashaya,F0174,Guggulutiktakam Kashayam,F0174
+F0146,Mahasudarshana Churna,F0124,Maha Sudarshan Churna,F0124
+F1037,Ananda Bhairava Rasa,F0056,Anandabhairava Rasa,F0056
+F1041,AkikaPishti,F0120,Akika Pisti,F0120
+F1047,Barihat Kasturi Bhairava Rasa,F1057,Brihat Kasturi Bhairava Rasa ***,F1047
+F0123,Drakshavaleha,F1376,Drakshavleha,F0123
+F1063,Dadimadya Ghrita,F0073,Dadimadi Ghrita,F0073
+F1065,Swarnamakshika Bhasma,F0117,Swarna Makshika Bhasma,F0117
+F0039,Mahatiktak Ghrita,F1513,Mahatiktka Ghrita,F0039
+F1423,Patola Katurohinyadi Kashaya,F1497,Patola Katurohinyadi Kashayam,F0172
+F1423,Patola Katurohinyadi Kashaya,F0172,Patolakaturohinyadi Kashayam,F0172
+F1497,Patola Katurohinyadi Kashayam,F0172,Patolakaturohinyadi Kashayam,F0172
+F1086,Kanchnara Guggulu,F0031,Kanchanara Guggulu,F0031
+F1421,Trivrit Churna,F1467,Trivrut churna,F1421
+F1118,Eranda Bhristha Haritaki,F1422,Eranda BhristaHaritaki,F1118
+F1139,Palasha Beejadi Churna,F0226,Palasabijadi Curna,F0226
+F1142,Krimimudagara Rasa,F0113,Krimimudgara rasa,F0113
+F1153,Sarswatarishta,F0035,Saraswatharishta,F0035
+F1158,Smrutisagar Rasa,F0077,Smritisagar Rasa,F0077
+F1173,Unmadagaja Keshari Rasa,F0287,Unmādagajakeśarī Rasa,F0287
+F1198,Hingavadi Churna,F1214,Hingvadi Churna **,F1198
+F1209,Panchavalkala Kwatha,F1358,Panchvalkala Kwatha,F1209
+F1222,Patrangasva,F0164,Patrangasava,F0164
+F1244,Chopchini,F1272,Chopachini,F1244
+F1246,Karpasasthydi Taila,F1303,Karpasasthyadi Taila,F0131
+F1246,Karpasasthydi Taila,F0131,Karpasasthyadi Thailam,F0131
+F1303,Karpasasthyadi Taila,F0131,Karpasasthyadi Thailam,F0131
+F1260,Rasnasaptakam Kashaya,F0175,Rasnasaptakam Kashayam,F0175
+F1267,Dhanwantaram Taila (7-101 Avarthi),F1279,Dhanwantharm Taila (101) Avarti,F1267
+F1270,Ekangaveer Rasa,F0078,Ekangveer Rasa,F0078
+F1302,Sahacharadi Taila,F0133,Sahacharadi Thailam,F0133
+F1280,Suvarnamuktadi Gutika,F1306,Suvarna muktadi Gutika,F1280
+F1287,Dhanadanayanadi Kashaya,F0109,Dhanadanayanadi Kashayam,F0109
+F1288,Gandharvahastadi Kashaya,F0063,Gandharvahastadi Kashayam,F0063
+F1315,Kottamchukkadi Taila,F0069,Kottamchukkadi Thailam,F0069
+F1324,Rasna-Erandadi Kwatha,F1405,Rasnaerandadi Kvatha,F0021
+F1324,Rasna-Erandadi Kwatha,F0021,Rasnairandadi Kwath,F0021
+F1405,Rasnaerandadi Kvatha,F0021,Rasnairandadi Kwath,F0021
+F1332,Ksheerabala Taila,F1406,Ksheerbala taila,F0103
+F1332,Ksheerabala Taila,F0103,Kshirabala Thailam,F0103
+F1406,Ksheerbala taila,F0103,Kshirabala Thailam,F0103
+F1338,Griha dhumadi Lepa,F1411,Grihadhumadi Lepa,F1338
+F1353,Tikthaka Ghrita,F1355,Tikataka Ghrita,F1353
+F0334,Laghu Sutashekhara Rasa,F0082,Laghu Sutshekhar Rasa,F0082
+F1505,Patolmuladi Kwath,F0136,Patolamooladi Kwatha,F0136
+F1536,Nalpamaradi Taila,F0135,Nalpamaradi Thailam,F0135
+F0118,Hajrul Yahood Bhasma,F0279,Hajarulayahuda Bhasma,F0118
+F0128,Pratap Lankeshwar Rasa,F0316,Pratapalankesvara Rasa,F0128
