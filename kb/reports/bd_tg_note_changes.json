@@ -1,0 +1,1666 @@
+[
+ {
+  "pdf_page": 21,
+  "disease": "Hyper acidity",
+  "group": "Single drugs",
+  "drug": "Amoloki (Emblica officinalis)",
+  "before": null,
+  "after": "Sugar made pretaration should be avoid in diabetic patient"
+ },
+ {
+  "pdf_page": 21,
+  "disease": "Hyper acidity",
+  "group": "Single drugs",
+  "drug": "Guloncha (Tinospora cordifolia)",
+  "before": null,
+  "after": "Sugar made pretaration should be avoid in diabetic patient"
+ },
+ {
+  "pdf_page": 21,
+  "disease": "Hyper acidity",
+  "group": "Single drugs",
+  "drug": "Jostimodhu (Glycirrhiza glabra)",
+  "before": "Josti modhu Not to be taken in case of pleurisy and very weak patient",
+  "after": "Josti modhu Not to be taken in case of pleurisy and very weak patient ; Sugar made pretaration should be avoid in diabetic patient"
+ },
+ {
+  "pdf_page": 21,
+  "disease": "Duodenal Ulcer & Gastric Ulcer (DU & GU)",
+  "group": "Single drugs",
+  "drug": "Amoloki (Emblica officinalis)",
+  "before": "Not yet known",
+  "after": "Sugar made pretaration should be avoid in diabetic patient"
+ },
+ {
+  "pdf_page": 21,
+  "disease": "Duodenal Ulcer & Gastric Ulcer (DU & GU)",
+  "group": "Single drugs",
+  "drug": "Guloncha (Tinospora cordifolia)",
+  "before": "Not yet known",
+  "after": "Sugar made pretaration should be avoid in diabetic patient"
+ },
+ {
+  "pdf_page": 21,
+  "disease": "Duodenal Ulcer & Gastric Ulcer (DU & GU)",
+  "group": "Single drugs",
+  "drug": "Jostimodhu (Glycirrhiza glabra)",
+  "before": "Josti modhu Not to be taken in case of pleurisy and very weak patient ; Not yet known",
+  "after": "Josti modhu Not to be taken in case of pleurisy and very weak patient ; Sugar made pretaration should be avoid in diabetic patient"
+ },
+ {
+  "pdf_page": 21,
+  "disease": "Duodenal Ulcer & Gastric Ulcer (DU & GU)",
+  "group": "Single drugs",
+  "drug": "Shankha",
+  "before": "Not yet known",
+  "after": "Sugar made pretaration should be avoid in diabetic patient"
+ },
+ {
+  "pdf_page": 22,
+  "disease": "Haematemesis & malena due to peptic ulcer disease",
+  "group": "Single drugs",
+  "drug": "Jostimodhu (Glycirrhiza glabra)",
+  "before": "Josti modhu Not to be taken in case of pleurisy and very weak patient ; Not yet known",
+  "after": "Josti modhu Not to be taken in case of pleurisy and very weak patient"
+ },
+ {
+  "pdf_page": 22,
+  "disease": "Indigestion",
+  "group": "Single drugs",
+  "drug": "Yavani (Trachyspermum ammi/roxburghianum)",
+  "before": "Not yet known",
+  "after": "Overdose with long time treatment is avoided"
+ },
+ {
+  "pdf_page": 22,
+  "disease": "Indigestion",
+  "group": "Single drugs",
+  "drug": "Amoloki (Emblica officinalis)",
+  "before": null,
+  "after": "Overdose with long time treatment is avoided"
+ },
+ {
+  "pdf_page": 22,
+  "disease": "Indigestion",
+  "group": "Single drugs",
+  "drug": "Bhadra Mutha (Cyperus rotundus)",
+  "before": null,
+  "after": "Overdose with long time treatment is avoided"
+ },
+ {
+  "pdf_page": 22,
+  "disease": "Indigestion",
+  "group": "Single drugs",
+  "drug": "Ada (Zingiber Officinalae)+ rock salt",
+  "before": null,
+  "after": "Overdose with long time treatment is avoided"
+ },
+ {
+  "pdf_page": 23,
+  "disease": "Dysentery",
+  "group": "Single drugs",
+  "drug": "Kutaja(Holarrhena antidyesenterica)",
+  "before": null,
+  "after": "Over dose may cause very harmdul"
+ },
+ {
+  "pdf_page": 23,
+  "disease": "Dysentery",
+  "group": "Single drugs",
+  "drug": "Kachi Bel (Aegle marmelos)",
+  "before": "Not yet known.",
+  "after": "Over dose may cause very harmdul"
+ },
+ {
+  "pdf_page": 23,
+  "disease": "Dysentery",
+  "group": "Single drugs",
+  "drug": "Khirui (Euphorbia hirta)",
+  "before": null,
+  "after": "Over dose may cause very harmdul"
+ },
+ {
+  "pdf_page": 23,
+  "disease": "Dysentery",
+  "group": "Single drugs",
+  "drug": "Prasharoni (Paederia foetida)",
+  "before": null,
+  "after": "Over dose may cause very harmdul"
+ },
+ {
+  "pdf_page": 23,
+  "disease": "Dysentery",
+  "group": "Single drugs",
+  "drug": "Thankuni (Centella asiatica)",
+  "before": null,
+  "after": "Over dose may cause very harmdul"
+ },
+ {
+  "pdf_page": 23,
+  "disease": "Dysentery",
+  "group": "Compound drugs",
+  "drug": "Moharaj Nripoti bollav",
+  "before": null,
+  "after": "Over dose may cause very harmdul"
+ },
+ {
+  "pdf_page": 23,
+  "disease": "Dysentery",
+  "group": "Compound drugs",
+  "drug": "Chitrak gurika",
+  "before": null,
+  "after": "Over dose may cause very harmdul"
+ },
+ {
+  "pdf_page": 23,
+  "disease": "Dysentery",
+  "group": "Compound drugs",
+  "drug": "Kutajaghana/amrakhashi",
+  "before": null,
+  "after": "Over dose may cause very harmdul"
+ },
+ {
+  "pdf_page": 23,
+  "disease": "Dysentery",
+  "group": "Compound drugs",
+  "drug": "Kutajarista",
+  "before": null,
+  "after": "Over dose may cause very harmdul"
+ },
+ {
+  "pdf_page": 23,
+  "disease": "Dysentery",
+  "group": "Compound drugs",
+  "drug": "Pijush bolli ras",
+  "before": null,
+  "after": "Over dose may cause very harmdul"
+ },
+ {
+  "pdf_page": 23,
+  "disease": "Dysentery",
+  "group": "Compound drugs",
+  "drug": "Amasayantak churna",
+  "before": null,
+  "after": "Over dose may cause very harmdul"
+ },
+ {
+  "pdf_page": 23,
+  "disease": "Dysentery",
+  "group": "Compound drugs",
+  "drug": "kutajabaleha",
+  "before": null,
+  "after": "Over dose may cause very harmdul"
+ },
+ {
+  "pdf_page": 24,
+  "disease": "Constipation",
+  "group": "Single drugs",
+  "drug": "Isapgul (Palantago ovata)",
+  "before": "Not yet known.",
+  "after": "avoid in pregnancy"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Constipation",
+  "group": "Single drugs",
+  "drug": "Angur/Kismis (Vitis vinifera)",
+  "before": null,
+  "after": "avoid in pregnancy"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Constipation",
+  "group": "Single drugs",
+  "drug": "Erando (Ricimus commumis)",
+  "before": "Large dose of erando oil causes vomiting, colic toxic & severe pergation",
+  "after": "Large dose of erando oil causes vomiting, colic toxic & severe pergation ; avoid in pregnancy"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Constipation",
+  "group": "Single drugs",
+  "drug": "Bel (Aegle marmelos)",
+  "before": null,
+  "after": "avoid in pregnancy"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Constipation",
+  "group": "Compound drugs",
+  "drug": "Haritoki Khanda",
+  "before": null,
+  "after": "avoid in pregnancy"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Constipation",
+  "group": "Compound drugs",
+  "drug": "Icchabhedi ras/maras ras",
+  "before": null,
+  "after": "avoid in pregnancy"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Constipation",
+  "group": "Compound drugs",
+  "drug": "Abhayarista",
+  "before": null,
+  "after": "avoid in pregnancy"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Constipation",
+  "group": "Compound drugs",
+  "drug": "Jamani arka",
+  "before": "Not yet known",
+  "after": "avoid in pregnancy"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Piles/ Hemorrhoids",
+  "group": "Single drugs",
+  "drug": "Ovaya (Terminalia Chebula)",
+  "before": "avoid in pregnancy",
+  "after": "avoid in pregnancy ; avoide in pregnancy ; avoid in pregnancy & diabetic pt"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Piles/ Hemorrhoids",
+  "group": "Single drugs",
+  "drug": "Durba (Cynodon dactylon)",
+  "before": null,
+  "after": "avoid in pregnancy ; avoide in pregnancy ; avoid in pregnancy & diabetic pt"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Piles/ Hemorrhoids",
+  "group": "Single drugs",
+  "drug": "Bel (Aegle marmelos)",
+  "before": "Not yet known.",
+  "after": "avoid in pregnancy ; avoide in pregnancy ; avoid in pregnancy & diabetic pt"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Piles/ Hemorrhoids",
+  "group": "Single drugs",
+  "drug": "Amalaki (Phylanthus emblica)",
+  "before": null,
+  "after": "avoid in pregnancy ; avoide in pregnancy ; avoid in pregnancy & diabetic pt"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Piles/ Hemorrhoids",
+  "group": "Single drugs",
+  "drug": "White pumkin(Benincasa hispida)",
+  "before": null,
+  "after": "avoid in pregnancy ; avoide in pregnancy ; avoid in pregnancy & diabetic pt"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Piles/ Hemorrhoids",
+  "group": "Single drugs",
+  "drug": "Sesame seeds+jaggery+Haritaki+Ginger",
+  "before": null,
+  "after": "avoid in pregnancy ; avoide in pregnancy ; avoid in pregnancy & diabetic pt"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Piles/ Hemorrhoids",
+  "group": "Compound drugs",
+  "drug": "Arshahara bati",
+  "before": "avoide in pregnancy",
+  "after": "avoid in pregnancy ; avoide in pregnancy ; avoid in pregnancy & diabetic pt"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Piles/ Hemorrhoids",
+  "group": "Compound drugs",
+  "drug": "Chandraprova gurika",
+  "before": "avoide in pregnancy",
+  "after": "avoid in pregnancy ; avoide in pregnancy ; avoid in pregnancy & diabetic pt"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Piles/ Hemorrhoids",
+  "group": "Compound drugs",
+  "drug": "Abhayarista",
+  "before": null,
+  "after": "avoid in pregnancy ; avoide in pregnancy ; avoid in pregnancy & diabetic pt"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Piles/ Hemorrhoids",
+  "group": "Compound drugs",
+  "drug": "Sonitargol /chakrabarty ras",
+  "before": "avoid in pregnancy & diabetic pt",
+  "after": "avoid in pregnancy ; avoide in pregnancy ; avoid in pregnancy & diabetic pt"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Piles/ Hemorrhoids",
+  "group": "Compound drugs",
+  "drug": "Pranda gurika",
+  "before": null,
+  "after": "avoid in pregnancy ; avoide in pregnancy ; avoid in pregnancy & diabetic pt"
+ },
+ {
+  "pdf_page": 25,
+  "disease": "Piles/ Hemorrhoids",
+  "group": "Compound drugs",
+  "drug": "Kasisabya tel",
+  "before": null,
+  "after": "avoid in pregnancy ; avoide in pregnancy ; avoid in pregnancy & diabetic pt"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Nausea & Vomiting",
+  "group": "Single drugs",
+  "drug": "Amalaki(Emblica officinalis)",
+  "before": "Not yet known.",
+  "after": "avoid in hypertension pt. ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Nausea & Vomiting",
+  "group": "Single drugs",
+  "drug": "Lebu (Citrus lemon)",
+  "before": "Not yet known.",
+  "after": "avoid in hypertension pt. ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Nausea & Vomiting",
+  "group": "Single drugs",
+  "drug": "Choto elachi(Elettaria cardamomum)",
+  "before": "Not yet known.",
+  "after": "avoid in hypertension pt. ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Nausea & Vomiting",
+  "group": "Single drugs",
+  "drug": "Ginger (Zingiber officinalae)",
+  "before": "Not yet known.",
+  "after": "avoid in hypertension pt. ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Nausea & Vomiting",
+  "group": "Single drugs",
+  "drug": "Nutmag (Myristica fragrans)",
+  "before": "avoid in hypertension pt.",
+  "after": "avoid in hypertension pt. ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Nausea & Vomiting",
+  "group": "Single drugs",
+  "drug": "Bacha+Jastimadhu",
+  "before": "avoid in hypertension pt.",
+  "after": "avoid in hypertension pt. ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Nausea & Vomiting",
+  "group": "Compound drugs",
+  "drug": "Eladi gurika",
+  "before": "avoid in pregnancy & lactating mother",
+  "after": "avoid in hypertension pt. ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Nausea & Vomiting",
+  "group": "Compound drugs",
+  "drug": "Dhatri louha(Bhabna)",
+  "before": "avoid in pregnancy & lactating mother",
+  "after": "avoid in hypertension pt. ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Nausea & Vomiting",
+  "group": "Compound drugs",
+  "drug": "Brishadhwaja ras (specially in pregnancy)",
+  "before": "avoid in pregnancy & lactating mother",
+  "after": "avoid in hypertension pt. ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Nausea & Vomiting",
+  "group": "Compound drugs",
+  "drug": "Kumudaswar/Bamanamrita ras",
+  "before": "avoid in pregnancy & lactating mother",
+  "after": "avoid in hypertension pt. ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Nausea & Vomiting",
+  "group": "Compound drugs",
+  "drug": "Guruchyadi kwath",
+  "before": "avoid in pregnancy & lactating mother",
+  "after": "avoid in hypertension pt. ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Helminthiasis",
+  "group": "Single drugs",
+  "drug": "Biranga (Emblia ribes)",
+  "before": "avoid in pregnancy",
+  "after": "avoid in pregnancy ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Helminthiasis",
+  "group": "Single drugs",
+  "drug": "Nimba (Azadirachta indica)",
+  "before": "avoid in pregnancy",
+  "after": "avoid in pregnancy ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Helminthiasis",
+  "group": "Single drugs",
+  "drug": "Anaras (Ananas sativus)",
+  "before": "anaras & milk eaten together may cause contra indication & side effects",
+  "after": "anaras & milk eaten together may cause contra indication & side effects ; avoid in pregnancy ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Helminthiasis",
+  "group": "Single drugs",
+  "drug": "Palash (Butea Monosperma)",
+  "before": null,
+  "after": "avoid in pregnancy ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Helminthiasis",
+  "group": "Single drugs",
+  "drug": "Vayet/ghetu (Clarodendrum infortunatum)",
+  "before": null,
+  "after": "avoid in pregnancy ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Helminthiasis",
+  "group": "Single drugs",
+  "drug": "Nata karanja (caesalpinia bonduc)",
+  "before": null,
+  "after": "avoid in pregnancy ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Helminthiasis",
+  "group": "Single drugs",
+  "drug": "Teuri (operculina turpethum)",
+  "before": "avoid in pregnancy & lactating mother",
+  "after": "avoid in pregnancy ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Helminthiasis",
+  "group": "Compound drugs",
+  "drug": "Biranga louha",
+  "before": null,
+  "after": "avoid in pregnancy ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Helminthiasis",
+  "group": "Compound drugs",
+  "drug": "Krimighatini/krimi mudgar ras",
+  "before": null,
+  "after": "avoid in pregnancy ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Helminthiasis",
+  "group": "Compound drugs",
+  "drug": "Kitari ras",
+  "before": null,
+  "after": "avoid in pregnancy ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 26,
+  "disease": "Helminthiasis",
+  "group": "Compound drugs",
+  "drug": "Kalameghasob",
+  "before": null,
+  "after": "avoid in pregnancy ; avoid in pregnancy & lactating mother"
+ },
+ {
+  "pdf_page": 28,
+  "disease": "Cirrhosis of Liver",
+  "group": "Single drugs",
+  "drug": "Kalomegh ( Andrographis peniculata)",
+  "before": "Not yet known",
+  "after": "be careful incase of diabetic patient"
+ },
+ {
+  "pdf_page": 28,
+  "disease": "Cirrhosis of Liver",
+  "group": "Single drugs",
+  "drug": "Punanarnav(Boerhaavia biffusa)",
+  "before": "Not yet known",
+  "after": "be careful incase of diabetic patient"
+ },
+ {
+  "pdf_page": 28,
+  "disease": "Cirrhosis of Liver",
+  "group": "Single drugs",
+  "drug": "Katki (Picorrhiza kurroa)",
+  "before": "Not yet known",
+  "after": "be careful incase of diabetic patient"
+ },
+ {
+  "pdf_page": 28,
+  "disease": "Cirrhosis of Liver",
+  "group": "Single drugs",
+  "drug": "Rohitaka (Aphanamixis polystachya )",
+  "before": "Not yet known",
+  "after": "be careful incase of diabetic patient"
+ },
+ {
+  "pdf_page": 28,
+  "disease": "Cirrhosis of Liver",
+  "group": "Single drugs",
+  "drug": "Bhuiamla (Phyllanthus niruri)",
+  "before": "Not yet known",
+  "after": "be careful incase of diabetic patient"
+ },
+ {
+  "pdf_page": 28,
+  "disease": "Cirrhosis of Liver",
+  "group": "Single drugs",
+  "drug": "Gulancha (Tinospora cordifolia)",
+  "before": "Not yet known",
+  "after": "be careful incase of diabetic patient"
+ },
+ {
+  "pdf_page": 28,
+  "disease": "Cirrhosis of Liver",
+  "group": "Single drugs",
+  "drug": "Nata karanja (Caesalpinia bonduc)",
+  "before": "Not yet known",
+  "after": "be careful incase of diabetic patient"
+ },
+ {
+  "pdf_page": 31,
+  "disease": "Whooping cough",
+  "group": "Single drugs",
+  "drug": "Kuch (Abrus precatorius)",
+  "before": "over dose of kuch cause headache ; Not yet known.",
+  "after": "over dose of kuch cause headache"
+ },
+ {
+  "pdf_page": 31,
+  "disease": "Pneumonia",
+  "group": "Single drugs",
+  "drug": "Tulshi (Ocimum sanctum)",
+  "before": "Not yet known.",
+  "after": "Over dose is harmful to stomach & liver"
+ },
+ {
+  "pdf_page": 31,
+  "disease": "Pneumonia",
+  "group": "Single drugs",
+  "drug": "Basak (Adhatoda vasika)",
+  "before": "Not yet known.",
+  "after": "Over dose is harmful to stomach & liver"
+ },
+ {
+  "pdf_page": 31,
+  "disease": "Pneumonia",
+  "group": "Single drugs",
+  "drug": "Sapestan (Cordia dichotoma)",
+  "before": null,
+  "after": "Over dose is harmful to stomach & liver"
+ },
+ {
+  "pdf_page": 31,
+  "disease": "Pneumonia",
+  "group": "Compound drugs",
+  "drug": "Naradiya mahalakshmi bilas",
+  "before": null,
+  "after": "Over dose is harmful to stomach & liver"
+ },
+ {
+  "pdf_page": 31,
+  "disease": "Pneumonia",
+  "group": "Compound drugs",
+  "drug": "Sleshwa sylendra Ros",
+  "before": null,
+  "after": "Over dose is harmful to stomach & liver"
+ },
+ {
+  "pdf_page": 31,
+  "disease": "Pneumonia",
+  "group": "Compound drugs",
+  "drug": "Brihat Sarchandonady oil",
+  "before": null,
+  "after": "Over dose is harmful to stomach & liver"
+ },
+ {
+  "pdf_page": 32,
+  "disease": "Bronchitis",
+  "group": "Single drugs",
+  "drug": "Drakha (dry graps) +pepper+tearmaric+black pepper",
+  "before": null,
+  "after": "Contra-indicated for children"
+ },
+ {
+  "pdf_page": 32,
+  "disease": "Bronchitis",
+  "group": "Single drugs",
+  "drug": "Ginger+Pippal+amloki+ Horitoki",
+  "before": null,
+  "after": "Contra-indicated for children"
+ },
+ {
+  "pdf_page": 32,
+  "disease": "Bronchitis",
+  "group": "Single drugs",
+  "drug": "Kuchila (Strychnos nux-vomica)",
+  "before": "Kuchila is poisonous",
+  "after": "Kuchila is poisonous ; Contra-indicated for children"
+ },
+ {
+  "pdf_page": 32,
+  "disease": "Bronchial asthma",
+  "group": "Single drugs",
+  "drug": "Dhutura (Datura alba)",
+  "before": "Dhutura & bach must be purified before use ; Not yet known.",
+  "after": "Dhutura & bach must be purified before use"
+ },
+ {
+  "pdf_page": 32,
+  "disease": "Bronchial asthma",
+  "group": "Single drugs",
+  "drug": "Bach (acorus calamus)",
+  "before": "Dhutura & bach must be purified before use ; Not yet known.",
+  "after": "Dhutura & bach must be purified before use"
+ },
+ {
+  "pdf_page": 33,
+  "disease": "Rhinitis",
+  "group": "Single drugs",
+  "drug": "Kalizira (Nigella sativa)",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 33,
+  "disease": "Rhinitis",
+  "group": "Single drugs",
+  "drug": "Pudina (mentha arvensis)",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 33,
+  "disease": "Rhinitis",
+  "group": "Single drugs",
+  "drug": "Karpur (Cinnamomum camphora)",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 37,
+  "disease": "Haematuria",
+  "group": "Single drugs",
+  "drug": "Silajit (Rock exudation- bitumin)",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 37,
+  "disease": "Haematuria",
+  "group": "Single drugs",
+  "drug": "Guruchi (Tinospora cordifolia)",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 37,
+  "disease": "Haematuria",
+  "group": "Single drugs",
+  "drug": "Durba (Cynodon dactylon)",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 37,
+  "disease": "Haematuria",
+  "group": "Single drugs",
+  "drug": "Marigold",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 37,
+  "disease": "Haematuria",
+  "group": "Single drugs",
+  "drug": "Gokhsmur (Tribulus terrestris)",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 37,
+  "disease": "Haematuria",
+  "group": null,
+  "drug": "* One glass white pumpkin juice can be given every day.",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 37,
+  "disease": "Haematuria",
+  "group": null,
+  "drug": "* Conch shell Bhasma/Cowrie shell.",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 37,
+  "disease": "Haematuria",
+  "group": null,
+  "drug": "* A laxative/purgative preparation/enema of castor oil",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 43,
+  "disease": "Scabies ( Khosh pachra/pama)",
+  "group": "Compound drugs",
+  "drug": "Sharibadi rista",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 43,
+  "disease": "Scabies ( Khosh pachra/pama)",
+  "group": "Compound drugs",
+  "drug": "Monjistasob",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 43,
+  "disease": "Scabies ( Khosh pachra/pama)",
+  "group": "Compound drugs",
+  "drug": "Nimbadi Kwath",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 43,
+  "disease": "Scabies ( Khosh pachra/pama)",
+  "group": "Compound drugs",
+  "drug": "Bojra boti",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 43,
+  "disease": "Scabies ( Khosh pachra/pama)",
+  "group": "Compound drugs",
+  "drug": "Gandhak malam",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 43,
+  "disease": "Scabies ( Khosh pachra/pama)",
+  "group": "Compound drugs",
+  "drug": "Marichadi oil.",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 43,
+  "disease": "Scabies ( Khosh pachra/pama)",
+  "group": "Compound drugs",
+  "drug": "Neem oil.",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 44,
+  "disease": "Ringworm (Dad)",
+  "group": "Compound drugs",
+  "drug": "Pancha nimba churna",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 44,
+  "disease": "Ringworm (Dad)",
+  "group": "Compound drugs",
+  "drug": "Sharibadi rista",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 44,
+  "disease": "Ringworm (Dad)",
+  "group": "Compound drugs",
+  "drug": "Nimbadi/Manjisthadi kwath",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 44,
+  "disease": "Ringworm (Dad)",
+  "group": "Compound drugs",
+  "drug": "Tab Dwadasayas",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 44,
+  "disease": "Ringworm (Dad)",
+  "group": "Compound drugs",
+  "drug": "Narayan ros",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 44,
+  "disease": "Ringworm (Dad)",
+  "group": "Compound drugs",
+  "drug": "Shuddha gandhaka",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 44,
+  "disease": "Ringworm (Dad)",
+  "group": "Compound drugs",
+  "drug": "Dadru dalan/gamdhakadi malam/Dadrughna lepa.",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 45,
+  "disease": "Eczema/Dermatitis (Vicharchika)",
+  "group": "Compound drugs",
+  "drug": "Udaya vaskar",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 45,
+  "disease": "Eczema/Dermatitis (Vicharchika)",
+  "group": "Compound drugs",
+  "drug": "Panchatikta ghrita guggula",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 45,
+  "disease": "Eczema/Dermatitis (Vicharchika)",
+  "group": "Compound drugs",
+  "drug": "Nimbadi churna",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 45,
+  "disease": "Eczema/Dermatitis (Vicharchika)",
+  "group": "Compound drugs",
+  "drug": "Saribadyarist/Manjisthabi kwath",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 45,
+  "disease": "Eczema/Dermatitis (Vicharchika)",
+  "group": "Compound drugs",
+  "drug": "Br. Marichyadi oil / Bhringaraj oil/ Somraji/ Guruchyadi tel.",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 47,
+  "disease": "Psoriasis (Cka-Kushta)",
+  "group": "Compound drugs",
+  "drug": "Manikko ros",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 47,
+  "disease": "Psoriasis (Cka-Kushta)",
+  "group": "Compound drugs",
+  "drug": "Panchatikta ghrita guggulu",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 47,
+  "disease": "Psoriasis (Cka-Kushta)",
+  "group": "Compound drugs",
+  "drug": "Sharibadyrista /Manjisthadi Kwath",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 48,
+  "disease": "Leucoderma/ Vitiligo (Shet kustha)",
+  "group": "Single drugs",
+  "drug": "Buchkidana (Cullen corylifolia)",
+  "before": "Not yet known.",
+  "after": "It has a little poisons & adverse effects"
+ },
+ {
+  "pdf_page": 48,
+  "disease": "Leucoderma/ Vitiligo (Shet kustha)",
+  "group": "Single drugs",
+  "drug": "Khadir (Acacia catechu) + Tulshi (Ocimum sanctum) + Vringaraj (Eclipta alba) + sandal wood + apang bhasma + manshila",
+  "before": "Not yet known.",
+  "after": "It has a little poisons & adverse effects"
+ },
+ {
+  "pdf_page": 48,
+  "disease": "Leucoderma/ Vitiligo (Shet kustha)",
+  "group": "Single drugs",
+  "drug": "Neem leaf + Kalijira",
+  "before": null,
+  "after": "It has a little poisons & adverse effects"
+ },
+ {
+  "pdf_page": 48,
+  "disease": "Leucoderma/ Vitiligo (Shet kustha)",
+  "group": "Single drugs",
+  "drug": "Kurchi (Holarrhena anti dysenterica/ pubescence)",
+  "before": "Not yet known.",
+  "after": "It has a little poisons & adverse effects"
+ },
+ {
+  "pdf_page": 48,
+  "disease": "Leucoderma/ Vitiligo (Shet kustha)",
+  "group": "Single drugs",
+  "drug": "Thankuni (centella asiatica)",
+  "before": null,
+  "after": "It has a little poisons & adverse effects"
+ },
+ {
+  "pdf_page": 49,
+  "disease": "Leucoderma/ Vitiligo (Shet kustha)",
+  "group": "Single drugs",
+  "drug": "Bohera (Terminelia Belerica)",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 49,
+  "disease": "Leucoderma/ Vitiligo (Shet kustha)",
+  "group": "Single drugs",
+  "drug": "Purified Harital, Kuch & Raktachitamul",
+  "before": null,
+  "after": "Not yet known."
+ },
+ {
+  "pdf_page": 50,
+  "disease": "Gonorrhoea",
+  "group": "Compound drugs",
+  "drug": "Brihat Bangeshar",
+  "before": null,
+  "after": "Not yet Known ."
+ },
+ {
+  "pdf_page": 50,
+  "disease": "Gonorrhoea",
+  "group": "Compound drugs",
+  "drug": "Swarnabanga/Bangastak",
+  "before": null,
+  "after": "Not yet Known ."
+ },
+ {
+  "pdf_page": 50,
+  "disease": "Gonorrhoea",
+  "group": "Compound drugs",
+  "drug": "Chandanashab/Mehabazra rasyan",
+  "before": null,
+  "after": "Not yet Known ."
+ },
+ {
+  "pdf_page": 51,
+  "disease": "Firongo (Syphilis)",
+  "group": "Single drugs",
+  "drug": "Chobchini(Smilax china)",
+  "before": "Not yet known",
+  "after": "Be careful to use parod preparation drugs"
+ },
+ {
+  "pdf_page": 51,
+  "disease": "Firongo (Syphilis)",
+  "group": "Single drugs",
+  "drug": "Anantomul(Hemidesmus indicus)",
+  "before": "Not yet known",
+  "after": "Be careful to use parod preparation drugs"
+ },
+ {
+  "pdf_page": 51,
+  "disease": "Firongo (Syphilis)",
+  "group": "Single drugs",
+  "drug": "Apamarga (Achyranthes aspera)",
+  "before": "Not yet known",
+  "after": "Be careful to use parod preparation drugs"
+ },
+ {
+  "pdf_page": 51,
+  "disease": "Firongo (Syphilis)",
+  "group": "Single drugs",
+  "drug": "Akanda (Calotropis gigatea)",
+  "before": "Not yet known",
+  "after": "Be careful to use parod preparation drugs"
+ },
+ {
+  "pdf_page": 51,
+  "disease": "Firongo (Syphilis)",
+  "group": "Single drugs",
+  "drug": "Mandar flower",
+  "before": "Not yet known",
+  "after": "Be careful to use parod preparation drugs"
+ },
+ {
+  "pdf_page": 51,
+  "disease": "Firongo (Syphilis)",
+  "group": "Single drugs",
+  "drug": "Dumar (Ficus Racemosa)",
+  "before": "Not yet known",
+  "after": "Be careful to use parod preparation drugs"
+ },
+ {
+  "pdf_page": 51,
+  "disease": "Firongo (Syphilis)",
+  "group": "Single drugs",
+  "drug": "Dhub grass",
+  "before": "Not yet known",
+  "after": "Be careful to use parod preparation drugs"
+ },
+ {
+  "pdf_page": 51,
+  "disease": "Firongo (Syphilis)",
+  "group": "Single drugs",
+  "drug": "vringaraj + Chameli + Apamarga",
+  "before": "Not yet known",
+  "after": "Be careful to use parod preparation drugs"
+ },
+ {
+  "pdf_page": 51,
+  "disease": "Firongo (Syphilis)",
+  "group": "Single drugs",
+  "drug": "Chitraka ( Plumbago zeylanica)-root + pomegranate tree bark + apang leaf + neem leaf, bark",
+  "before": "Chitraka is an abortic herb ; Not yet known",
+  "after": "Chitraka is an abortic herb ; Be careful to use parod preparation drugs"
+ },
+ {
+  "pdf_page": 53,
+  "disease": "Leucorrhoea (Seto Prodor)-PID",
+  "group": "Single drugs",
+  "drug": "Supari (Areca catechu)",
+  "before": "Not yet known",
+  "after": "not taken in pregnancy"
+ },
+ {
+  "pdf_page": 53,
+  "disease": "Leucorrhoea (Seto Prodor)-PID",
+  "group": "Single drugs",
+  "drug": "Palas Leaves, Babul tree/banyan tree-bark, Hena plant-seeds, mango tree,fitkiri(Alum)",
+  "before": "alum should be purified before use ; Not yet known",
+  "after": "alum should be purified before use ; not taken in pregnancy"
+ },
+ {
+  "pdf_page": 53,
+  "disease": "Leucorrhoea (Seto Prodor)-PID",
+  "group": "Single drugs",
+  "drug": "Silajatu (Asphalt)",
+  "before": "Not yet known",
+  "after": "not taken in pregnancy"
+ },
+ {
+  "pdf_page": 53,
+  "disease": "Leucorrhoea (Seto Prodor)-PID",
+  "group": "Single drugs",
+  "drug": "Durba (Cynodon dactylon)",
+  "before": "alum should be purified before use ; Not yet known",
+  "after": "alum should be purified before use ; not taken in pregnancy"
+ },
+ {
+  "pdf_page": 53,
+  "disease": "Leucorrhoea (Seto Prodor)-PID",
+  "group": "Single drugs",
+  "drug": "Shatamuli (Asparagus racimosus)",
+  "before": "Not yet known",
+  "after": "not taken in pregnancy"
+ },
+ {
+  "pdf_page": 53,
+  "disease": "Leucorrhoea (Seto Prodor)-PID",
+  "group": "Single drugs",
+  "drug": "Bhuiamla (Phyllenthus niruri)+Lodh",
+  "before": "alum should be purified before use ; Not yet known",
+  "after": "alum should be purified before use ; not taken in pregnancy"
+ },
+ {
+  "pdf_page": 53,
+  "disease": "Leucorrhoea (Seto Prodor)-PID",
+  "group": "Single drugs",
+  "drug": "Eggshell",
+  "before": "Not yet known",
+  "after": "not taken in pregnancy"
+ },
+ {
+  "pdf_page": 53,
+  "disease": "Leucorrhoea (Seto Prodor)-PID",
+  "group": "Single drugs",
+  "drug": "Talmakhna (Hygrophyla auriculata)",
+  "before": "Not yet known",
+  "after": "not taken in pregnancy"
+ },
+ {
+  "pdf_page": 53,
+  "disease": "Leucorrhoea (Seto Prodor)-PID",
+  "group": "Single drugs",
+  "drug": "Anantomul (Hemidesmus indicus)",
+  "before": "Not yet known",
+  "after": "not taken in pregnancy"
+ },
+ {
+  "pdf_page": 53,
+  "disease": "Leucorrhoea (Seto Prodor)-PID",
+  "group": "Single drugs",
+  "drug": "Dumur(ficus hispida)",
+  "before": "Not yet known",
+  "after": "not taken in pregnancy"
+ },
+ {
+  "pdf_page": 53,
+  "disease": "Leucorrhoea (Seto Prodor)-PID",
+  "group": "Single drugs",
+  "drug": "Koetbel leaf + Dalim Leaf + Shatamuli+kumari",
+  "before": "Not yet known",
+  "after": "not taken in pregnancy"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Single drugs",
+  "drug": "Ashok (Saraca indica)",
+  "before": "Not yet known",
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Single drugs",
+  "drug": "Olot Kambal (Abroma augusta)",
+  "before": null,
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Single drugs",
+  "drug": "Ghritakumari (Aloe barbadensis)",
+  "before": null,
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Single drugs",
+  "drug": "Anantomul (Hemidesmus indicus)",
+  "before": "Not taking during pregnancy",
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Single drugs",
+  "drug": "Katanote (Amaronthus spinosus)",
+  "before": "Not taking during pregnancy",
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Single drugs",
+  "drug": "Dhatura (Datura indica)",
+  "before": null,
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Single drugs",
+  "drug": "Cotton plant root bark",
+  "before": null,
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Single drugs",
+  "drug": "Sesame seed",
+  "before": null,
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Single drugs",
+  "drug": "Lemongrass + Ruta graveolens + black pepper",
+  "before": null,
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Compound drugs",
+  "drug": "Tab. Rajaprobortani/Rajakalyan",
+  "before": "Not taking during pregnancy & mens running",
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Compound drugs",
+  "drug": "Syp. Ashokarist/Laboni",
+  "before": "Not taking during pregnancy & mens running",
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Compound drugs",
+  "drug": "Tab. Kankayangurika",
+  "before": "Not taking during pregnancy & mens running",
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Compound drugs",
+  "drug": "kumar kalpadrum Ghreeta",
+  "before": "Not taking during pregnancy & mens running",
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Compound drugs",
+  "drug": "Kumariasara",
+  "before": "Not taking during pregnancy & mens running",
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Compound drugs",
+  "drug": "Tab. Kharag barti",
+  "before": "Not taking during pregnancy & mens running",
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Compound drugs",
+  "drug": "Pradayari Lauha/ras",
+  "before": "Not taking during pregnancy & mens running",
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Compound drugs",
+  "drug": "Tab. Shibani",
+  "before": "Not taking during pregnancy & mens running",
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 54,
+  "disease": "Dysmenorrhoea",
+  "group": "Compound drugs",
+  "drug": "Chandana/Kalyani",
+  "before": "Not taking during pregnancy & mens running",
+  "after": "Not taking during pregnancy ; Not taking during pregnancy & mens running"
+ },
+ {
+  "pdf_page": 55,
+  "disease": "Sutika Roga (Puerperal disease)",
+  "group": "Compound drugs",
+  "drug": "Sutikahar ros/Sutika ballab ros",
+  "before": null,
+  "after": "Not yet known"
+ },
+ {
+  "pdf_page": 55,
+  "disease": "Sutika Roga (Puerperal disease)",
+  "group": "Compound drugs",
+  "drug": "Brh.Zirokaddo Modak",
+  "before": null,
+  "after": "Not yet known"
+ },
+ {
+  "pdf_page": 55,
+  "disease": "Sutika Roga (Puerperal disease)",
+  "group": "Compound drugs",
+  "drug": "Syp. Dashamularist/ Sutika Dasamul kwath",
+  "before": null,
+  "after": "Not yet known"
+ },
+ {
+  "pdf_page": 55,
+  "disease": "Sutika Roga (Puerperal disease)",
+  "group": "Compound drugs",
+  "drug": "Debdarvadi kwath/zirokarist",
+  "before": null,
+  "after": "Not yet known"
+ },
+ {
+  "pdf_page": 55,
+  "disease": "Sutika Roga (Puerperal disease)",
+  "group": "Compound drugs",
+  "drug": "Nasta Puspantak ros",
+  "before": null,
+  "after": "Not yet known"
+ },
+ {
+  "pdf_page": 55,
+  "disease": "Sutika Roga (Puerperal disease)",
+  "group": "Compound drugs",
+  "drug": "Chandrangsu ros",
+  "before": null,
+  "after": "Not yet known"
+ },
+ {
+  "pdf_page": 55,
+  "disease": "Sutika Roga (Puerperal disease)",
+  "group": "Compound drugs",
+  "drug": "Sharibadi churna",
+  "before": null,
+  "after": "Not yet known"
+ },
+ {
+  "pdf_page": 55,
+  "disease": "Sutika Roga (Puerperal disease)",
+  "group": "Compound drugs",
+  "drug": "Chandana",
+  "before": null,
+  "after": "Not yet known"
+ },
+ {
+  "pdf_page": 58,
+  "disease": "Loss of memory",
+  "group": "Single drugs",
+  "drug": "Brahmi(Bacopa monniera)",
+  "before": "Not yet known",
+  "after": "Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 58,
+  "disease": "Loss of memory",
+  "group": "Single drugs",
+  "drug": "Thankuni(Centella asiatica)",
+  "before": "Not yet known",
+  "after": "Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 58,
+  "disease": "Loss of memory",
+  "group": "Single drugs",
+  "drug": "Bacha(Acorus calamus)",
+  "before": "Not yet known",
+  "after": "Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 58,
+  "disease": "Loss of memory",
+  "group": "Single drugs",
+  "drug": "Gajor(Daucus carota)",
+  "before": "Not yet known",
+  "after": "Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 58,
+  "disease": "Loss of memory",
+  "group": "Single drugs",
+  "drug": "Golap(Rosadamascenes)",
+  "before": "Not yet known",
+  "after": "Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 58,
+  "disease": "Loss of memory",
+  "group": "Single drugs",
+  "drug": "Jatamangshi(Nardostachys jatamansi)",
+  "before": "Not yet known",
+  "after": "Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 59,
+  "disease": "Paralysis",
+  "group": "Single drugs",
+  "drug": "Aswagendha (Withania somnifora)",
+  "before": null,
+  "after": "Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 59,
+  "disease": "Paralysis",
+  "group": "Single drugs",
+  "drug": "Kucila (Strychnos nuxvomica)",
+  "before": "Datura, kuchila has little poisonous",
+  "after": "Datura, kuchila has little poisonous ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 59,
+  "disease": "Paralysis",
+  "group": "Single drugs",
+  "drug": "Kacha supari (Areca catechu)",
+  "before": null,
+  "after": "Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 59,
+  "disease": "Paralysis",
+  "group": "Single drugs",
+  "drug": "Bacha (Acorus calamus)",
+  "before": null,
+  "after": "Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 59,
+  "disease": "Paralysis",
+  "group": "Single drugs",
+  "drug": "Erondo (Ricinus connunis)",
+  "before": null,
+  "after": "Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 59,
+  "disease": "Paralysis",
+  "group": "Single drugs",
+  "drug": "Dhatura (Datura stramoniun) - Purified beej + Hingo (Ferula foetida) Latex.",
+  "before": "Datura, kuchila has little poisonous",
+  "after": "Datura, kuchila has little poisonous ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 59,
+  "disease": "Paralysis",
+  "group": "Single drugs",
+  "drug": "Shathi (curcuma zoederia)- Tuber + arjun (Terminalea arjuna)- Bark",
+  "before": null,
+  "after": "Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Single drugs",
+  "drug": "Guggulu (Commiphora Mukul)-Gum + Silajatu",
+  "before": null,
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Single drugs",
+  "drug": "Prosaroni (Paederia foetida)",
+  "before": "Avoid in pregnancy",
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Single drugs",
+  "drug": "Barela (Sida cordifolia)",
+  "before": null,
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Single drugs",
+  "drug": "Rasna (Vanda roxburghii)",
+  "before": null,
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Single drugs",
+  "drug": "Garlic (Allium sativum)",
+  "before": null,
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Single drugs",
+  "drug": "Karpur Oil + Olive oil",
+  "before": null,
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Single drugs",
+  "drug": "Sajina (Moringa oleifera)",
+  "before": null,
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Single drugs",
+  "drug": "Nisinda (Vitex nigundo)",
+  "before": null,
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Single drugs",
+  "drug": "Punornoba (Boerhaavia diffusa)",
+  "before": null,
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Single drugs",
+  "drug": "Eronda (Ricinus communis)",
+  "before": null,
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Single drugs",
+  "drug": "Akand (Calotropis gigantea)",
+  "before": "Should be careful in case of diabetic, hypertensive & renal failor patients",
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Compound drugs",
+  "drug": "Tab. Brihat Bat Gagankus/ Bat Gajendra singha",
+  "before": "Should be careful in case of diabetic, hypertensive & renal failor patients",
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Compound drugs",
+  "drug": "Tab. Nagendra",
+  "before": "Should be careful in case of diabetic, hypertensive & renal failor patients",
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 61,
+  "disease": "Rheumatoid Arthritis",
+  "group": "Compound drugs",
+  "drug": "Syp. Batari Rasayan",
+  "before": "Should be careful in case of diabetic, hypertensive & renal failor patients",
+  "after": "Avoid in pregnancy ; Should be careful in case of diabetic, hypertensive & renal failor patients"
+ },
+ {
+  "pdf_page": 64,
+  "disease": "Nervous debility",
+  "group": "Single drugs",
+  "drug": "Kuchila (strychnos nuxvomica)",
+  "before": "Kuch & kuchila are poisonous ; Not yet known",
+  "after": "Kuch & kuchila are poisonous"
+ },
+ {
+  "pdf_page": 64,
+  "disease": "Nervous debility",
+  "group": "Single drugs",
+  "drug": "Kuch (Abrus precatorius)",
+  "before": "Kuch & kuchila are poisonous ; Not yet known",
+  "after": "Kuch & kuchila are poisonous"
+ },
+ {
+  "pdf_page": 64,
+  "disease": "Nervous debility",
+  "group": "Compound drugs",
+  "drug": "Brihat Purnochandro ros",
+  "before": null,
+  "after": "Not yet known"
+ },
+ {
+  "pdf_page": 64,
+  "disease": "Nervous debility",
+  "group": "Compound drugs",
+  "drug": "Srikrishna Chaturmukh ros",
+  "before": null,
+  "after": "Not yet known"
+ },
+ {
+  "pdf_page": 64,
+  "disease": "Nervous debility",
+  "group": "Compound drugs",
+  "drug": "Jogendro ros",
+  "before": null,
+  "after": "Not yet known"
+ },
+ {
+  "pdf_page": 64,
+  "disease": "Nervous debility",
+  "group": "Compound drugs",
+  "drug": "Aswagandharist",
+  "before": null,
+  "after": "Not yet known"
+ },
+ {
+  "pdf_page": 64,
+  "disease": "Nervous debility",
+  "group": "Compound drugs",
+  "drug": "Sonjiboni/ Brahmi Rasayan.",
+  "before": null,
+  "after": "Not yet known"
+ }
+]

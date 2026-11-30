@@ -1,0 +1,343 @@
+pdf_page,row,drug,fields_changed
+21,8,Amoloki (Emblica officinalis),note_scope
+21,9,Guloncha (Tinospora cordifolia),contraindication;note_scope
+21,10,Jostimodhu (Glycirrhiza glabra),contraindication;note_scope
+21,11,Shankha,contraindication;note_scope
+22,2,Durba (Cynobol dactylon),note_scope
+22,3,Kukurmutha(Celsia coromandeliana),contraindication;note_scope
+22,4,Jostimodhu (Glycirrhiza glabra),contraindication;note_scope
+22,5,Dhatri louha(Bhabna),contraindication;note_scope
+22,6,Satamulayadi louha,contraindication;note_scope
+22,7,Usirasav,contraindication;note_scope
+22,8,Shamudraya/uashiradi churna,contraindication;note_scope
+22,9,Shonitargal ras,contraindication;note_scope
+22,10,Khandamlaxi,contraindication;note_scope
+22,11,Sularaj louha/Sul bozrini boti,note_scope
+23,11,Moharaj Nripoti bollav,dosage_form;form_alignment
+23,16,Amasayantak churna,dosage_form;form_alignment
+23,17,kutajabaleha,dosage_form;form_alignment
+25,3,Haritoki Khanda,dose_suspect
+25,4,Abhaya boti,dose_suspect
+25,6,Abhayarista,dose_suspect
+25,7,Jamani arka,dose_suspect
+26,6,Eladi gurika,note_scope
+26,7,Dhatri louha(Bhabna),note_scope
+26,8,Brishadhwaja ras (specially in pregnancy),note_scope
+26,9,Kumudaswar/Bamanamrita ras,contraindication;note_scope
+26,10,Guruchyadi kwath,contraindication;note_scope
+27,0,Sunthi (Zingiber afficinale),contraindication;note_scope
+27,1,Amalaki(Phylamthus emblica),note_scope
+27,2,Pipul (Piper longum),note_scope
+27,3,Jamani / Jira (Cumimum cymimun),contraindication;note_scope
+27,4,Sandab Laban + Lemon+ Haritaki,contraindication;note_scope
+27,5,Mohagni bati,note_scope
+27,6,Brihat Agnikumar ras,note_scope
+27,7,Mustakarista,contraindication;note_scope
+27,8,Jamani/jatamangsi/ karpuradya ark,contraindication;note_scope
+27,9,Labangadi kayagni/Bati,contraindication;note_scope
+27,10,Hazmola/Vaskar laban,contraindication;note_scope
+27,11,Narsar bati,contraindication;note_scope
+28,0,Nabayas Louha,contraindication;dose_suspect;note_scope
+28,1,Mohapippanpak/Pittantak ras/louha,contraindication;note_scope
+28,2,Brihat agnikumar Ras.,contraindication;dose_suspect;note_scope
+28,3,Arogya bardhini,dose_suspect;note_scope
+28,4,Rohitokarist,dose_suspect;note_scope
+28,5,Kalomeghasob,contraindication;dose_suspect;note_scope
+28,6,Chandanasob,contraindication;dose_suspect;note_scope
+28,7,Dhatri rasayan/ayaskriti,contraindication;dose_suspect;note_scope
+28,8,Kalomegh ( Andrographis peniculata),contraindication;note_scope
+28,9,Punanarnav(Boerhaavia biffusa),note_scope
+28,10,Katki (Picorrhiza kurroa),note_scope
+28,11,Rohitaka (Aphanamixis polystachya ),contraindication;note_scope
+28,12,Bhuiamla (Phyllanthus niruri),contraindication;note_scope
+28,13,Gulancha (Tinospora cordifolia),contraindication;note_scope
+28,14,Nata karanja (Caesalpinia bonduc),contraindication;note_scope
+28,15,Arogya bardhini,contraindication;note_scope
+28,16,Jakriddari louha,contraindication;note_scope
+28,17,Barishoshan ras,contraindication;note_scope
+28,18,Pittantok ras/louha,note_scope
+28,19,Kalameghasav,note_scope
+28,20,Punarnavadyarista/ Punarnabasob,note_scope
+28,21,Rohitakarist,contraindication;note_scope
+28,22,Rohitak louha,contraindication;note_scope
+28,23,Loknath ras,contraindication;note_scope
+31,0,Tulshi (Ocimum sanctum),contraindication;note_scope
+31,1,Basak (Adhatoda vasika),note_scope
+31,2,Dry Grapes/ Drakhsa (Vitis vinifera),note_scope
+31,3,Termeric+Gol marich,contraindication;note_scope
+31,4,Kuch (Abrus precatorius),contraindication;note_scope
+32,1,Ginger+Pippal+amloki+ Horitoki,dose_suspect
+32,3,Basantilok (kas) Ros/Nilkantha ros,contraindication;note_scope
+32,4,Chandramrita Ros,contraindication;note_scope
+32,5,Bashkarista/Basadi kwath,contraindication;dose_suspect;note_scope
+32,6,Sitopaladi churna,contraindication;note_scope
+32,7,Brihat Basabaleha,note_scope
+32,8,Kanakasob/Drakhasob,dose_suspect;note_scope
+32,9,Basak (Adhatoda vasica),contraindication;note_scope
+32,10,Jastimadhu (glycyrrhiza glabra),note_scope
+32,11,Drun puspi (Lecas aspera),note_scope
+32,12,Kalkasunda (Cassia sophera),contraindication;note_scope
+32,13,Kantikari (solamum xanthocarpum),contraindication;note_scope
+32,14,Dhutura (Datura alba),contraindication;note_scope
+32,15,Fry 4-5 Tsf termaric churna+1tsf butter +a little jaggery or sugar,contraindication;note_scope
+32,16,Bach (acorus calamus),contraindication;note_scope
+32,17,Haritoky+rock salt+ ginger+ jaggery,contraindication;note_scope
+33,0,Swaskaschintamoni/swaschintamoni Ros,contraindication;note_scope
+33,1,Swaskuthar Ros/Swas bhairob,contraindication;note_scope
+33,2,Subarna pushpasugaras/Bosontatilak (kas) ras,contraindication;note_scope
+33,3,Konakasob/Drakhasob,contraindication;note_scope
+33,4,Moha drakharista /Basakarist,contraindication;note_scope
+33,5,Bhargi gur,contraindication;note_scope
+33,6,Sitopaladi churna,contraindication;note_scope
+33,7,Chyabanprash/ agastya rasyon,note_scope
+33,8,Kalizira (Nigella sativa),dose_suspect
+33,10,Karpur (Cinnamomum camphora),dose_suspect
+33,11,Naradiya mahalakashmi bilas,contraindication;note_scope
+33,12,Laksmibilas,note_scope
+33,13,Chitrakharataki,note_scope
+33,14,Menthol/eucalyptus vapour,contraindication;note_scope
+33,15,Tab Kaph ketu,contraindication;note_scope
+33,16,Dhaskhadi kwath,contraindication;note_scope
+33,17,Sharabindu tel,contraindication;note_scope
+33,18,Amrita dhara (chamthor menthol & thymol recipe),contraindication;note_scope
+35,10,Gokhsur (Tribulus terrestris),contraindication;note_scope
+35,11,Shosha (Cucumis sativus),note_scope
+35,12,Patharkuchi (Bryophyllum calycinum),contraindication;note_scope
+35,13,Mula (Raphanus sativus),contraindication;note_scope
+35,14,Punarnava(Boerhaavia diffusa),contraindication;note_scope
+36,0,Kushabalaha,contraindication;note_scope
+36,1,Barunadaya louha,note_scope
+36,2,Chandanasab,note_scope
+36,3,Tarakesar ros..,contraindication;note_scope
+36,4,Gokshurabi Gurika,contraindication;note_scope
+36,5,Moheswar Bati,contraindication;note_scope
+36,6,Br. Bangesher/Swarnabanga,contraindication;note_scope
+37,8,Sonitargal ros/shilajatvadi lauh,contraindication;note_scope
+37,9,Ushirashab,note_scope
+37,10,Gakhradidi Kwath/churna,contraindication;note_scope
+37,11,Kushabaleha,contraindication;note_scope
+37,12,Tab. Brh. Bangesor,contraindication;note_scope
+37,13,Chandraprava boti,contraindication;note_scope
+39,5,Hen's egg,dosage_form;form_alignment
+39,6,Apang (Achyranthes aspera),dosage_form;form_alignment
+39,7,Sapestan (Cordia dichotoma),dosage_form;form_alignment
+39,8,Garlic + kalijira,dosage_form;dose_suspect;form_alignment
+39,9,Gakhuradi guggulu/ chandraprava bati,dosage_form;form_alignment
+39,10,Subarna basantamalati (antibiotic),dosage_form;form_alignment
+39,11,Punarnava mandura,dosage_form;form_alignment
+39,12,Chandanasob / Ushirasob,dosage_form;dose_suspect;form_alignment
+39,13,Triphala churna (to correct constipation),dosage_form;form_alignment
+43,0,Neem (Azadiracta indica),contraindication;note_scope
+43,1,Haridra (Curcuma longa),contraindication;note_scope
+43,2,Mehedi (Lawsonia inermis),contraindication;note_scope
+43,3,Ananta Mul/Shariba (Hemidesmus Indcus),contraindication;note_scope
+43,4,Kamomegh (Andrographis paniculata),note_scope
+43,5,Kalizira + Neem pata,contraindication;note_scope
+43,6,Gulancha (Tinospora Cordifolia),contraindication;note_scope
+43,7,Apang (Achyranthes aspera),contraindication;note_scope
+43,8,Purified sulphur,contraindication;note_scope
+44,0,Neem (Azadiracta Indica),contraindication;note_scope
+44,1,Haridra (Curcuma longa),contraindication;note_scope
+44,2,Mehedi (Lawsonia inermis),contraindication;note_scope
+44,3,Garlic (Alium sativam),contraindication;note_scope
+44,4,Papaya (Carica papaya),contraindication;note_scope
+44,5,Akand (Calotropis gigantesa),contraindication;note_scope
+44,6,Kalomegh + Tulshi pata + durbaghas + Kalizira + Neem pata,contraindication;note_scope
+44,7,Sulphur (Purified) + vaselin / bee's wax,note_scope
+44,8,Gulancha (Tinospora cordifolia),note_scope
+44,9,Majuphal + purified sulphur + mostured oil,contraindication;note_scope
+45,0,Neem (Azadarecta indica),contraindication;note_scope
+45,1,Haridra (Curcuma longa),contraindication;note_scope
+45,2,Mehedi (Lawsonia inermis),contraindication;note_scope
+45,3,Nishinda (Vitex negundo),contraindication;note_scope
+45,4,Durba ghas + Neem pata + Tulsi pata,contraindication;note_scope
+45,5,Kalizira + Neem pata,note_scope
+45,6,Thankuni (Centella asiatica),contraindication;note_scope
+45,7,Kalomegh (Andrographis paniculata),contraindication;note_scope
+45,8,Khadira (Acacia catechu),contraindication;note_scope
+45,9,Dhutura + Coper sulphet (After purified),contraindication;note_scope
+45,10,Aloe vera (Aloe barbadensis) + turified sulphur,contraindication;note_scope
+45,11,Gurici + haridra + khoer,contraindication;note_scope
+46,5,Neem (Azadarecta indica),contraindication;note_scope
+46,6,Haridra (Cuercuma longa),contraindication;note_scope
+46,7,Mehedi (Lawsonia inermis)- leaf+ Shimul (Bombax ceiba) Kanta,contraindication;note_scope
+46,8,Ghritokuamri (Aloe berbadensis),note_scope
+46,9,Swet sharisha + Halud/Masur dal,contraindication;note_scope
+46,10,Swet chandan (Santalum album),contraindication;note_scope
+46,11,Ananta Mul/Shariba (Hemidesmus Indcus),contraindication;note_scope
+46,12,Fresh kotbel (Feronia limonia),contraindication;note_scope
+47,1,Trifola churna,dosage_form;form_alignment
+47,2,Khodirarista,dosage_form;form_alignment
+47,3,Manitkya ros,dosage_form;form_alignment
+47,4,Saribadyrist,dosage_form;route;route_conflict;form_alignment;route_alignment
+47,5,Neem oil & + Marichadi oil,route;form_alignment;route_alignment
+47,6,Thankuni (Centella Asiatica),contraindication;note_scope
+47,7,Karanja (Pongomia pinnata),contraindication;note_scope
+47,8,Shomraj (Vernonia anthelminthca),contraindication;note_scope
+47,9,Guggulu (Commiphora mukul),note_scope
+47,10,Jangli badam (Terminalia catoppa),note_scope
+47,11,Grurchi + Khoer + Haridra + Kalijira,contraindication;note_scope
+47,12,Kasondi seed + radish+sulpher (Purified),contraindication;note_scope
+47,13,Chakundi (Cassia tora)- seed+kandur (coccinia indica),contraindication;note_scope
+48,3,Tab Sangibani (Kustha),dose_suspect
+48,4,Aswagandhadi Kwath,dose_suspect
+49,2,Swetari ras,note_scope
+49,3,Ananta mool salsa/ Bivitakadi kwath,note_scope
+49,4,Shomrazi oil/Gunj Oil,contraindication;note_scope
+49,5,Saribady rista /Khadirarista,contraindication;note_scope
+49,6,Tab. Arogya Bardhini,note_scope
+49,7,Shwitra panchanan tel/ shwithar lep,contraindication;note_scope
+49,8,Haridra (Curcuma longa),contraindication;note_scope
+49,9,Swetchandan (Samtalum album),contraindication;note_scope
+49,10,Mundi (sphaeranthus indicus),contraindication;note_scope
+49,11,Neem (Azadirecta indica),contraindication;note_scope
+49,12,Ada (Gingiber officinalis),contraindication;note_scope
+49,13,Punarnaba (Boerhaavia diffusa),note_scope
+49,14,Tulsi + Radish+Gairika,note_scope
+50,7,Kabab chini ( Piper cubeba),dosage_form;dose_suspect;note_scope;form_alignment
+50,8,Gulancha ( Tinospora cordifolia),dosage_form;contraindication;note_scope;form_alignment
+50,9,Haridra(Curcuma longa),dosage_form;contraindication;note_scope;form_alignment
+50,10,Dry Amloki + Honey,dosage_form;contraindication;note_scope;form_alignment
+50,11,Supari (Areca catechu),dosage_form;contraindication;note_scope;form_alignment
+50,12,Khoer (Acacia catechu),contraindication;note_scope
+50,13,Katanote(Amaranthus spinosus),contraindication;note_scope
+50,14,Tishi (Linum usitatissimum),note_scope
+50,15,Gerumati(Bole rubra)+fitkiri(Alum),note_scope
+50,16,Gokhur-kata+bala-root,contraindication;note_scope
+51,0,Sharibadyarista,contraindication;note_scope
+51,1,Pashanvededi/ chantanadi churna,note_scope
+51,2,Prameha setu/kandarpa ras,note_scope
+51,3,Triphola kwath,route;contraindication;note_scope;route_alignment
+51,4,Tab. mehakulantak/Biskulantak,contraindication;note_scope
+51,5,Chobchini(Smilax china),contraindication;note_scope
+51,6,Anantomul(Hemidesmus indicus),note_scope
+51,7,Apamarga (Achyranthes aspera),note_scope
+51,8,Akanda (Calotropis gigatea),contraindication;dose_suspect;note_scope
+51,9,Mandar flower,contraindication;note_scope
+51,10,Dumar (Ficus Racemosa),dosage_form;dose;route;contraindication;dose_alignment;dose_suspect;note_scope;form_alignment;route_alignment
+51,11,Dhub grass,dosage_form;dose;route;contraindication;dose_alignment;dose_suspect;note_scope;form_alignment;route_alignment
+51,12,vringaraj + Chameli + Apamarga,dosage_form;dose;route;contraindication;dose_alignment;dose_suspect;note_scope;form_alignment;route_alignment
+51,13,"Chitraka ( Plumbago zeylanica)-root + pomegranate tree bark + apang leaf + neem leaf, bark",dosage_form;dose;route;contraindication;dose_alignment;dose_suspect;note_scope;form_alignment;route_alignment
+53,0,Supari (Areca catechu),note_scope
+53,1,"Palas Leaves, Babul tree/banyan tree-bark, Hena plant-seeds, mango tree,fitkiri(Alum)",contraindication;note_scope
+53,2,Silajatu (Asphalt),contraindication;note_scope
+53,3,Durba (Cynodon dactylon),contraindication;note_scope
+53,4,Shatamuli (Asparagus racimosus),contraindication;note_scope
+53,5,Bhuiamla (Phyllenthus niruri)+Lodh,contraindication;note_scope
+53,6,Eggshell,contraindication;note_scope
+53,7,Talmakhna (Hygrophyla auriculata),contraindication;note_scope
+53,8,Anantomul (Hemidesmus indicus),contraindication;note_scope
+53,9,Dumur(ficus hispida),contraindication;note_scope
+53,10,Koetbel leaf + Dalim Leaf + Shatamuli+kumari,contraindication;note_scope
+53,11,Prodantak ras/ lauha,contraindication;note_scope
+53,12,Ashoak Ghrita,contraindication;note_scope
+53,13,Syp. Patrangasab,contraindication;note_scope
+53,14,Tab. Silajut,contraindication;note_scope
+53,15,Pushyanug Churna/Puga khand,note_scope
+53,16,Tab.Ratnaprava,note_scope
+53,17,Tab. Shibani,contraindication;note_scope
+53,18,Chandana/kalyani,contraindication;note_scope
+54,9,Tab. Rajaprobortani/Rajakalyan,note_scope
+54,10,Syp. Ashokarist/Laboni,note_scope
+54,11,Tab. Kankayangurika,contraindication;note_scope
+54,12,kumar kalpadrum Ghreeta,contraindication;note_scope
+54,13,Kumariasara,contraindication;note_scope
+54,14,Tab. Kharag barti,contraindication;note_scope
+54,15,Pradayari Lauha/ras,contraindication;note_scope
+54,16,Tab. Shibani,contraindication;note_scope
+54,17,Chandana/Kalyani,contraindication;note_scope
+55,0,Brihoti (Solanum indicum),contraindication;note_scope
+55,1,Kontokari (Solanum xanthocarpum),contraindication;note_scope
+55,2,Jayphal/Nutmeg (Myristica fragrans),contraindication;note_scope
+55,3,Musta (Cyperus rotundus),contraindication;note_scope
+55,4,Kalijira (Nigella sativa),note_scope
+55,5,Olot Kambal (Abroma augusta),note_scope
+55,6,Methi (Trigonella foenum graecum)-beej+ Gandhavaduli+ kalijira,contraindication;note_scope
+55,7,Note: for increasing brest milk secretion Kalijira,contraindication;note_scope
+56,2,Tab Rjaprabartani,note_scope
+56,3,Syp.Ashokarist/ Laksmanarist,note_scope
+56,4,Tab Rajakalyan,contraindication;note_scope
+56,5,Syp. Dashamularist.,contraindication;note_scope
+56,6,Louhasob,contraindication;note_scope
+58,0,Brahmi(Bacopa monniera),note_scope
+58,1,Thankuni(Centella asiatica),note_scope
+58,2,Bacha(Acorus calamus),contraindication;note_scope
+58,3,Gajor(Daucus carota),contraindication;note_scope
+58,4,Golap(Rosadamascenes),contraindication;note_scope
+58,5,Jatamangshi(Nardostachys jatamansi),contraindication;note_scope
+58,6,Sharswata/sarasrata churna,contraindication;note_scope
+58,7,Bilbaidya/kalyan churna,contraindication;note_scope
+58,8,Brahmi/kshirkalyan/Chagaladya ghrita,note_scope
+58,9,Br. purnachandra/Murchantak ras,note_scope
+58,10,Brahmi/Sanjibani Rasyan,note_scope
+59,7,Rasaraj ras,contraindication;note_scope
+59,8,Akangabir/ nagendra boti,contraindication;note_scope
+59,9,Jogendra ras,contraindication;note_scope
+59,10,Brihat Batchintamoni,contraindication;note_scope
+59,11,Aswagandharist/ dashamularist,contraindication;note_scope
+59,12,Baladi/ masa baladi kwath,contraindication;note_scope
+59,13,Hangsadi/ chhagaladya ghrita,contraindication;note_scope
+59,14,Saptaprastamohamas tel/ narayan tel/ mohabatari tel/ bola tel,note_scope
+60,1,Brahmi + Bacha + Amloki,route
+60,2,Long pepper (Piper longum),dose_suspect
+60,3,Jayphal (myristica fragrans - Seed + Satamuli (Asparagus racemosus),dose_suspect
+60,4,Tulsi (Ocimum sanctum) + Aswagandha (withania somnifera),dose_suspect
+60,5,Sushni shakh - whole plant + Bhui kusmanda- beej,dose_suspect
+60,7,Tab. Nidrakar,dosage_form;route;form_alignment;route_alignment
+60,9,Br. Dasamul/ Bayucha suraendra tel/ pusph raj praasoroni/ laksmi bilas tel,dosage_form;route;route_conflict;form_alignment;route_alignment
+60,10,Triphala Churna,dosage_form;route;route_conflict;form_alignment;route_alignment
+60,11,Tab. Mohalakhi bilas/ Swarna sindur,dosage_form;form_alignment
+60,12,Brahmi ghrita,dosage_form;route;form_alignment;route_alignment
+60,13,Chintamoni chaturmukh/ chaturraj ras,dosage_form;route;form_alignment;route_alignment
+62,9,Prasaroni (Paederia foetida),contraindication;note_scope
+62,10,Guggulu (Commiphora mukul),dosage_form;route;contraindication;note_scope;route_conflict;form_alignment;route_alignment
+62,11,Erondo (Ricinus communis),dosage_form;route;contraindication;note_scope;form_alignment;route_alignment
+62,12,Dhatura (Datura metel/ alba),dosage_form;route;contraindication;note_scope;form_alignment;route_alignment
+62,13,Nishinda (Vitex negundo),dosage_form;route;contraindication;note_scope;route_conflict;form_alignment;route_alignment
+62,14,Ada + Long pepper + Butter/ milk + mustard oil + Curds,dosage_form;route;note_scope;route_conflict;form_alignment;route_alignment
+62,15,Akand (Calotropis gigantea),dosage_form;route;contraindication;note_scope;form_alignment;route_alignment
+62,16,Garlic (Allium sativum),contraindication;note_scope
+63,0,Agor (Aquilaria malacensis/ agallocha),contraindication;note_scope
+63,1,Clove/Long /Mustard Oil,contraindication;note_scope
+63,2,Long pepper + Cow's Urine + Castor oil,note_scope
+63,3,Tab. Yogoraj guggulu,note_scope
+63,4,Tab. Nagandra/ brihat batgojangkus,note_scope
+63,5,Swalparasuna pinda,note_scope
+63,6,Sri bisnuras/ batgajangkus Chintamoni,note_scope
+63,7,Brihat Chhagaladdya Ghreeta,contraindication;note_scope
+63,8,Prasarani sandhan,contraindication;note_scope
+63,9,Eronda paka,contraindication;note_scope
+63,10,Singhanad guggulu,contraindication;note_scope
+63,11,Tah. Batari guggulu,contraindication;note_scope
+63,12,Ashtakadhva tel/Batraj tel,contraindication;note_scope
+63,13,Saindhavadya tel/ kubja prasarani,contraindication;note_scope
+64,0,Thankuni (Centella asiatica),contraindication;note_scope
+64,1,Brahami (Bacopa moniera),contraindication;note_scope
+64,2,Sotomuli (Asparagus racemosus),contraindication;note_scope
+64,3,Aswagandha (Withania somnifera),contraindication;note_scope
+64,4,Pan (Piper betel),contraindication;note_scope
+64,5,Vringoraj (Webeliacal endulacea),contraindication;note_scope
+64,6,Bacha (Acorus calamus),note_scope
+64,7,Kuchila (strychnos nuxvomica),contraindication;note_scope
+64,8,Talmakhna (Hygrophyla auriculata),contraindication;note_scope
+64,9,Kuch (Abrus precatorius),contraindication;note_scope
+64,10,Gajor ( Daucus carota),contraindication;note_scope
+64,11,Golap (Rosa damascena),contraindication;note_scope
+64,12,Khejur (Phoenix sytvestris),contraindication;note_scope
+64,13,Labanga / Clove (Eugenia caryophyllus),contraindication;note_scope
+65,0,Makardwaj rasyan,note_scope
+65,1,Sarswata/ Bilbaidya churna,note_scope
+65,2,Sidha Makardwaj,contraindication;note_scope
+65,3,Guggulu (Commiphora mukul),contraindication;note_scope
+65,4,Erondo (Ricinus communis),contraindication;note_scope
+65,5,Dhatura (Datura metel/ alba),contraindication;note_scope
+65,6,Indrani (Vitex negundo),contraindication;note_scope
+65,7,Garlic + Ginger + Ajamada + Termeric,contraindication;note_scope
+65,8,Akand (Calotropis gigantea),contraindication;note_scope
+65,9,Agor (Aquilaria agallocha),contraindication;note_scope
+65,10,Clove/Long /Mustard Oil,contraindication;note_scope
+65,11,Long pepper + Cow's Urine + Castor oil,contraindication;note_scope
+65,12,Karanga (Pongamia pinnata),note_scope
+65,13,Prosaroni (Paederia foetida),note_scope
+65,14,Triphala 150 gm + Sulphur (Purified) -50 gm + Guggulu (Purified) -50 gm + Castor Oil 50 gm + Ginger powder,contraindication;note_scope
+65,15,Ulat chandal (Gloriosa superba),contraindication;note_scope

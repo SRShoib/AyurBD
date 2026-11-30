@@ -1,0 +1,2229 @@
+{
+ "cell_checks": {
+  "page_text_exact": 4678,
+  "find_tables_same": 4680,
+  "page_text_tokens": 2
+ },
+ "captions": [
+  {
+   "pdf_page": 69,
+   "caption": "Table 1.1: Types of Kasa with their characteristics",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 71,
+   "caption": "Table 1.2: Common medicines at level 1 for Kasa",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 71,
+   "caption": "Table 1.3: Medicines at level 1 for Vataja Kasa",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 6
+  },
+  {
+   "pdf_page": 72,
+   "caption": "Table 1.4: Medicines at level 1 for Pittaja Kasa",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 5
+  },
+  {
+   "pdf_page": 72,
+   "caption": "Table 1.5: Medicines at level 1 for Kaphaja Kasa",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 73,
+   "caption": "Table 1.6: Common medicines at level 2 for all type of Kasa",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 5
+  },
+  {
+   "pdf_page": 73,
+   "caption": "Table 1.7: Medicines at level 2 for different type of Kasa",
+   "medicine": true,
+   "level": 2,
+   "tables": 2,
+   "rows": 21
+  },
+  {
+   "pdf_page": 79,
+   "caption": "Table 2.1: Medicines at level 1 for Kaphadhika Tamaka Swasa",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 13
+  },
+  {
+   "pdf_page": 80,
+   "caption": "Table 2.2: Medicines at level 1 for Vatadhika Tamaka Swasa",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 8
+  },
+  {
+   "pdf_page": 82,
+   "caption": "Table 2.3: Medicines at level 2 for Kaphadhika Tamaka Swasa",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 11
+  },
+  {
+   "pdf_page": 83,
+   "caption": "Table 2.4: Medicines at level 3 for Kaphadhika Tamaka Swasa",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 3
+  },
+  {
+   "pdf_page": 84,
+   "caption": "Table 2.5: Medicines at level 3 for Vatadhika Tamaka Swasa",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 2
+  },
+  {
+   "pdf_page": 92,
+   "caption": "Table 3.1: Medicines at level 1 for Amlapitta",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 7
+  },
+  {
+   "pdf_page": 93,
+   "caption": "Table 3.2: Medicines at level 2 for Amlapitta",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 8
+  },
+  {
+   "pdf_page": 98,
+   "caption": "Table 4.1: Medicines at level 1 for Jalodara",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 11
+  },
+  {
+   "pdf_page": 99,
+   "caption": "Table 4.2: Medicines at level 2 for Jalodara",
+   "medicine": true,
+   "level": 2,
+   "tables": 2,
+   "rows": 8
+  },
+  {
+   "pdf_page": 106,
+   "caption": "Table 5.1: Medicines at level 1 for Amavata",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 11
+  },
+  {
+   "pdf_page": 107,
+   "caption": "Table 5.2: Medicines at level 2 for Amavata",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 6
+  },
+  {
+   "pdf_page": 109,
+   "caption": "Table 5.3: Medicines at level 3 for Amavata",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 6
+  },
+  {
+   "pdf_page": 112,
+   "caption": "Table 6.1: Medicines at level 1 for Jwara",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 7
+  },
+  {
+   "pdf_page": 112,
+   "caption": "Table 6.2: Management of Jwara as per the Doshik predominance at level 1",
+   "medicine": true,
+   "level": 1,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 113,
+   "caption": "Table 6.3: Clinical features as per Doshik predominance",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 114,
+   "caption": "Table 6.4: Clinical features at the level of Dhatus.",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 114,
+   "caption": "Table 6.5: Management of Jwara at level 2 as per Dhatugata Avastha",
+   "medicine": true,
+   "level": 2,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 115,
+   "caption": "Table 6.6: Medicines at level 2 for Jwara",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 7
+  },
+  {
+   "pdf_page": 116,
+   "caption": "Table 6.7: Comparative features for various type of Jwara",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 117,
+   "caption": "Table 6.8: Medicines for Dengue fever",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 6
+  },
+  {
+   "pdf_page": 118,
+   "caption": "Table 6.9: Medicines for Influenza",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 12
+  },
+  {
+   "pdf_page": 118,
+   "caption": "Table 6.10: Medicines for Malaria",
+   "medicine": true,
+   "level": null,
+   "tables": 2,
+   "rows": 11
+  },
+  {
+   "pdf_page": 123,
+   "caption": "Table 7.1: Medicines at level 1 for Pandu",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 11
+  },
+  {
+   "pdf_page": 124,
+   "caption": "Table 7.2: Medicines at level 2 for Pandu",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 10
+  },
+  {
+   "pdf_page": 129,
+   "caption": "Table 8.1: Medicines at level 1 for Ekakushta",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 9
+  },
+  {
+   "pdf_page": 131,
+   "caption": "Table 8.2: Medicines at level 2 for Ekakushta",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 7
+  },
+  {
+   "pdf_page": 134,
+   "caption": "Table 9.1: Medicines at level 1 for Kamala",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 8
+  },
+  {
+   "pdf_page": 135,
+   "caption": "Table 9.2: Medicines at level 2 for Kamala",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 140,
+   "caption": "Table 10.1: Medicines at level 1 for Hypothyroidism",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 8
+  },
+  {
+   "pdf_page": 141,
+   "caption": "Table 10.2: Medicines at level 2 for Hypothyroidism",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 141,
+   "caption": "Table 10.3: Medicines at level 3 for Hypothyroidism",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 2
+  },
+  {
+   "pdf_page": 144,
+   "caption": "Table 11.1: Medicines at level 1 for Madhumeha",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 9
+  },
+  {
+   "pdf_page": 145,
+   "caption": "Table 11.2: Chart Showing various diet Useful in Prameha",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 147,
+   "caption": "Table 11.3: Medicines at level 2 for Prameha",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 6
+  },
+  {
+   "pdf_page": 151,
+   "caption": "Table 12.1: Medicines at level 1 for Sthaulya",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 13
+  },
+  {
+   "pdf_page": 153,
+   "caption": "Table 12.2: Medicines at level 2 for Sthaulya",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 157,
+   "caption": "Table 13.1: Types of Arsha with their characteristics",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 158,
+   "caption": "Table 13.2: Medicines at level 1 for Arsha",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 11
+  },
+  {
+   "pdf_page": 160,
+   "caption": "Table 13.3: Medicines at level 2 for Arsha",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 5
+  },
+  {
+   "pdf_page": 163,
+   "caption": "Table 14.1: Types of Atisara with their characteristics",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 164,
+   "caption": "Table 14.2: Medicines at level 1 for Atisara",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 12
+  },
+  {
+   "pdf_page": 165,
+   "caption": "Table 14.3: Medicines at level 2 for Atisara",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 7
+  },
+  {
+   "pdf_page": 166,
+   "caption": "Table 14.4: Medicines at level 3 for Atisara",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 3
+  },
+  {
+   "pdf_page": 168,
+   "caption": "Table 15.1: Types of Bhagandara with their characteristics",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 169,
+   "caption": "Table 15.2: Another classification of Bhagandara based on Dosha Samsarga",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 170,
+   "caption": "Table 15.3: Medicines at level 1 for Bhagandara",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 9
+  },
+  {
+   "pdf_page": 171,
+   "caption": "Table 15.4: Medicines at level 2 for Bhagandara",
+   "medicine": true,
+   "level": 2,
+   "tables": 2,
+   "rows": 12
+  },
+  {
+   "pdf_page": 176,
+   "caption": "Table 16.1: Medicines at level 1 for Krimi",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 10
+  },
+  {
+   "pdf_page": 177,
+   "caption": "Table 16.2: Medicines at level 2 for Krimi",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 179,
+   "caption": "Table 17.1: Medicines at level 1 for Parikartika",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 9
+  },
+  {
+   "pdf_page": 181,
+   "caption": "Table 17.2: Medicines at level 2 for Parikartika",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 187,
+   "caption": "Table 18.1: Medicines at level 1 for Anidra",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 7
+  },
+  {
+   "pdf_page": 189,
+   "caption": "Table 18.2: Medicines at level 2 for Anidra",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 191,
+   "caption": "Table 19.1: Medicines at level 1 for Apasmara",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 7
+  },
+  {
+   "pdf_page": 192,
+   "caption": "Table 19.2: Medicines at level 2 for Apasmara",
+   "medicine": true,
+   "level": 2,
+   "tables": 2,
+   "rows": 9
+  },
+  {
+   "pdf_page": 194,
+   "caption": "Table 19.3: Medicines at level 3 for Apasmara",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 3
+  },
+  {
+   "pdf_page": 196,
+   "caption": "Table 20.1: Medicines at level 1 for Vishada",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 8
+  },
+  {
+   "pdf_page": 197,
+   "caption": "Table 20.2: Medicines at level 2 for Vishaada",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 7
+  },
+  {
+   "pdf_page": 202,
+   "caption": "Table 21.1: Medicines at level 1 for Ashmari",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 12
+  },
+  {
+   "pdf_page": 204,
+   "caption": "Table 21.2: Medicines at level 2 for Ashmari",
+   "medicine": true,
+   "level": 2,
+   "tables": 2,
+   "rows": 10
+  },
+  {
+   "pdf_page": 208,
+   "caption": "Table 22.1: Medicines at level 1 for Mutraghata",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 12
+  },
+  {
+   "pdf_page": 210,
+   "caption": "Table 22.2: Medicines at level 2 for Mutraghata",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 2
+  },
+  {
+   "pdf_page": 212,
+   "caption": "Table 23.1: Differential diagnosis of Mutrashtila with their clinical features",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 213,
+   "caption": "Table 23.2: Medicines at level 1 for Mutrashtila",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 10
+  },
+  {
+   "pdf_page": 215,
+   "caption": "Table 23.3: Medicines at level 2 for Mutrashtila",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 14
+  },
+  {
+   "pdf_page": 221,
+   "caption": "Table 24.2: Differential diagnosis of Asrigdara",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 221,
+   "caption": "Table 24.1: Types of Asrigdara with their",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 222,
+   "caption": "Table 24.3: Medicines at level 1 for Asrigdara",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 8
+  },
+  {
+   "pdf_page": 223,
+   "caption": "Table 24.4: Medicines at level 2 for Asrigdara",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 224,
+   "caption": "Table 24.5: Medicines at level 3 for Asrigdara",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 5
+  },
+  {
+   "pdf_page": 227,
+   "caption": "Table 25.1: Medicines at level 1 for Kashtaartava",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 9
+  },
+  {
+   "pdf_page": 229,
+   "caption": "Table 25.2: Medicines at level 2 for Kashtaartava",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 230,
+   "caption": "Table 25.3: Basti Dravyas at level 2 for Kashtaartava",
+   "medicine": false,
+   "level": 2,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 231,
+   "caption": "Table 25.4: Medicines at level 3 for Kashtaartava with heavy bleeding",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 231,
+   "caption": "Table 25.5: Medicines at level 3 for Kashtaartava with scanty bleeding",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 3
+  },
+  {
+   "pdf_page": 234,
+   "caption": "Table 26.1: Medicines at level 1 for Shweta Pradara",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 7
+  },
+  {
+   "pdf_page": 235,
+   "caption": "Table 26.2: Medicines used for Yoni Prakshalana in Shweta Pradara",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 7
+  },
+  {
+   "pdf_page": 235,
+   "caption": "Table 26.3: Medicines used as Yoni Varti in Shweta Pradara",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 2
+  },
+  {
+   "pdf_page": 236,
+   "caption": "Table 26.4: Medicines used as Yoni Pichu in Shweta Pradara",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 236,
+   "caption": "Table 26.5: Medicines used for Yoni Dhupan in Shweta Pradara",
+   "medicine": true,
+   "level": null,
+   "tables": 1,
+   "rows": 2
+  },
+  {
+   "pdf_page": 236,
+   "caption": "Table 26.6: Medicines at level 2 for Shweta Pradara",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 2
+  },
+  {
+   "pdf_page": 241,
+   "caption": "Table 27.1: Medicines at level 1 for Avabahuka",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 9
+  },
+  {
+   "pdf_page": 243,
+   "caption": "Table 27.2: Medicines at level 2 for Avabahuka",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 16
+  },
+  {
+   "pdf_page": 244,
+   "caption": "Table 27.3: Panchakarma Procedures at level 3 for Avabahuka",
+   "medicine": false,
+   "level": 3,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 247,
+   "caption": "Table 28.1: Medicines at level 1 for Katigraha",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 13
+  },
+  {
+   "pdf_page": 249,
+   "caption": "Table 28.2: Medicines at level 2 for Katigraha",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 10
+  },
+  {
+   "pdf_page": 250,
+   "caption": "Table 28.3: Medicines at level 3 for Katigraha",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 4
+  },
+  {
+   "pdf_page": 251,
+   "caption": "Table 28.4: Panchakarma procedures at level 4 for Katigraha",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 254,
+   "caption": "Table 29.1: Medicines at level 1 for Gridhrasi",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 12
+  },
+  {
+   "pdf_page": 256,
+   "caption": "Table 29.2: Medicines at level 2 for Gridhrasi",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 12
+  },
+  {
+   "pdf_page": 257,
+   "caption": "Table 29.3: Panchakarma Procedures at level 3 for Gridhrasi",
+   "medicine": false,
+   "level": 3,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 262,
+   "caption": "Table 30.1: Differential diagnosis of Pakshaghat with various presentations of the diseases",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 265,
+   "caption": "Table 30.2: Medicines at level 1 for Pakshaghat",
+   "medicine": true,
+   "level": 1,
+   "tables": 3,
+   "rows": 21
+  },
+  {
+   "pdf_page": 269,
+   "caption": "Table 30.3: Medicines at level 2 for Pakshaghat",
+   "medicine": true,
+   "level": 2,
+   "tables": 5,
+   "rows": 51
+  },
+  {
+   "pdf_page": 274,
+   "caption": "Table 30.4: Panchakarma procedures at level 3 for Pakshaghat",
+   "medicine": false,
+   "level": 3,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 279,
+   "caption": "Table 31.1: Medicines at level 1 for Sandhivata",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 9
+  },
+  {
+   "pdf_page": 281,
+   "caption": "Table 31.2: Medicines at level 2 for Sandhivata",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 7
+  },
+  {
+   "pdf_page": 284,
+   "caption": "Table 32.1: Medicines at level 1 for Vatarakta",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 12
+  },
+  {
+   "pdf_page": 286,
+   "caption": "Table 32.2: Medicines at level 2 for Vatarakta",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 9
+  },
+  {
+   "pdf_page": 287,
+   "caption": "Table 32.3: Rasayanas can be used at level 3 for Vatarakta",
+   "medicine": true,
+   "level": 3,
+   "tables": 1,
+   "rows": 2
+  },
+  {
+   "pdf_page": 292,
+   "caption": "Table 33.1: Differentiating features of common types of conjunctivitis:",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 292,
+   "caption": "Table 33.2: Medicines at level 1 for Abhishyanda",
+   "medicine": true,
+   "level": 1,
+   "tables": 2,
+   "rows": 12
+  },
+  {
+   "pdf_page": 295,
+   "caption": "Table 33.3: Medicines at level 2 for Abhishyanda",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 5
+  },
+  {
+   "pdf_page": 296,
+   "caption": "Table 33.4: Shodhana Chikitsa and other Kriyakalpas at level 3 for Abhishyanda",
+   "medicine": false,
+   "level": 3,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 303,
+   "caption": "Table 34.1: Medicines at level 2 for Adhimantha",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 12
+  },
+  {
+   "pdf_page": 306,
+   "caption": "Table 34.2: Uses of Nasyas in various type of Adhimantha",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 306,
+   "caption": "Table 34.3: Uses of Tarpana in various type of Adhimantha",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 307,
+   "caption": "Table 34.4: Uses of Ashchyotana & Parisheka in various type of Adhimantha",
+   "medicine": true,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 307,
+   "caption": "Table 34.5: Uses of Anjana in various type of Adhimantha",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 307,
+   "caption": "Table 34.6: Uses of Siramokshana in various type of Adhimantha",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 307,
+   "caption": "Table 34.7: Uses of Dhumapana in various type of Adhimantha",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 315,
+   "caption": "Table 35.1: Medicines at level 1 for Dantaveshtaka",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 5
+  },
+  {
+   "pdf_page": 316,
+   "caption": "Table 35.2: Medicines at level 2 for Dantaveshtaka",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 3
+  },
+  {
+   "pdf_page": 317,
+   "caption": "Table 35.3: Kriya Kalpa / Panchakarma at level 3 for Dantaveshtaka",
+   "medicine": false,
+   "level": 3,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 320,
+   "caption": "Table 36.1: Medicines at level 1 for Mukhapaka",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 7
+  },
+  {
+   "pdf_page": 321,
+   "caption": "Table 36.2: Medicines at level 2 for Mukhapaka",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 8
+  },
+  {
+   "pdf_page": 322,
+   "caption": "Table 36.3: Medicines at level 3 for Mukhapaka",
+   "medicine": true,
+   "level": 3,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 327,
+   "caption": "Table 37.1: Medicines at level 1 for Pratishyaya",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 11
+  },
+  {
+   "pdf_page": 328,
+   "caption": "Table 37.2: Medicines at level 2 for Pratishyay",
+   "medicine": true,
+   "level": 2,
+   "tables": 2,
+   "rows": 11
+  },
+  {
+   "pdf_page": 334,
+   "caption": "Table 38.1: Clinical features of different types of Shiroroga",
+   "medicine": false,
+   "level": null,
+   "tables": 0,
+   "rows": 0
+  },
+  {
+   "pdf_page": 335,
+   "caption": "Table 38.2: Medicines at level 1 for Shiroroga",
+   "medicine": true,
+   "level": 1,
+   "tables": 1,
+   "rows": 2
+  },
+  {
+   "pdf_page": 336,
+   "caption": "Table 38.3: Medicines at level 2 for Shiroroga",
+   "medicine": true,
+   "level": 2,
+   "tables": 1,
+   "rows": 3
+  },
+  {
+   "pdf_page": 337,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "medicine": true,
+   "level": 3,
+   "tables": 0,
+   "rows": 0
+  }
+ ],
+ "subheadings": [
+  {
+   "pdf_page": 73,
+   "caption": "Table 1.7: Medicines at level 2 for different type of Kasa",
+   "text": "Vataja Kasa",
+   "route": null
+  },
+  {
+   "pdf_page": 73,
+   "caption": "Table 1.7: Medicines at level 2 for different type of Kasa",
+   "text": "Pittaja Kasa",
+   "route": null
+  },
+  {
+   "pdf_page": 73,
+   "caption": "Table 1.7: Medicines at level 2 for different type of Kasa",
+   "text": "Kaphaj Kasa",
+   "route": null
+  },
+  {
+   "pdf_page": 74,
+   "caption": "Table 1.7: Medicines at level 2 for different type of Kasa",
+   "text": "Kshataja Kasa",
+   "route": null
+  },
+  {
+   "pdf_page": 74,
+   "caption": "Table 1.7: Medicines at level 2 for different type of Kasa",
+   "text": "Kshayaj Kasa",
+   "route": null
+  },
+  {
+   "pdf_page": 247,
+   "caption": "Table 28.1: Medicines at level 1 for Katigraha",
+   "text": "Murivenna/ Sahachardi Taila/ Kuzhampu, Karpasasthydi Taila / Kuzhampu, Dhanwntharam Taila / Kuzhampu, Nirgundyadi Taila, Bala Taila etc For External application",
+   "route": null
+  },
+  {
+   "pdf_page": 265,
+   "caption": "Table 30.2: Medicines at level 1 for Pakshaghat",
+   "text": "Acute stroke - Remotest Level 1 - reference to higher centre is not possible",
+   "route": null
+  },
+  {
+   "pdf_page": 265,
+   "caption": "Table 30.2: Medicines at level 1 for Pakshaghat",
+   "text": "Patients with chronic residual palsy",
+   "route": null
+  },
+  {
+   "pdf_page": 266,
+   "caption": "Table 30.2: Medicines at level 1 for Pakshaghat",
+   "text": "Patients with prophylactic treatment after a history of TIA or RIND (Treatment strategies of Hypertension and dyslipidaemia can also adopted)",
+   "route": null
+  },
+  {
+   "pdf_page": 269,
+   "caption": "Table 30.3: Medicines at level 2 for Pakshaghat",
+   "text": "Single Drugs",
+   "route": null
+  },
+  {
+   "pdf_page": 270,
+   "caption": "Table 30.3: Medicines at level 2 for Pakshaghat",
+   "text": "Combinations / Preparations",
+   "route": null
+  },
+  {
+   "pdf_page": 270,
+   "caption": "Table 30.3: Medicines at level 2 for Pakshaghat",
+   "text": "A. Early Stages of Residual Stroke (Kaphanubandha)",
+   "route": null
+  },
+  {
+   "pdf_page": 271,
+   "caption": "Table 30.3: Medicines at level 2 for Pakshaghat",
+   "text": "B. Early Stages of Residual Stroke (Pittanubandha)",
+   "route": null
+  },
+  {
+   "pdf_page": 272,
+   "caption": "Table 30.3: Medicines at level 2 for Pakshaghat",
+   "text": "C. Later Stages of Stroke on Chronicity and Vata Predominance",
+   "route": null
+  },
+  {
+   "pdf_page": 273,
+   "caption": "Table 30.3: Medicines at level 2 for Pakshaghat",
+   "text": "Rasa Preparations Commonly Practiced in Pakshaghata",
+   "route": null
+  },
+  {
+   "pdf_page": 293,
+   "caption": "Table 33.2: Medicines at level 1 for Abhishyanda",
+   "text": "Drugs for local application:",
+   "route": "Drugs for local application:"
+  },
+  {
+   "pdf_page": 320,
+   "caption": "Table 36.1: Medicines at level 1 for Mukhapaka",
+   "text": "Drugs for external application",
+   "route": "Drugs for external application"
+  },
+  {
+   "pdf_page": 320,
+   "caption": "Table 36.1: Medicines at level 1 for Mukhapaka",
+   "text": "Drugs for internal usage:",
+   "route": "Drugs for internal usage:"
+  },
+  {
+   "pdf_page": 321,
+   "caption": "Table 36.2: Medicines at level 2 for Mukhapaka",
+   "text": "Drugs for gargling or local application:",
+   "route": "Drugs for gargling or local application:"
+  },
+  {
+   "pdf_page": 321,
+   "caption": "Table 36.2: Medicines at level 2 for Mukhapaka",
+   "text": "Drugs for internal administration:",
+   "route": "Drugs for internal administration:"
+  }
+ ],
+ "skipped_tables": [
+  {
+   "pdf_page": 19,
+   "caption": null,
+   "first_row": [
+    "ECG",
+    "Electro cardio gram"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 20,
+   "caption": null,
+   "first_row": [
+    "KUB",
+    "Collective name for Kidney, Ureter and Bladder"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 21,
+   "caption": null,
+   "first_row": [
+    "Tab",
+    "Tablet"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 22,
+   "caption": null,
+   "first_row": [
+    "1.",
+    "Abhyanga",
+    "An Ayurvedic oil massage practice. This helps loosen and"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 23,
+   "caption": null,
+   "first_row": [
+    "17.",
+    "Artavavaha Srotas",
+    "The channel that carries menstrual fluid and ovum; consists"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 24,
+   "caption": null,
+   "first_row": [
+    "37.",
+    "Kapha",
+    "It is one of the three Doshas i.e. the water humour, the intracellular fluid and the extra cellular fluid that plays significant role in the nutrition and existence of body cells"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 25,
+   "caption": null,
+   "first_row": [
+    "60.",
+    "Mootra /Mutra",
+    "Urine"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 26,
+   "caption": null,
+   "first_row": [
+    "SL NO.",
+    "TABLES",
+    "PAGE NO."
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 27,
+   "caption": null,
+   "first_row": [
+    "25",
+    "Table 6.6: Medicines at level 2 for Jwara",
+    "51"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 28,
+   "caption": null,
+   "first_row": [
+    "54",
+    "Table 16.1: Medicines at level 1 for Krimi",
+    "112"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 29,
+   "caption": null,
+   "first_row": [
+    "82",
+    "Table 26.1: Medicines at level 1 for Shweta Pradara",
+    "170"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 30,
+   "caption": null,
+   "first_row": [
+    "111",
+    "Table 34.1: Medicines at level 2 for Adhimantha",
+    "239"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 31,
+   "caption": null,
+   "first_row": [
+    "1",
+    "Foreword",
+    "x"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 32,
+   "caption": null,
+   "first_row": [
+    "15",
+    "Bhagandara",
+    "104"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 51,
+   "caption": null,
+   "first_row": [
+    "ECG",
+    "Electro cardio gram"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 52,
+   "caption": null,
+   "first_row": [
+    "KUB",
+    "Collective name for Kidney, Ureter and Bladder"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 53,
+   "caption": null,
+   "first_row": [
+    "Tab",
+    "Tablet"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 54,
+   "caption": null,
+   "first_row": [
+    "1.",
+    "Abhyanga",
+    "An Ayurvedic oil massage practice. This helps loosen and"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 55,
+   "caption": null,
+   "first_row": [
+    "17.",
+    "Artavavaha Srotas",
+    "The channel that carries menstrual fluid and ovum; consists"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 56,
+   "caption": null,
+   "first_row": [
+    "37.",
+    "Kapha",
+    "It is one of the three Doshas i.e. the water humour, the intracellular fluid and the extra cellular fluid that plays significant role in the nutrition and existence of body cells"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 57,
+   "caption": null,
+   "first_row": [
+    "60.",
+    "Mootra /Mutra",
+    "Urine"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 58,
+   "caption": null,
+   "first_row": [
+    "SL NO.",
+    "TABLES",
+    "PAGE NO."
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 59,
+   "caption": null,
+   "first_row": [
+    "25",
+    "Table 6.6: Medicines at level 2 for Jwara",
+    "51"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 60,
+   "caption": null,
+   "first_row": [
+    "54",
+    "Table 16.1: Medicines at level 1 for Krimi",
+    "112"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 61,
+   "caption": null,
+   "first_row": [
+    "82",
+    "Table 26.1: Medicines at level 1 for Shweta Pradara",
+    "170"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 62,
+   "caption": null,
+   "first_row": [
+    "111",
+    "Table 34.1: Medicines at level 2 for Adhimantha",
+    "239"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 63,
+   "caption": null,
+   "first_row": [
+    "1",
+    "Foreword",
+    "x"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 64,
+   "caption": null,
+   "first_row": [
+    "15",
+    "Bhagandara",
+    "104"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 69,
+   "caption": "Table 1.1: Types of Kasa with their characteristics",
+   "first_row": [
+    "Features",
+    "Vataja",
+    "Pittaja",
+    "Kaphaja",
+    "Kshathaja",
+    "Kshayaja"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 70,
+   "caption": "Table 1.1: Types of Kasa with their characteristics",
+   "first_row": [
+    "",
+    "",
+    "",
+    "Feeling of fullness of chest & heaviness of body",
+    "",
+    "hollowness in chest,"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 112,
+   "caption": "Table 6.2: Management of Jwara as per the Doshik predominance at level 1",
+   "first_row": [
+    "Vataja",
+    "Pittaja",
+    "Kaphaja",
+    "Vata - Pittaja",
+    "Pitta - Shleshmaja",
+    "Vata - Shleshmaja"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 113,
+   "caption": "Table 6.3: Clinical features as per Doshik predominance",
+   "first_row": [
+    "Vata",
+    "Vepathu (shivering)",
+    "Vishama Vega (irregular intensity)",
+    "Kanth-oshtha Shosha (dryness of throat & lip)",
+    "Nindranasha (insomnia)",
+    "Shirahshoola (headache)"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 114,
+   "caption": "Table 6.3: Clinical features as per Doshik predominance",
+   "first_row": [
+    "Vata-Pitta",
+    "Trishna (thirst)",
+    "Murchha (fainting)",
+    "Bhrama (giddiness)",
+    "Daha (Burning sensation)",
+    "Swapna-Nasha (insomnia)"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 114,
+   "caption": "Table 6.4: Clinical features at the level of Dhatus.",
+   "first_row": [
+    "Sl No",
+    "Dhatu",
+    "Clinical features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 114,
+   "caption": "Table 6.5: Management of Jwara at level 2 as per Dhatugata Avastha",
+   "first_row": [
+    "Sl No",
+    "Dhatu",
+    "Management",
+    ""
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 115,
+   "caption": "Table 6.5: Management of Jwara at level 2 as per Dhatugata Avastha",
+   "first_row": [
+    "4",
+    "Meda",
+    "1. Kiratatikta, Guduchi, Chandana, Shunthi. 2. Mahaushadhadi Kwath (Shunthi, Guduchi, Musta, Chandana, Ushira, Dhanyaka)",
+    "Vireka, Upavasa"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 116,
+   "caption": "Table 6.7: Comparative features for various type of Jwara",
+   "first_row": [
+    "Fever type",
+    "Dengue (Sannipataj Jwara)",
+    "Malaria (Vishama Jwara)",
+    "Influenza (Vata-Shlesmika Jwara)"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 117,
+   "caption": "Table 6.7: Comparative features for various type of Jwara",
+   "first_row": [
+    "Investigations",
+    "1. Virus isolation in cultures by PCR (Polymerase Chain Reaction) - Day 1st to 5th 2. Viral antigen detection (such as for NS1) – Day 1st to 7th 3. Serological tests: IgM &, IgG (2nd ) – Day 4th onwards IgG (1st) – Day 7th on wards",
+    "1. Peripheral smear for malarial parasite 2. Rapid slide method (Antigen based diagnosis) to confirm malaria and its type. 3. Urine -Routine, Microscope, Bile salt & Pigment – to rule out presence of black water fever and presence of jaundice LFT, RFT and EEG may be done to assess the status of organs.",
+    "To precise the type of flu like swine flu (H1N1) or bird flu (H5N1) below mentioned investigations are carried out: 1. Polymerase chain reaction (PCR) 2. Viral culture from nasal, pharyngeal, or throat aspirates. 3. Serology"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 145,
+   "caption": "Table 11.2: Chart Showing various diet Useful in Prameha",
+   "first_row": [
+    "Type of Diet",
+    "Name"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 157,
+   "caption": "Table 13.1: Types of Arsha with their characteristics",
+   "first_row": [
+    "Features",
+    "Vatika",
+    "Paittika",
+    "Kaphaja",
+    "Raktaja"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 158,
+   "caption": "Table 13.1: Types of Arsha with their characteristics",
+   "first_row": [
+    "Colour of Twak, Nakha, Mukha, Netra, Mala and Mutra",
+    "Blackish",
+    "Yellowish or greenish",
+    "Whitish",
+    "-"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 163,
+   "caption": "Table 14.1: Types of Atisara with their characteristics",
+   "first_row": [
+    "Types",
+    "Symptoms"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 168,
+   "caption": "Table 15.1: Types of Bhagandara with their characteristics",
+   "first_row": [
+    "Features",
+    "Shataponaka",
+    "Ushtragriva",
+    "Parisravi",
+    "Shambuk- avarta",
+    "Unmargi"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 169,
+   "caption": "Table 15.2: Another classification of Bhagandara based on Dosha Samsarga",
+   "first_row": [
+    "Features",
+    "Parikshepi",
+    "Riju",
+    "Arsho"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 212,
+   "caption": "Table 23.1: Differential diagnosis of Mutrashtila with their clinical features",
+   "first_row": [
+    "Symptoms",
+    "BPH",
+    "Carcinoma of Prostate"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 221,
+   "caption": "Table 23.3: Medicines at level 2 for Mutrashtila",
+   "first_row": [
+    "Kaphaja Asrugdara",
+    "Slimy, pale, thick, with clots, mild pain, associated with anorexia, nausea, feeling of heaviness and such other symptoms of Kapha."
+   ],
+   "why": "headerless table not on the page after the previous medicine table (or new chapter)"
+  },
+  {
+   "pdf_page": 221,
+   "caption": "Table 24.2: Differential diagnosis of Asrigdara",
+   "first_row": [
+    "Pittaja Yonivyapad",
+    "Excessive bleeding only at the time of menstruation, cervical erosion etc"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 221,
+   "caption": "Table 24.1: Types of Asrigdara with their",
+   "first_row": [
+    "Types",
+    "Features"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 230,
+   "caption": "Table 25.3: Basti Dravyas at level 2 for Kashtaartava",
+   "first_row": [
+    "Matra Basti",
+    "Niruha Basti",
+    "Kshira Basti"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 244,
+   "caption": "Table 27.3: Panchakarma Procedures at level 3 for Avabahuka",
+   "first_row": [
+    "No",
+    "Karma",
+    "Choice of drugs",
+    "Indications",
+    "Remarks"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 251,
+   "caption": "Table 28.4: Panchakarma procedures at level 4 for Katigraha",
+   "first_row": [
+    "Karma",
+    "Choice of drugs",
+    "Indications",
+    "Remarks"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 257,
+   "caption": "Table 29.3: Panchakarma Procedures at level 3 for Gridhrasi",
+   "first_row": [
+    "Karma",
+    "Choice of drugs",
+    "Indications",
+    "Remarks"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 258,
+   "caption": "Table 29.3: Panchakarma Procedures at level 3 for Gridhrasi",
+   "first_row": [
+    "Katibasti",
+    "Murivenna Taila Dhanwantaharam etc",
+    "In severe pain, when pain aggravates on manipulation.",
+    "-"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 262,
+   "caption": "Table 30.1: Differential diagnosis of Pakshaghat with various presentations of the diseases",
+   "first_row": [
+    "Diagnostic Term",
+    "Essential Criteria",
+    "Confirmatory Ayurvedic Criteria",
+    "Remarks"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 263,
+   "caption": "Table 30.1: Differential diagnosis of Pakshaghat with various presentations of the diseases",
+   "first_row": [
+    "Pittasamsrishta (Kricchra Sadhya)",
+    "Thalamic stroke – Sensory stroke",
+    "With symptoms predominantly of Pitta –Krodha, Daha, Sweda, Sparshasahishnuta etc",
+    "Upashaya with Sheeta / Sthambhana line of treatment"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 274,
+   "caption": "Table 30.4: Panchakarma procedures at level 3 for Pakshaghat",
+   "first_row": [
+    "Karma",
+    "Choice of drugs",
+    "Indications",
+    "Contraindications"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 275,
+   "caption": "Table 30.4: Panchakarma procedures at level 3 for Pakshaghat",
+   "first_row": [
+    "Patra Pinda Sweda",
+    "Various leaves of Vata alleviating property",
+    "Usually After Churna Pinda Sweda, directly on Nirama stage",
+    "Pittanubandha"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 276,
+   "caption": "Table 30.4: Panchakarma procedures at level 3 for Pakshaghat",
+   "first_row": [
+    "Avapeedaka Nasya",
+    "Surasa, Lashuna (Garlic) etc as Swarasa",
+    "Kapha associated Pakshagahta, brainstem lesions",
+    "Suspected IC hemorrhage"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 292,
+   "caption": "Table 33.1: Differentiating features of common types of conjunctivitis:",
+   "first_row": [
+    "Signs",
+    "Bacterial",
+    "Viral",
+    "Allergic",
+    "Chlamydia"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 296,
+   "caption": "Table 33.4: Shodhana Chikitsa and other Kriyakalpas at level 3 for Abhishyanda",
+   "first_row": [
+    "Shodhana Karma",
+    "Vataja Abhishyanda",
+    "Pittaja Abhishyanda",
+    "Kaphaja Abhishyanda",
+    "Raktaja Abhishyanda"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 297,
+   "caption": "Table 33.4: Shodhana Chikitsa and other Kriyakalpas at level 3 for Abhishyanda",
+   "first_row": [
+    "Parisheka",
+    "Drugs used in Aschyotana can be used for Parisheka in respective Doshas.",
+    "",
+    "",
+    ""
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 306,
+   "caption": "Table 34.2: Uses of Nasyas in various type of Adhimantha",
+   "first_row": [
+    "Vataja Adhimantha:",
+    "Snehana Nasya: Oil processed with Rasna, Dashmoola, Bala, milk and drugs of Madhura Gana are beneficial."
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 306,
+   "caption": "Table 34.3: Uses of Tarpana in various type of Adhimantha",
+   "first_row": [
+    "Vataja Adhimantha",
+    "Panchamula, Jivaniya and the flesh of Kukkuta should be cooked with milk and this processed milk is used for Tarpana."
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 307,
+   "caption": "Table 34.4: Uses of Ashchyotana & Parisheka in various type of Adhimantha",
+   "first_row": [
+    "",
+    "Vataja",
+    "Pittaja",
+    "Kaphaja",
+    "Raktaja"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 307,
+   "caption": "Table 34.5: Uses of Anjana in various type of Adhimantha",
+   "first_row": [
+    "",
+    "Vataja",
+    "Pittaja",
+    "Kaphaja",
+    "Raktaja"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 307,
+   "caption": "Table 34.6: Uses of Siramokshana in various type of Adhimantha",
+   "first_row": [
+    "Vataja Adhimantha",
+    "Siramokshana after sudation."
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 307,
+   "caption": "Table 34.7: Uses of Dhumapana in various type of Adhimantha",
+   "first_row": [
+    "Dhoomapana",
+    "Snaihika Dhumapana with Agaru, Guggulu and Ghrita etc.",
+    "-",
+    "Dhoomapana with Trikatu, Haridra, Sarshapa, Nimba, Guggulu etc. Kaphahara Dravya.",
+    "-"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 317,
+   "caption": "Table 35.3: Kriya Kalpa / Panchakarma at level 3 for Dantaveshtaka",
+   "first_row": [
+    "Kriya Kalpa / Panchakarma",
+    "Drug",
+    "Dose",
+    "Duration"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 322,
+   "caption": "Table 36.3: Medicines at level 3 for Mukhapaka",
+   "first_row": [
+    "Panchakarma/ KriyaKalpa",
+    "Drug",
+    "Dose",
+    "Duration"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 334,
+   "caption": "Table 38.1: Clinical features of different types of Shiroroga",
+   "first_row": [
+    "No",
+    "Type of Shiroroga",
+    "Signs and symptoms"
+   ],
+   "why": "not a medicine caption"
+  },
+  {
+   "pdf_page": 337,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "No",
+    "Type of Shiroroga",
+    "Treatment",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 338,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "",
+    "",
+    "Marsha Nasya",
+    "Vataghna Aushadh Siddha Taila i.e. Dashmula Taila",
+    "8 drops in each nostril",
+    "",
+    "7 days"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 343,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "Name :",
+    "Vaya : _____yrs."
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 343,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "Lakshana (Symptoms)",
+    "DURATION"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 344,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "Vyaayaama:",
+    "Regularly / Irregularly / No / Less / Proper / Excess"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 344,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "1)",
+    "Prakriti:",
+    ""
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 345,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "NIDANA",
+    "DOSHA PRAKOPAKA",
+    "DOOSHYA / SROTO DUSHTIKARA",
+    "AGNI MANDYAKARA",
+    "KHA- VAIGUNYAKARA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 345,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHA BHAAVA",
+    "VRIDDHI",
+    "KSHAYA",
+    "PRAKOPA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 346,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "Prashna",
+    "Gourava / Avasaada / Tandraa / Aalasya, Agnisaada / Praseka / Sandhivishlesha",
+    "Trushnaa / Nidraa Naasha / Dourbalya / Antardaaha / Hriddrava / Bhrama / Aamaashayetara Shlema-aasaya Shunyataa / Shirasasa cha Sunyataa",
+    "Kandu / Sthairya / Gourava / Upalepa / Alasya / Kleebata / Utsaha"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 346,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 347,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 347,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 348,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 348,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 349,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "STANA & STANYA",
+    ""
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 349,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 349,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 350,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 350,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "",
+    "VRIDDHI",
+    "KSHAYA",
+    "PRAKOPA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 350,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 351,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "Sparshana",
+    "Sira-shaithilya / Twak Paarushya",
+    "Siraapurnatwam, Santaapa",
+    "Sira-Poornatva"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 351,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 351,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 352,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "Prashna",
+    "Shooloa / Ati- Udgara",
+    "Pipaasaa / Amla- Katu-Udgara",
+    "Anannaabhilashanam / Arochakam / Avipaaka/ Annadwesha / Chhardi / Madhura Udgara"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 352,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 353,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "",
+    "VRIDDHI",
+    "KSHAYA",
+    "PRAKOPA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 353,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 354,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  },
+  {
+   "pdf_page": 354,
+   "caption": "Table 38.4: Medicines at level 3 for Shiroroga",
+   "first_row": [
+    "PAREEKSHYA BHAAVA- DARSHANA, SPARSHANA PRASHNA (ANUMANA)",
+    "",
+    "VATA",
+    "PITTA",
+    "KAPHA"
+   ],
+   "why": "no medicine header and no previous medicine table to continue"
+  }
+ ],
+ "rejected_rows": []
+}
