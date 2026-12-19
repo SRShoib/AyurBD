@@ -1,0 +1,18 @@
+{
+  "method": "average linkage per species",
+  "threshold": 0.975,
+  "embedding_model": "vit_small_patch14_dinov2.lvd142m",
+  "views": [
+    "id",
+    "rot90",
+    "rot180",
+    "rot270",
+    "flipH",
+    "flipH+rot90",
+    "flipH+rot180",
+    "flipH+rot270"
+  ],
+  "similarity": "symmetric best view",
+  "embeddings_sha256": "9a0f9f1069ec640cb7f818b9379d1f10b0fc80ffabbf8db819d0fbb9ba9d2cdc",
+  "links": 4858
+}

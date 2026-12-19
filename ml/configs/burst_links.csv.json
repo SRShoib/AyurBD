@@ -1,0 +1,8 @@
+{
+  "rule": "same folder, file numbers within +-window, symmetric DINOv2 similarity >= min_sim, complete-linkage cliques",
+  "window": 3,
+  "min_sim": 0.95,
+  "links": 7936,
+  "excluded_images": 131,
+  "embeddings_sha256": "9a0f9f1069ec640cb7f818b9379d1f10b0fc80ffabbf8db819d0fbb9ba9d2cdc"
+}

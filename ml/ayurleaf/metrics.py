@@ -3,28 +3,70 @@ from __future__ import annotations
 
 import numpy as np
 import torch
-from sklearn.metrics import (accuracy_score, classification_report, confusion_matrix,
-                             f1_score, roc_auc_score)
+from sklearn.metrics import (
+    accuracy_score,
+    classification_report,
+    confusion_matrix,
+    f1_score,
+    roc_auc_score,
+)
 
 
 @torch.no_grad()
 def collect(model, loader, device, amp: bool = True) -> dict[str, np.ndarray]:
+    """Run `model` over `loader` and return per-image arrays.
+
+    Keys: ``y`` (label), ``pred`` (argmax of the logits), ``probs`` (softmax, N x C),
+    ``maxcos`` (open-set score: max cosine similarity to a prototype for AyurLeaf-ProtoNet, max
+    softmax probability for a linear baseline), ``energy`` (logsumexp of the logits, higher =
+    more "known"), ``loss`` (mean cross-entropy without label smoothing) and ``source``.
+    """
     model.eval()
-    ys, preds, maxcos, energy = [], [], [], []
-    for x, y, _ in loader:
+    ys, preds, probs, maxcos, energy, srcs = [], [], [], [], [], []
+    loss_sum, n = 0.0, 0
+    for x, y, s in loader:
         x = x.to(device, non_blocking=True)
         with torch.autocast(device_type=device.type, enabled=amp and device.type == "cuda"):
             out = model(x)
-        cos = out["cos"].float()
         logits = out["logits"].float()
+        p = logits.softmax(1)
+        score = out["cos"].float().max(1).values if out["cos"] is not None else p.max(1).values
+        valid = y >= 0
+        if valid.any():
+            loss_sum += float(torch.nn.functional.cross_entropy(
+                logits[valid.to(logits.device)], y[valid].to(logits.device), reduction="sum"))
+            n += int(valid.sum())
         ys.append(y.numpy())
-        preds.append(cos.argmax(1).cpu().numpy())
-        maxcos.append(cos.max(1).values.cpu().numpy())
-        energy.append(torch.logsumexp(logits, dim=1).cpu().numpy())  # higher = more "known"
+        srcs.append(s.numpy())
+        preds.append(logits.argmax(1).cpu().numpy())
+        probs.append(p.cpu().numpy())
+        maxcos.append(score.cpu().numpy())
+        energy.append(torch.logsumexp(logits, dim=1).cpu().numpy())
     if not ys:
-        return {k: np.array([]) for k in ("y", "pred", "maxcos", "energy")}
+        return {k: np.array([]) for k in
+                ("y", "pred", "probs", "maxcos", "energy", "source", "loss")}
     return {"y": np.concatenate(ys), "pred": np.concatenate(preds),
-            "maxcos": np.concatenate(maxcos), "energy": np.concatenate(energy)}
+            "probs": np.concatenate(probs), "maxcos": np.concatenate(maxcos),
+            "energy": np.concatenate(energy), "source": np.concatenate(srcs),
+            "loss": np.array(loss_sum / n if n else float("nan"))}
+
+
+def quick_scores(res: dict) -> tuple[float, float]:
+    """(accuracy, macro-F1 over the classes present) from `collect` output; cheap enough to run
+    every epoch (no report, no confusion matrix)."""
+    y, p = res["y"], res["pred"]
+    if len(y) == 0:
+        return float("nan"), float("nan")
+    present = sorted(int(c) for c in np.unique(y))
+    return (float(accuracy_score(y, p)),
+            float(f1_score(y, p, average="macro", labels=present, zero_division=0)))
+
+
+def subset_res(res: dict, mask: np.ndarray) -> dict:
+    """Rows of a `collect` result selected by a boolean `mask` (scalars such as ``loss`` are
+    dropped: they belong to the whole set)."""
+    n = len(mask)
+    return {k: v[mask] for k, v in res.items() if getattr(v, "ndim", 0) >= 1 and len(v) == n}
 
 
 def closed_set(res: dict, class_names: list[str]) -> dict:
@@ -43,6 +85,10 @@ def closed_set(res: dict, class_names: list[str]) -> dict:
         return {"n": 0, "accuracy": nan, "macro_f1": nan, "macro_f1_all_classes": nan,
                 "classes_present": [], "weighted_f1": nan, "report": {},
                 "confusion_matrix": []}
+    report = classification_report(y, p, labels=labels, target_names=class_names,
+                                   output_dict=True, zero_division=0)
+    if "macro avg" in report:  # averages over all labels incl. absent ones: not `macro_f1`
+        report["macro avg (all labels)"] = report.pop("macro avg")
     return {
         "n": int(len(y)),
         "accuracy": float(accuracy_score(y, p)),
@@ -52,8 +98,7 @@ def closed_set(res: dict, class_names: list[str]) -> dict:
         ),
         "classes_present": [class_names[c] for c in present],
         "weighted_f1": float(f1_score(y, p, average="weighted", labels=labels, zero_division=0)),
-        "report": classification_report(y, p, labels=labels, target_names=class_names,
-                                        output_dict=True, zero_division=0),
+        "report": report,
         "confusion_matrix": confusion_matrix(y, p, labels=labels).tolist(),
     }
 

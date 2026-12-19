@@ -1,0 +1,10 @@
+# Fixed standard learning rate for every baseline (researcher decision 2026-12-15): backbone 1e-4,
+# head 10x. NOT chosen by a sweep: validation saturates near 100%, so rates cannot be told apart.
+# The sweep was stopped after 3 ConvNeXt-T runs (runs/lr_sweep/trials.csv).
+convnext_t: {lr_backbone: 0.0001, lr_head: 0.001}
+densenet121: {lr_backbone: 0.0001, lr_head: 0.001}
+efficientnetv2_s: {lr_backbone: 0.0001, lr_head: 0.001}
+mobilenetv3_large: {lr_backbone: 0.0001, lr_head: 0.001}
+resnet50: {lr_backbone: 0.0001, lr_head: 0.001}
+swin_t: {lr_backbone: 0.0001, lr_head: 0.001}
+vit_b16: {lr_backbone: 0.0001, lr_head: 0.001}

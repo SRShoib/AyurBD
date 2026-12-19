@@ -1,0 +1,19 @@
+# Offline augmentation of the train split (Phase 3.3). Fixed before any model results.
+target: 1000               # images per class (chosen by the researcher)
+seed: 0
+min_techniques: 2          # each copy uses 2 or 3 of the 8 techniques, chosen at random
+max_techniques: 3
+rotation_deg: 30           # rotation: uniform in +- this
+zoom_min: 0.85             # zoom_crop: zoom factor, and a shift of the view
+zoom_max: 1.25
+crop_shift: 0.10
+shear_deg: 12              # shear: along x or y, uniform in +- this
+brightness: 0.20           # brightness_contrast: factors in 1 +- these
+contrast: 0.20
+saturation: 0.20           # colour_jitter
+hue_deg: 7                 # kept small: hue carries species information
+noise_min: 3               # noise: standard deviation, 0-255 scale
+noise_max: 10
+blur_min: 0.5              # blur: Gaussian sigma in pixels of the 512 image
+blur_max: 1.5
+background_tolerance: 8    # pixels this close to the fill colour are kept as flat background
