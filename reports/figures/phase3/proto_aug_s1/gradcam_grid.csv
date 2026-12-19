@@ -1,0 +1,19 @@
+model,run,path,species,shown as,predicted,probability
+AyurLeaf-ProtoNet,runs/final/proto_aug_s1,data/processed/preprocessed/Mymensingh/Murraya koenigii/Murraya koenigii (138).jpg,Bergera koenigii,correct,Bergera koenigii,0.9531
+AyurLeaf-ProtoNet,runs/final/proto_aug_s1,data/processed/preprocessed/Mymensingh/Murraya koenigii/Murraya koenigii (52).jpg,Bergera koenigii,correct,Bergera koenigii,0.959
+AyurLeaf-ProtoNet,runs/final/proto_aug_s1,data/processed/preprocessed/Mymensingh/Murraya koenigii/Murraya koenigii (192).jpg,Bergera koenigii,wrong,Eclipta prostrata,0.9628
+AyurLeaf-ProtoNet,runs/final/proto_aug_s1,data/processed/preprocessed/BD7Species/Justicia adhatoda (Basak)/Justicia adhatoda (Basak) (544).jpg,Justicia adhatoda,correct,Justicia adhatoda,0.9471
+AyurLeaf-ProtoNet,runs/final/proto_aug_s1,data/processed/preprocessed/MedicinalLeafBD/Vasaka/vasaka_9.jpg,Justicia adhatoda,correct,Justicia adhatoda,0.9653
+AyurLeaf-ProtoNet,runs/final/proto_aug_s1,data/processed/preprocessed/BD7Species/Justicia adhatoda (Basak)/Justicia adhatoda (Basak) (567).jpg,Justicia adhatoda,wrong,Catharanthus roseus,0.1352
+AyurLeaf-ProtoNet,runs/final/proto_aug_s1,data/processed/preprocessed/BD7Species/Terminalia arjuna (Arjun)/Terminalia arjuna (Arjun) (191).jpg,Terminalia arjuna,correct,Terminalia arjuna,0.9676
+AyurLeaf-ProtoNet,runs/final/proto_aug_s1,data/processed/preprocessed/BD7Species/Terminalia arjuna (Arjun)/Terminalia arjuna (Arjun) (710).jpg,Terminalia arjuna,correct,Terminalia arjuna,0.9607
+AyurLeaf-ProtoNet,runs/final/proto_aug_s1,data/processed/preprocessed/BD7Species/Terminalia arjuna (Arjun)/Terminalia arjuna (Arjun) (321).jpg,Terminalia arjuna,wrong,Moringa oleifera,0.0943
+ConvNeXt-T,runs/baselines/convnext_t_aug_s1,data/processed/preprocessed/Mymensingh/Murraya koenigii/Murraya koenigii (138).jpg,Bergera koenigii,correct,Bergera koenigii,0.9053
+ConvNeXt-T,runs/baselines/convnext_t_aug_s1,data/processed/preprocessed/Mymensingh/Murraya koenigii/Murraya koenigii (52).jpg,Bergera koenigii,correct,Bergera koenigii,0.9032
+ConvNeXt-T,runs/baselines/convnext_t_aug_s1,data/processed/preprocessed/Mymensingh/Murraya koenigii/Murraya koenigii (192).jpg,Bergera koenigii,wrong,Eclipta prostrata,0.9034
+ConvNeXt-T,runs/baselines/convnext_t_aug_s1,data/processed/preprocessed/BD7Species/Justicia adhatoda (Basak)/Justicia adhatoda (Basak) (544).jpg,Justicia adhatoda,correct,Justicia adhatoda,0.9055
+ConvNeXt-T,runs/baselines/convnext_t_aug_s1,data/processed/preprocessed/MedicinalLeafBD/Vasaka/vasaka_9.jpg,Justicia adhatoda,correct,Justicia adhatoda,0.9034
+ConvNeXt-T,runs/baselines/convnext_t_aug_s1,data/processed/preprocessed/BD7Species/Justicia adhatoda (Basak)/Justicia adhatoda (Basak) (567).jpg,Justicia adhatoda,wrong,Justicia adhatoda,0.9015
+ConvNeXt-T,runs/baselines/convnext_t_aug_s1,data/processed/preprocessed/BD7Species/Terminalia arjuna (Arjun)/Terminalia arjuna (Arjun) (191).jpg,Terminalia arjuna,correct,Terminalia arjuna,0.9031
+ConvNeXt-T,runs/baselines/convnext_t_aug_s1,data/processed/preprocessed/BD7Species/Terminalia arjuna (Arjun)/Terminalia arjuna (Arjun) (710).jpg,Terminalia arjuna,correct,Terminalia arjuna,0.9037
+ConvNeXt-T,runs/baselines/convnext_t_aug_s1,data/processed/preprocessed/BD7Species/Terminalia arjuna (Arjun)/Terminalia arjuna (Arjun) (321).jpg,Terminalia arjuna,wrong,Cordia dichotoma,0.8556

@@ -1,0 +1,15 @@
+\begin{tabular}{llllll}
+\hline
+variant & seeds & score & AUROC & FPR at 95\% TPR & unknown rejected \\
+\hline
+raw & 3 & max cosine (main score, fixed in advance) & 0.9416 $\pm$ 0.0673 & 0.2264 $\pm$ 0.2047 & 0.7736 $\pm$ 0.2047 \\
+raw & 3 & max softmax (second result, added after seeing test results) & 0.9930 $\pm$ 0.0071 & 0.0249 $\pm$ 0.0368 & 0.9751 $\pm$ 0.0368 \\
+raw & 3 & energy (secondary) & 0.9163 $\pm$ 0.0750 & 0.3831 $\pm$ 0.2639 & 0.6169 $\pm$ 0.2639 \\
+pre & 3 & max cosine (main score, fixed in advance) & 0.9907 $\pm$ 0.0102 & 0.0191 $\pm$ 0.0146 & 0.9809 $\pm$ 0.0146 \\
+pre & 3 & max softmax (second result, added after seeing test results) & 0.9981 $\pm$ 0.0015 & 0.0000 $\pm$ 0.0000 & 1.0000 $\pm$ 0.0000 \\
+pre & 3 & energy (secondary) & 0.9744 $\pm$ 0.0356 & 0.1824 $\pm$ 0.2798 & 0.8176 $\pm$ 0.2798 \\
+aug & 3 & max cosine (main score, fixed in advance) & 0.8440 $\pm$ 0.1140 & 0.6128 $\pm$ 0.3261 & 0.3872 $\pm$ 0.3261 \\
+aug & 3 & max softmax (second result, added after seeing test results) & 0.9875 $\pm$ 0.0085 & 0.0240 $\pm$ 0.0158 & 0.9760 $\pm$ 0.0158 \\
+aug & 3 & energy (secondary) & 0.7596 $\pm$ 0.1801 & 0.7413 $\pm$ 0.3835 & 0.2587 $\pm$ 0.3835 \\
+\hline
+\end{tabular}

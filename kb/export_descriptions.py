@@ -7,6 +7,13 @@ petiole, lamina, blade or foliage, after at most two words such as "The young").
 description has no leaf sentence, the entry is still written with `text = ""`, so the gap is
 visible.
 
+Text files `data/raw/descriptions/<Genus_species>__<SOURCE>.txt` (SOURCE: FOC, NYBG, NParks or
+ICRAF) add one entry each, after any staged entries (which they never change): the first
+line is `Source: <citation>`, the rest is leaf text chosen by hand. That text is used in full (no
+leaf-sentence filter); a leading `Genus (...):` label goes into the citation. These entries also
+carry `citation`, and need a page in the citation or a URL in
+`kb/config/description_urls.yaml`.
+
 Output (one list per species, one entry per source):
 {"Centella asiatica": [{"text": <leaf sentences>, "full_text": <whole description>,
                         "source_id": "MPBD", "page": null, "url": "https://..."}], ...}
@@ -15,6 +22,7 @@ Species with no description at all are written to
 `data/processed/species_without_description.txt`.
 
 Usage: python -m kb.export_descriptions [--config kb/config/sources.yaml]
+           [--text-dir data/raw/descriptions]
 """
 
 from __future__ import annotations
@@ -22,7 +30,10 @@ from __future__ import annotations
 import argparse
 import json
 import re
+from pathlib import Path
 from typing import Any
+
+import yaml
 
 from kb.config import KBConfig, load_config
 from kb.species import load_classes
@@ -102,13 +113,63 @@ def _apb_entries(cfg: KBConfig, classes: set[str]) -> dict[str, list[dict[str, A
     return out
 
 
-def export_descriptions(cfg: KBConfig) -> tuple[dict[str, list[dict[str, Any]]], list[str]]:
+_TEXT_SOURCES = {"FOC": "FOC", "NYBG": "NYBG", "NParks": "NPARKS", "ICRAF": "ICRAF_AFT"}
+_GENUS_LABEL = re.compile(r"^(Genus \([^)]*\):)\s*")
+_PAGES = re.compile(r"\bpp?\.\s*(\d+(?:,\s*\d+)*)")
+TEXT_DIR = Path("data/raw/descriptions")
+URL_FILE = Path("kb/config/description_urls.yaml")
+
+
+def read_description_file(path: Path, url: str | None = None) -> dict[str, Any]:
+    """The entry of one hand-supplied file: citation on the first line, then the leaf text."""
+    tag = path.stem.split("__")[-1]
+    if tag not in _TEXT_SOURCES:
+        raise ValueError(f"{path.name}: unknown source {tag!r}; use {sorted(_TEXT_SOURCES)}")
+    first, *rest = path.read_text(encoding="utf-8-sig").strip().splitlines()
+    if not first.startswith("Source: "):
+        raise ValueError(f"{path.name}: the first line must start with 'Source: '")
+    citation = first.removeprefix("Source: ").strip()
+    pages = _PAGES.search(citation)
+    body = [line.strip() for line in rest if line.strip()]
+    text = []
+    for line in body:
+        label = _GENUS_LABEL.match(line)
+        if label:
+            citation = f"{citation}; {label.group(1)}"
+            line = line[label.end():]
+        text.append(line)
+    if not text:
+        raise ValueError(f"{path.name}: no description text")
+    if not pages and not url:
+        raise ValueError(f"{path.name}: no page in the citation and no URL in {URL_FILE.name}")
+    return {"text": " ".join(text), "full_text": " ".join(body),
+            "source_id": _TEXT_SOURCES[tag], "page": pages.group(1) if pages else None,
+            "url": url, "citation": citation}
+
+
+def _file_entries(text_dir: Path, url_file: Path,
+                  classes: set[str]) -> dict[str, list[dict[str, Any]]]:
+    urls = yaml.safe_load(url_file.read_text(encoding="utf-8")) if url_file.exists() else {}
+    out: dict[str, list[dict[str, Any]]] = {}
+    for path in sorted(text_dir.glob("*.txt")):
+        name = path.stem.split("__")[0].replace("_", " ")
+        if name not in classes:
+            raise ValueError(f"{path.name}: {name!r} is not one of the classes")
+        out.setdefault(name, []).append(read_description_file(path, (urls or {}).get(path.name)))
+    return out
+
+
+def export_descriptions(cfg: KBConfig, text_dir: Path | None = None
+                        ) -> tuple[dict[str, list[dict[str, Any]]], list[str]]:
     """Collect descriptions for every class; return (descriptions, species without any)."""
     classes = load_classes(cfg.classes)
     found: dict[str, list[dict[str, Any]]] = {c: [] for c in classes}
     for part in (_apb_entries(cfg, set(classes)), _mpbd_entries(cfg, set(classes))):
         for name, entries in part.items():
             found[name] += entries  # APB (official) first, then MPBD
+    files = _file_entries(text_dir or cfg.root / TEXT_DIR, cfg.root / URL_FILE, set(classes))
+    for name, entries in files.items():
+        found[name] += entries  # after the staged entries, which stay as they are
     missing = [c for c in classes if not found[c]]
     return {c: e for c, e in found.items() if e}, missing
 
@@ -117,9 +178,10 @@ def main() -> None:
     """CLI: write descriptions.json and species_without_description.txt."""
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--config", default="kb/config/sources.yaml")
+    ap.add_argument("--text-dir", default=None, help=f"default {TEXT_DIR.as_posix()}")
     args = ap.parse_args()
     cfg = load_config(args.config)
-    desc, missing = export_descriptions(cfg)
+    desc, missing = export_descriptions(cfg, Path(args.text_dir) if args.text_dir else None)
     out = cfg.root / "data" / "processed" / "descriptions.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(desc, ensure_ascii=False, indent=2, sort_keys=True),

@@ -1,0 +1,40 @@
+\begin{tabular}{llllll}
+\hline
+model & version & BD7Species & BDMedicinalPlant & MedicinalLeafBD & Mymensingh \\
+\hline
+AyurLeaf-ProtoNet (raw) & same crop, leaf greyed & 0.2061 $\pm$ 0.0400 & 0.2321 $\pm$ 0.0972 & 0.1083 $\pm$ 0.0328 & 0.1674 $\pm$ 0.1418 \\
+AyurLeaf-ProtoNet (raw) & photo, leaf greyed & 0.5501 $\pm$ 0.1153 & 0.2972 $\pm$ 0.0710 & 0.3401 $\pm$ 0.0768 & 0.8426 $\pm$ 0.1045 \\
+AyurLeaf-ProtoNet (raw) & photo, leaf box greyed & 0.0349 $\pm$ 0.0286 & 0.1021 $\pm$ 0.0911 & 0.0593 $\pm$ 0.0447 & 0.2861 $\pm$ 0.2506 \\
+AyurLeaf-ProtoNet (pre) & same crop, leaf greyed & 0.4037 $\pm$ 0.0165 & 0.2687 $\pm$ 0.0701 & 0.1534 $\pm$ 0.0439 & 0.1845 $\pm$ 0.0928 \\
+AyurLeaf-ProtoNet (pre) & photo, leaf greyed & 0.4213 $\pm$ 0.0331 & 0.2580 $\pm$ 0.0601 & 0.1392 $\pm$ 0.0343 & 0.2732 $\pm$ 0.0803 \\
+AyurLeaf-ProtoNet (pre) & photo, leaf box greyed & 0.0132 $\pm$ 0.0229 & 0.0969 $\pm$ 0.0521 & 0.0186 $\pm$ 0.0162 & 0.1330 $\pm$ 0.0774 \\
+AyurLeaf-ProtoNet (aug) & same crop, leaf greyed & 0.3666 $\pm$ 0.0222 & 0.2270 $\pm$ 0.0616 & 0.1210 $\pm$ 0.0191 & 0.0930 $\pm$ 0.0512 \\
+AyurLeaf-ProtoNet (aug) & photo, leaf greyed & 0.3713 $\pm$ 0.0407 & 0.2300 $\pm$ 0.0644 & 0.1281 $\pm$ 0.0274 & 0.0515 $\pm$ 0.0446 \\
+AyurLeaf-ProtoNet (aug) & photo, leaf box greyed & 0.0003 $\pm$ 0.0005 & 0.0986 $\pm$ 0.0030 & 0.0000 $\pm$ 0.0000 & 0.0086 $\pm$ 0.0149 \\
+ResNet50 & same crop, leaf greyed & 0.3638 & 0.3346 & 0.3108 & 0.3691 \\
+ResNet50 & photo, leaf greyed & 0.3148 & 0.2804 & 0.3001 & 0.4936 \\
+ResNet50 & photo, leaf box greyed & 0.0057 & 0.0517 & 0.0000 & 0.0000 \\
+DenseNet121 & same crop, leaf greyed & 0.3911 & 0.2494 & 0.2503 & 0.2060 \\
+DenseNet121 & photo, leaf greyed & 0.4420 & 0.2481 & 0.2361 & 0.3820 \\
+DenseNet121 & photo, leaf box greyed & 0.0038 & 0.0917 & 0.0000 & 0.2575 \\
+EfficientNetV2-S & same crop, leaf greyed & 0.1225 & 0.1021 & 0.0368 & 0.0300 \\
+EfficientNetV2-S & photo, leaf greyed & 0.1282 & 0.1111 & 0.0036 & 0.0000 \\
+EfficientNetV2-S & photo, leaf box greyed & 0.0057 & 0.0956 & 0.0000 & 0.0000 \\
+MobileNetV3-Large & same crop, leaf greyed & 0.1781 & 0.1240 & 0.1032 & 0.0730 \\
+MobileNetV3-Large & photo, leaf greyed & 0.1857 & 0.1189 & 0.0427 & 0.3648 \\
+MobileNetV3-Large & photo, leaf box greyed & 0.0009 & 0.0969 & 0.0000 & 0.2747 \\
+ConvNeXt-T & same crop, leaf greyed & 0.4628 & 0.2519 & 0.3013 & 0.2361 \\
+ConvNeXt-T & photo, leaf greyed & 0.4920 & 0.2545 & 0.3001 & 0.1588 \\
+ConvNeXt-T & photo, leaf box greyed & 0.0000 & 0.0982 & 0.0012 & 0.0000 \\
+ViT-B/16 & same crop, leaf greyed & 0.1960 & 0.1344 & 0.1839 & 0.3090 \\
+ViT-B/16 & photo, leaf greyed & 0.2243 & 0.1331 & 0.1459 & 0.0687 \\
+ViT-B/16 & photo, leaf box greyed & 0.0000 & 0.1008 & 0.0000 & 0.0000 \\
+Swin-T & same crop, leaf greyed & 0.4647 & 0.4018 & 0.2562 & 0.4077 \\
+Swin-T & photo, leaf greyed & 0.4326 & 0.3618 & 0.1779 & 0.2446 \\
+Swin-T & photo, leaf box greyed & 0.0000 & 0.1047 & 0.0000 & 0.0000 \\
+no image: chance, all species & - & 0.0333 & 0.0333 & 0.0333 & 0.0333 \\
+no image: chance within source & - & 0.1429 & 0.1000 & 0.0714 & 0.1667 \\
+no image: majority class & - & 0.2648 & 0.0853 & 0.0688 & 0.0000 \\
+no image: majority class per source & - & 0.2648 & 0.0853 & 0.1329 & 0.1073 \\
+\hline
+\end{tabular}

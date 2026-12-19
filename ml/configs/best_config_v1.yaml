@@ -1,0 +1,10 @@
+# Trial 11 of 16, chosen by strict-clean val macro-F1 (val macro-F1 = 0.9988, runs/tune/trials.csv)
+lr_backbone: 9.931603044543245e-05
+weight_decay: 0.015029885184116921
+batch_size: 32
+label_smoothing: 0.05
+lambda_domain: 0.15571049214923816
+lambda_offset: 0.008583524769035766
+embed_dim: 512
+lr_head: 0.0009931603044543245
+img_size: 224

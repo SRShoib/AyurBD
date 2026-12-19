@@ -1,0 +1,16 @@
+\begin{tabular}{llllllll}
+\hline
+model & seeds & same crop, leaf greyed (n = 2858), accuracy & same crop, leaf greyed (n = 2858), macro-F1 & photo, leaf greyed (n = 2858), accuracy & photo, leaf greyed (n = 2858), macro-F1 & photo, leaf box greyed (n = 2401), accuracy & photo, leaf box greyed (n = 2401), macro-F1 \\
+\hline
+AyurLeaf-ProtoNet (raw) & 3 & 0.1801 $\pm$ 0.0344 & 0.1115 $\pm$ 0.0375 & 0.4488 $\pm$ 0.0852 & 0.3323 $\pm$ 0.1117 & 0.0880 $\pm$ 0.0106 & 0.0513 $\pm$ 0.0262 \\
+AyurLeaf-ProtoNet (pre) & 3 & 0.2764 $\pm$ 0.0018 & 0.1532 $\pm$ 0.0021 & 0.2831 $\pm$ 0.0203 & 0.1516 $\pm$ 0.0160 & 0.0496 $\pm$ 0.0123 & 0.0209 $\pm$ 0.0074 \\
+AyurLeaf-ProtoNet (aug) & 3 & 0.2342 $\pm$ 0.0279 & 0.1047 $\pm$ 0.0162 & 0.2357 $\pm$ 0.0402 & 0.1067 $\pm$ 0.0228 & 0.0315 $\pm$ 0.0026 & 0.0054 $\pm$ 0.0059 \\
+ResNet50 & 1 & 0.3404 & 0.1830 & 0.3156 & 0.1935 & 0.0179 & 0.0029 \\
+DenseNet121 & 1 & 0.2960 & 0.1621 & 0.3247 & 0.1679 & 0.0550 & 0.0179 \\
+EfficientNetV2-S & 1 & 0.0794 & 0.0212 & 0.0714 & 0.0145 & 0.0312 & 0.0036 \\
+MobileNetV3-Large & 1 & 0.1295 & 0.0722 & 0.1368 & 0.0526 & 0.0571 & 0.0134 \\
+ConvNeXt-T & 1 & 0.3422 & 0.1892 & 0.3467 & 0.1983 & 0.0304 & 0.0054 \\
+ViT-B/16 & 1 & 0.1819 & 0.1143 & 0.1610 & 0.0840 & 0.0300 & 0.0020 \\
+Swin-T & 1 & 0.3835 & 0.2637 & 0.3247 & 0.2221 & 0.0317 & 0.0131 \\
+\hline
+\end{tabular}

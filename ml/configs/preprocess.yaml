@@ -1,0 +1,43 @@
+# Preprocessing parameters (Phase 3.2). Chosen by eye on train images (plus 3 unknown-class images
+# in the comparison sample) before any model was trained; fixed for the full run. Nothing here is
+# fitted to the data. A hash of these values is stored with every preprocessed manifest.
+size: 512                  # output side (square, aspect ratio kept, padded)
+max_side: 1024             # longest side the mask network sees (images are shrunk first)
+fill: [124, 116, 104]      # padding / background colour = ImageNet mean (~0 after normalisation)
+# Enhancement: CLAHE on the Lab L channel only ("mild", chosen by eye on 2026-12-14)
+clahe_method: opencv       # OpenCV's CLAHE algorithm (ayurleaf.preprocess.clahe_u8)
+clahe_clip: 1.5            # clip limit on OpenCV's scale
+clahe_tiles: 8             # tiles per side
+# Final mask. combined = (u2net mask) OR (leaf-green pixels, rules below), then closing, opening,
+# removal of tiny blobs and filling of small holes. Hard edges: no half-transparent leaves.
+mask_model: u2net
+mask_mode: combined
+binary_mask: true
+close_px: 2                # closing radius in pixels of the max_side image
+open_px: 1                 # opening radius
+min_component: 0.001       # blobs under this share of the image are dropped
+repair_max_hole: 0.02      # holes fully inside the mask, up to this share of the image (glare)
+hole_paper_delta: 6.0      # holes within this Lab a, b distance of the paper colour stay open
+repair_rim: 8              # only for mask_mode repair (comparison)
+alpha_threshold: 127       # network mask > this counts as foreground
+# Crop to the leaf (accepted masks only), added 2026-12-15: small leaves filled a few pixels, and
+# leaf size in the frame differed by source. The crop is taken from the original pixels when the
+# 1024 px copy has too few. Then padded to a square and resized; nothing is stretched.
+crop_to_leaf: true
+crop_margin: 0.10          # on each side, as a share of the box's longer side
+crop_piece_share: 0.05     # mask pieces under this share of the largest one do not set the box
+# Failure rules on the final mask: any of these -> status "fallback" (enhanced image, no mask)
+min_coverage: 0.01         # foreground share of the image
+max_coverage: 0.95
+max_border_share: 0.90     # foreground share of the outermost pixel ring (frame not removed)
+min_largest_component: 0.0 # "fragmented" rule, off since 2026-12-14
+# Green check: if >= green_min_share of the original is leaf-green but the final mask keeps less
+# than green_min_kept of those pixels -> fallback ("green_lost"). With mask_mode combined the mask
+# contains the green pixels, so this only catches what the clean-up removed.
+# Leaf-colour rule, widened on 2026-12-14 (yellow-green, blue-green and dark leaf parts)
+green_hue_min: 50          # degrees, HSV hue range
+green_hue_max: 200
+green_min_sat: 0.20
+green_min_val: 0.06        # HSV value (brightness)
+green_min_share: 0.03
+green_min_kept: 0.90

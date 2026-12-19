@@ -1,0 +1,25 @@
+# Second tuning run (v2), same search space and sample_seed as search_space.yaml, so trial i has the
+# same values as in runs/tune (v1, kept as a record: 12 of 16 trials collapsed). Needed because the
+# gradient-reversal fix changed model.py, train.py and config.py (docs/PLAN.md, Phase 3 notes).
+# New training behaviour: domain head on the unit-norm embedding (fp32), GRL 0 in warm-up then linear to
+# grl_max 0.5 at epoch 20, collapse guard (a collapsed trial is never selected).
+# Hyperparameter search for the proposed model (Phase 3.4). Written before the first trial.
+# Seeded random search; the test split is never loaded. Selection by validation macro-F1; trials
+# within 0.5 points of the best: strict-clean val macro-F1, then the lower rate.
+n_trials: 16               # trial 0 = the current defaults, trials 1-15 sampled
+sample_seed: 0             # decides the sampled values
+train_seed: 1              # one training seed for every trial
+variant: raw
+epochs: 20
+img_size: 224
+use_text_prototypes: true  # false = learnable prototypes (not the proposed model)
+head_lr_factor: 10         # lr_head = 10 x lr_backbone, not searched on its own
+out_root: runs/tune_v2
+space:
+  lr_backbone: {log_uniform: [3.0e-5, 3.0e-4]}
+  weight_decay: {log_uniform: [0.01, 0.1]}
+  batch_size: {choice: [16, 32, 48]}
+  label_smoothing: {choice: [0.0, 0.05, 0.1, 0.15]}
+  lambda_domain: {uniform: [0.1, 0.5]}     # weight of the source-invariance loss; from 0.1: validation cannot judge it
+  lambda_offset: {log_uniform: [1.0e-4, 1.0e-2]}   # pull of each prototype to its text
+  embed_dim: {choice: [256, 512, 768]}              # size of the shared image/text space

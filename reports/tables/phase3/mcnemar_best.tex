@@ -1,0 +1,33 @@
+\begin{tabular}{llllllllll}
+\hline
+test set & images & proposed seed & compared with & errors (proposed) & errors (other) & only proposed right & only other right & p & p (Holm) \\
+\hline
+full test & 2911 & 1 & ResNet50 & 4 & 8 & 6 & 2 & 0.289 & 1 \\
+full test & 2911 & 1 & DenseNet121 & 4 & 3 & 1 & 2 & 1 & 1 \\
+full test & 2911 & 1 & EfficientNetV2-S & 4 & 4 & 2 & 2 & 1 & 1 \\
+full test & 2911 & 1 & MobileNetV3-Large & 4 & 5 & 3 & 2 & 1 & 1 \\
+full test & 2911 & 1 & ConvNeXt-T & 4 & 4 & 1 & 1 & 1 & 1 \\
+full test & 2911 & 1 & ViT-B/16 & 4 & 8 & 6 & 2 & 0.289 & 1 \\
+full test & 2911 & 1 & Swin-T & 4 & 4 & 2 & 2 & 1 & 1 \\
+full test & 2911 & 1 & BioCLIP zero-shot & 4 & 1637 & 1633 & 0 & $<$1e-300 & $<$1e-300 \\
+full test & 2911 & 1 & BioCLIP linear probe & 4 & 11 & 8 & 1 & 0.0391 & 0.312 \\
+strict-clean 0.95 & 1151 & 1 & ResNet50 & 4 & 7 & 5 & 2 & 0.453 & 1 \\
+strict-clean 0.95 & 1151 & 1 & DenseNet121 & 4 & 3 & 1 & 2 & 1 & 1 \\
+strict-clean 0.95 & 1151 & 1 & EfficientNetV2-S & 4 & 4 & 2 & 2 & 1 & 1 \\
+strict-clean 0.95 & 1151 & 1 & MobileNetV3-Large & 4 & 5 & 3 & 2 & 1 & 1 \\
+strict-clean 0.95 & 1151 & 1 & ConvNeXt-T & 4 & 4 & 1 & 1 & 1 & 1 \\
+strict-clean 0.95 & 1151 & 1 & ViT-B/16 & 4 & 7 & 5 & 2 & 0.453 & 1 \\
+strict-clean 0.95 & 1151 & 1 & Swin-T & 4 & 4 & 2 & 2 & 1 & 1 \\
+strict-clean 0.95 & 1151 & 1 & BioCLIP zero-shot & 4 & 674 & 670 & 0 & 2.72e-147 & 2.45e-146 \\
+strict-clean 0.95 & 1151 & 1 & BioCLIP linear probe & 4 & 11 & 8 & 1 & 0.0391 & 0.312 \\
+strict-clean 0.97 & 2383 & 1 & ResNet50 & 4 & 7 & 5 & 2 & 0.453 & 1 \\
+strict-clean 0.97 & 2383 & 1 & DenseNet121 & 4 & 3 & 1 & 2 & 1 & 1 \\
+strict-clean 0.97 & 2383 & 1 & EfficientNetV2-S & 4 & 4 & 2 & 2 & 1 & 1 \\
+strict-clean 0.97 & 2383 & 1 & MobileNetV3-Large & 4 & 5 & 3 & 2 & 1 & 1 \\
+strict-clean 0.97 & 2383 & 1 & ConvNeXt-T & 4 & 4 & 1 & 1 & 1 & 1 \\
+strict-clean 0.97 & 2383 & 1 & ViT-B/16 & 4 & 8 & 6 & 2 & 0.289 & 1 \\
+strict-clean 0.97 & 2383 & 1 & Swin-T & 4 & 4 & 2 & 2 & 1 & 1 \\
+strict-clean 0.97 & 2383 & 1 & BioCLIP zero-shot & 4 & 1284 & 1280 & 0 & 6.82e-280 & 6.14e-279 \\
+strict-clean 0.97 & 2383 & 1 & BioCLIP linear probe & 4 & 11 & 8 & 1 & 0.0391 & 0.312 \\
+\hline
+\end{tabular}

@@ -1,0 +1,13 @@
+# Derived protocols (Phase 3.9). Every split here is derived from data/processed/split.csv;
+# nothing is re-split, so near-copy links, burst links and the exclude list still apply.
+# Fixed before any test number is seen.
+lodo:                          # leave one dataset out: one split per held-out source
+  sources:
+    - BD7Species
+    - BDMedicinalPlant
+    - MedicinalLeafBD
+    - Mymensingh
+open_set_rotations:            # held-out species used as "unknown"; rotations do not overlap
+  n_rotations: 3
+  species_per_rotation: 5
+  seed: 42
