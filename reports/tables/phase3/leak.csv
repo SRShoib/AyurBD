@@ -1,0 +1,13 @@
+model,seeds,dropped images,accuracy on dropped,clean test accuracy,matched difference
+AyurLeaf-ProtoNet (raw),3,58,1.0000 ± 0.0000,0.9989 ± 0.0005,0.0002 ± 0.0003
+AyurLeaf-ProtoNet (pre),3,58,1.0000 ± 0.0000,0.9982 ± 0.0005,0.0013 ± 0.0018
+AyurLeaf-ProtoNet (aug),3,58,1.0000 ± 0.0000,0.9982 ± 0.0011,0.0007 ± 0.0006
+ResNet50,1,58,1.0000,0.9973,0.0049
+DenseNet121,1,58,1.0000,0.9990,0.0002
+EfficientNetV2-S,1,58,1.0000,0.9986,0.0004
+MobileNetV3-Large,1,58,1.0000,0.9983,0.0018
+ConvNeXt-T,1,58,1.0000,0.9986,0.0004
+ViT-B/16,1,58,1.0000,0.9973,0.0006
+Swin-T,1,58,1.0000,0.9986,0.0012
+BioCLIP zero-shot,1,58,0.4138,0.4377,-0.0031
+BioCLIP linear probe,1,58,1.0000,0.9962,0.0008

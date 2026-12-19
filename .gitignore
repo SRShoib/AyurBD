@@ -1,6 +1,8 @@
 # Environments and secrets
 .venv/
 .env
+.env.*
+!.env.example
 .claude/settings.local.json
 
 # Claude Code config and notes (kept local)
@@ -16,8 +18,24 @@ data/*
 !data/label_map.csv
 !data/powo_check.csv
 runs/
+model_cache/
 artifacts/*.pt
 artifacts/chroma/
+
+# Model weights and saved arrays, wherever they are
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.bin
+*.npz
+*.pkl
+*.joblib
+
+# Samples of MPBD records reproduce MPBD text. An already tracked file stays tracked
+# until it is removed with `git rm --cached`.
+kb/reports/MPBD_*.jsonl
 
 # Python
 __pycache__/

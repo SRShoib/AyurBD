@@ -1,0 +1,11 @@
+model,seeds,score,AUROC,FPR at 95% TPR,unknown rejected
+AyurLeaf-ProtoNet (aug),3,"max softmax (second score, added after seeing its test results)",0.9875 ± 0.0085,0.0240 ± 0.0158,0.9760 ± 0.0158
+ResNet50,1,max softmax (its own score),0.9654,0.0871,0.9129
+DenseNet121,1,max softmax (its own score),0.9029,0.2139,0.7861
+EfficientNetV2-S,1,max softmax (its own score),0.8898,0.2090,0.7910
+MobileNetV3-Large,1,max softmax (its own score),0.9973,0.0025,0.9975
+ConvNeXt-T,1,max softmax (its own score),0.8032,0.2114,0.7886
+ViT-B/16,1,max softmax (its own score),0.9453,0.0945,0.9055
+Swin-T,1,max softmax (its own score),0.7197,0.4179,0.5821
+BioCLIP zero-shot,1,max softmax (its own score),0.6676,0.8806,0.1194
+BioCLIP linear probe,1,max softmax (its own score),0.9905,0.0348,0.9652

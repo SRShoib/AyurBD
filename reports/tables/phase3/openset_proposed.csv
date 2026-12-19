@@ -1,0 +1,10 @@
+variant,seeds,score,AUROC,FPR at 95% TPR,unknown rejected
+raw,3,"max cosine (main score, fixed in advance)",0.9416 ± 0.0673,0.2264 ± 0.2047,0.7736 ± 0.2047
+raw,3,"max softmax (second result, added after seeing test results)",0.9930 ± 0.0071,0.0249 ± 0.0368,0.9751 ± 0.0368
+raw,3,energy (secondary),0.9163 ± 0.0750,0.3831 ± 0.2639,0.6169 ± 0.2639
+pre,3,"max cosine (main score, fixed in advance)",0.9907 ± 0.0102,0.0191 ± 0.0146,0.9809 ± 0.0146
+pre,3,"max softmax (second result, added after seeing test results)",0.9981 ± 0.0015,0.0000 ± 0.0000,1.0000 ± 0.0000
+pre,3,energy (secondary),0.9744 ± 0.0356,0.1824 ± 0.2798,0.8176 ± 0.2798
+aug,3,"max cosine (main score, fixed in advance)",0.8440 ± 0.1140,0.6128 ± 0.3261,0.3872 ± 0.3261
+aug,3,"max softmax (second result, added after seeing test results)",0.9875 ± 0.0085,0.0240 ± 0.0158,0.9760 ± 0.0158
+aug,3,energy (secondary),0.7596 ± 0.1801,0.7413 ± 0.3835,0.2587 ± 0.3835

@@ -1,0 +1,82 @@
+test set,images,proposed seed,compared with,errors (proposed),errors (other),only proposed right,only other right,p,p (Holm)
+full test,2911,1,ResNet50,4,8,6,2,0.289,1
+full test,2911,1,DenseNet121,4,3,1,2,1,1
+full test,2911,1,EfficientNetV2-S,4,4,2,2,1,1
+full test,2911,1,MobileNetV3-Large,4,5,3,2,1,1
+full test,2911,1,ConvNeXt-T,4,4,1,1,1,1
+full test,2911,1,ViT-B/16,4,8,6,2,0.289,1
+full test,2911,1,Swin-T,4,4,2,2,1,1
+full test,2911,1,BioCLIP zero-shot,4,1637,1633,0,<1e-300,<1e-300
+full test,2911,1,BioCLIP linear probe,4,11,8,1,0.0391,0.898
+full test,2911,2,ResNet50,3,8,6,1,0.125,1
+full test,2911,2,DenseNet121,3,3,1,1,1,1
+full test,2911,2,EfficientNetV2-S,3,4,2,1,1,1
+full test,2911,2,MobileNetV3-Large,3,5,3,1,0.625,1
+full test,2911,2,ConvNeXt-T,3,4,2,1,1,1
+full test,2911,2,ViT-B/16,3,8,6,1,0.125,1
+full test,2911,2,Swin-T,3,4,2,1,1,1
+full test,2911,2,BioCLIP zero-shot,3,1637,1634,0,<1e-300,<1e-300
+full test,2911,2,BioCLIP linear probe,3,11,9,1,0.0215,0.516
+full test,2911,3,ResNet50,9,8,6,7,1,1
+full test,2911,3,DenseNet121,9,3,1,7,0.0703,1
+full test,2911,3,EfficientNetV2-S,9,4,2,7,0.18,1
+full test,2911,3,MobileNetV3-Large,9,5,2,6,0.289,1
+full test,2911,3,ConvNeXt-T,9,4,2,7,0.18,1
+full test,2911,3,ViT-B/16,9,8,6,7,1,1
+full test,2911,3,Swin-T,9,4,1,6,0.125,1
+full test,2911,3,BioCLIP zero-shot,9,1637,1629,1,<1e-300,<1e-300
+full test,2911,3,BioCLIP linear probe,9,11,7,5,0.774,1
+strict-clean 0.95,1151,1,ResNet50,4,7,5,2,0.453,1
+strict-clean 0.95,1151,1,DenseNet121,4,3,1,2,1,1
+strict-clean 0.95,1151,1,EfficientNetV2-S,4,4,2,2,1,1
+strict-clean 0.95,1151,1,MobileNetV3-Large,4,5,3,2,1,1
+strict-clean 0.95,1151,1,ConvNeXt-T,4,4,1,1,1,1
+strict-clean 0.95,1151,1,ViT-B/16,4,7,5,2,0.453,1
+strict-clean 0.95,1151,1,Swin-T,4,4,2,2,1,1
+strict-clean 0.95,1151,1,BioCLIP zero-shot,4,674,670,0,2.72e-147,7.07e-146
+strict-clean 0.95,1151,1,BioCLIP linear probe,4,11,8,1,0.0391,0.898
+strict-clean 0.95,1151,2,ResNet50,3,7,5,1,0.219,1
+strict-clean 0.95,1151,2,DenseNet121,3,3,1,1,1,1
+strict-clean 0.95,1151,2,EfficientNetV2-S,3,4,2,1,1,1
+strict-clean 0.95,1151,2,MobileNetV3-Large,3,5,3,1,0.625,1
+strict-clean 0.95,1151,2,ConvNeXt-T,3,4,2,1,1,1
+strict-clean 0.95,1151,2,ViT-B/16,3,7,5,1,0.219,1
+strict-clean 0.95,1151,2,Swin-T,3,4,2,1,1,1
+strict-clean 0.95,1151,2,BioCLIP zero-shot,3,674,671,0,1.65e-147,4.45e-146
+strict-clean 0.95,1151,2,BioCLIP linear probe,3,11,9,1,0.0215,0.516
+strict-clean 0.95,1151,3,ResNet50,9,7,5,7,0.774,1
+strict-clean 0.95,1151,3,DenseNet121,9,3,1,7,0.0703,1
+strict-clean 0.95,1151,3,EfficientNetV2-S,9,4,2,7,0.18,1
+strict-clean 0.95,1151,3,MobileNetV3-Large,9,5,2,6,0.289,1
+strict-clean 0.95,1151,3,ConvNeXt-T,9,4,2,7,0.18,1
+strict-clean 0.95,1151,3,ViT-B/16,9,7,5,7,0.774,1
+strict-clean 0.95,1151,3,Swin-T,9,4,1,6,0.125,1
+strict-clean 0.95,1151,3,BioCLIP zero-shot,9,674,666,1,8.99e-146,2.25e-144
+strict-clean 0.95,1151,3,BioCLIP linear probe,9,11,7,5,0.774,1
+strict-clean 0.97,2383,1,ResNet50,4,7,5,2,0.453,1
+strict-clean 0.97,2383,1,DenseNet121,4,3,1,2,1,1
+strict-clean 0.97,2383,1,EfficientNetV2-S,4,4,2,2,1,1
+strict-clean 0.97,2383,1,MobileNetV3-Large,4,5,3,2,1,1
+strict-clean 0.97,2383,1,ConvNeXt-T,4,4,1,1,1,1
+strict-clean 0.97,2383,1,ViT-B/16,4,8,6,2,0.289,1
+strict-clean 0.97,2383,1,Swin-T,4,4,2,2,1,1
+strict-clean 0.97,2383,1,BioCLIP zero-shot,4,1284,1280,0,6.82e-280,1.77e-278
+strict-clean 0.97,2383,1,BioCLIP linear probe,4,11,8,1,0.0391,0.898
+strict-clean 0.97,2383,2,ResNet50,3,7,5,1,0.219,1
+strict-clean 0.97,2383,2,DenseNet121,3,3,1,1,1,1
+strict-clean 0.97,2383,2,EfficientNetV2-S,3,4,2,1,1,1
+strict-clean 0.97,2383,2,MobileNetV3-Large,3,5,3,1,0.625,1
+strict-clean 0.97,2383,2,ConvNeXt-T,3,4,2,1,1,1
+strict-clean 0.97,2383,2,ViT-B/16,3,8,6,1,0.125,1
+strict-clean 0.97,2383,2,Swin-T,3,4,2,1,1,1
+strict-clean 0.97,2383,2,BioCLIP zero-shot,3,1284,1281,0,4.14e-280,1.12e-278
+strict-clean 0.97,2383,2,BioCLIP linear probe,3,11,9,1,0.0215,0.516
+strict-clean 0.97,2383,3,ResNet50,9,7,5,7,0.774,1
+strict-clean 0.97,2383,3,DenseNet121,9,3,1,7,0.0703,1
+strict-clean 0.97,2383,3,EfficientNetV2-S,9,4,2,7,0.18,1
+strict-clean 0.97,2383,3,MobileNetV3-Large,9,5,2,6,0.289,1
+strict-clean 0.97,2383,3,ConvNeXt-T,9,4,2,7,0.18,1
+strict-clean 0.97,2383,3,ViT-B/16,9,8,6,7,1,1
+strict-clean 0.97,2383,3,Swin-T,9,4,1,6,0.125,1
+strict-clean 0.97,2383,3,BioCLIP zero-shot,9,1284,1276,1,2.26e-278,5.65e-277
+strict-clean 0.97,2383,3,BioCLIP linear probe,9,11,7,5,0.774,1
