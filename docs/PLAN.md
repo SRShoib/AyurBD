@@ -393,6 +393,10 @@ Notes:
 - [ ] `backend/app/main.py`: app, CORS for the frontend, startup loading of the plant model, Chroma, and the KB
 - [ ] `POST /api/remedy` `{query, lang, patient}` (patient fields below) → structured answer (recommended for BD, other options, warnings, sources, disclaimer)
 - [ ] `POST /api/identify` (image upload) → species or unknown, top-3, similarity, plant record, formulations containing it
+- [ ] Three-way leaf gate in front of the species model (single leaf / whole plant, tree or flower / anything else), messages in EN and BN
+- [ ] Serve `runs/final/proto_aug_s1` with the training preprocessing, checked against its saved test predictions
+- [ ] Open-set: max softmax with the validation threshold; below it the reply is "unknown plant"
+- [ ] Gate and open-set test: ~150 non-plant, ~50 non-medicinal leaf and ~50 whole-plant or flower images from license-safe public sources; report rejection rates
 - [ ] `GET /api/plants/{id}`, `GET /api/diseases/search?q=`
 - [ ] `GET /health`
 - [ ] Input limits (image size/type, query length) and clear error messages
@@ -406,6 +410,28 @@ Form requirements carried over from Phase 4 (user decision 2026-12-20), for `POS
 - `POST /api/identify`, `GET /api/plants/{id}` and the disease search take no patient fields, so they return formulation names (through `hide_amounts`) and source citations only: never a dose or anupana. Each has a test for that.
 - The three fields are about the patient, not the person typing; the form must say so. A "did you mean" choice resends the same words and the same fields.
 - Show `missing_fields` next to the form so the user knows why a dose is hidden. Free-text detection stays on behind the form and is best-effort.
+
+Plant identification (user decisions 2026-12-20; planned, nothing built or measured):
+- **Order:** gate → `preprocess_image` → species model → open-set threshold.
+- **Gate:** BioCLIP (`hf-hub:imageomics/bioclip`, `open_clip` already installed), loaded once at startup, zero-shot over three groups of prompts:
+  1. a single leaf → species model. Compound leaves (e.g. Neem) count as a single leaf and need their own prompt, or they would be sent back;
+  2. a whole plant, tree or flower → ask for a close photo;
+  3. anything else → not a plant leaf.
+- **Coverage (approved):** a "single leaf" whose `preprocess_image` coverage is outside the limits gets its own "leaf not clearly visible" reply (below). Coverage is the foreground share, not proof of a leaf.
+- **Messages** (Bangla worded by the researcher, 2026-12-20; the English follows it; Phase 6 needs a screen state for each):
+  - close photo: "This seems to be a photo of a whole plant or flower. Please send a clear close photo of one leaf on a white or single-colour background." / "এটি পুরো গাছ বা ফুলের ছবি বলে মনে হচ্ছে। অনুগ্রহ করে সাদা বা একরঙা পটভূমিতে একটি পাতার কাছ থেকে তোলা স্পষ্ট ছবি দিন।"
+  - not a leaf: "This does not seem to be a photo of a plant leaf. Please send a photo of one leaf." / "এটি গাছের পাতার ছবি বলে মনে হচ্ছে না। অনুগ্রহ করে একটি পাতার ছবি দিন।"
+  - unknown plant: "This plant does not seem to be one of the 30 medicinal plants the app knows." / "এই গাছটি অ্যাপের পরিচিত ৩০টি ঔষধি গাছের মধ্যে নেই বলে মনে হচ্ছে।"
+  - The 30 is the class count of the served checkpoint: a retrain with other classes changes the message.
+  - leaf not clearly visible (coverage check only, 2026-12-20): "The leaf isn't clearly visible in the photo. Please send a clear close-up of one leaf on a white or single-colour background." / "পাতাটি ছবিতে ঠিকভাবে দেখা যাচ্ছে না। অনুগ্রহ করে সাদা বা একরঙা পটভূমিতে একটি পাতার কাছ থেকে তোলা স্পষ্ট ছবি দিন।"
+- **Model:** `runs/final/proto_aug_s1/best.pt` (seed 1, `aug`).
+- **Preprocessing, the same as for the evaluated images:** `ayurleaf.preprocess.preprocess_image` with `ml/configs/preprocess.yaml` (u2net + leaf-green mask, crop to the leaf, CLAHE clip 1.5, 512 letterbox, same fallback when the mask fails), then the JPEG save at quality 95 that the `pre` files went through, then the checkpoint's 224 px transform. No augmentation. The app checks the mask weights hash and library versions against the preprocessing manifest. Test: raw test-split photos sent through the app's path give the predictions saved in `test_predictions.npz`, within rounding.
+- **Unknown plant:** max softmax over the 30 classes, threshold set on validation known leaves (95 % accepted): 0.9441 for this checkpoint (`runs/final/proto_aug_s1/openset_softmax.json`), not the checkpoint's max-cosine threshold. `PlantIdentifier` uses max cosine today and needs the change.
+  - **Why:** max cosine was unstable on `aug`. Gustavia AUROC for seeds 1, 2, 3: max cosine 0.955, 0.851, 0.727; max softmax 0.978, 0.994, 0.991 (`results.json` and `openset_softmax.json` of each run). Seed 1 is not the best seed for max softmax.
+  - **What this does not show:** the choice was made after seeing test results (the 2026-12-17 note), on one unknown species from one dataset. The paper keeps max cosine as the main score and labels max softmax as chosen afterwards; say that the app uses the latter. The validation set holds near-copies of training images, so fewer than 95 % of new users' leaves may be accepted. The non-medicinal leaves below are the first unseen check.
+- **Gate cut-offs:** chosen on validation leaf images and a small development set of whole-plant and non-plant images that shares no image or source class with the test set, then frozen before the test run. Never tuned on the test images.
+- **Test (run once):** rejection rate of the non-plant images; of the non-medicinal leaves, how many the gate and how many the threshold stops, separately; how many real leaves of known species (main test split) are wrongly stopped. Without the last one, a gate that rejects everything would score full marks. Also ~50 whole-plant and flower photos (approved 2026-12-20): how many get the close-photo reply. Intervals with the rates, all from a `results.json` in `runs/`.
+- **Images:** "non-medicinal" = not one of the model's classes and not a plant in the knowledge base. Candidate sources: Open Images, iNaturalist (CC0 / CC BY only); each licence is checked before download. Images stay out of git; a manifest with source, author and licence is tracked. Ask before downloading (and before anything goes into `data/raw/`). If the non-medicinal leaves are field photos and the training ones are leaves on plain paper, say so: a rejection may come from the background, not the species.
 
 **Done when:** all endpoints are tested and documented in the auto-generated `/docs`.
 
