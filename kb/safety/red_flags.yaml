@@ -19,7 +19,7 @@
 # pregnancy wordings.
 # `all_of`: the flag fires only if every listed group matches.
 version: 20
-reviewed: false
+reviewed: true  # researcher review, stated 2026-12-20
 
 # Ages are read by kb/safety/ages.py (v17), which all three age rules share: a flag or caution
 # with `age:` fires for a stated age in that range, and `unless_age` stops the "how old?"

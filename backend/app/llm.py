@@ -92,16 +92,18 @@ def _env_value(raw: str) -> str:
 
 
 def load_dotenv(path: Path | str = ".env") -> None:
-    """Set variables from a simple KEY=VALUE `.env` file; existing env vars win."""
+    """Set variables from a simple KEY=VALUE `.env` file; existing env vars win. An empty value
+    sets nothing, so a blank template line cannot hide a filled one further down."""
     p = Path(path)
     if not p.exists():
         return
-    for line in p.read_text(encoding="utf-8").splitlines():
+    for line in p.read_text(encoding="utf-8-sig").splitlines():
         line = line.strip()
         if not line or line.startswith("#") or "=" not in line:
             continue
         key, value = line.split("=", 1)
-        os.environ.setdefault(key.strip(), _env_value(value))
+        if value := _env_value(value):
+            os.environ.setdefault(key.strip(), value)
 
 
 def _png_data_url(data: bytes) -> str:
@@ -148,6 +150,7 @@ class OpenAIClient:
             instructions=system,
             input=[{"role": "user", "content": content}],
             text_format=schema,
+            store=False,  # a query may hold health details: nothing is kept for later retrieval
         )
         parsed = resp.output_parsed
         if parsed is None:

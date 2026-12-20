@@ -145,6 +145,7 @@ def mini_pipeline(tmp_path, llm=None, *, show_model_text: bool = True, **kw):
     resolver = Resolver(kb, embedder, collection, tau_high=0.6, tau_low=0.35)
     kw.setdefault("allow_unreviewed", True)
     kw.setdefault("cache_dir", None)
+    kw.setdefault("red_flag_check", False)  # its own tests turn it on, with a fake model
     pipe = RemedyPipeline(kb, resolver, llm, config, **kw)
     # F0002 has no ingredient list; it is sorted as a single plant so that it can show a dose
     pipe.rules = replace(pipe.rules, single_plants=frozenset({("F0002", "Abhayarishta")}))

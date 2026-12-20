@@ -106,8 +106,13 @@ def estimate(rows: list[dict], ledger: list[dict], sizes: list[tuple[int, int]],
     output_per_card = (sum(x["output_tokens"] for _, x in drafted)
                        / sum(r["cards"] for r, _ in drafted))
 
+    # a draft's prompt is written to the provider's cache, which costs more than plain input
+    write_share = (sum(x.get("cache_write_tokens", 0) for _, x in drafted)
+                   / sum(x["input_tokens"] for _, x in drafted))
+
     def draft_cost(size: float, cards: float) -> float:
-        return cost_usd({"input_tokens": size * tokens_per_byte,
+        tokens = size * tokens_per_byte
+        return cost_usd({"input_tokens": tokens, "cache_write_tokens": tokens * write_share,
                          "output_tokens": cards * output_per_card}, prices)
 
     mean_draft = draft_cost(sum(s for s, _ in sizes) / len(sizes),
@@ -120,6 +125,7 @@ def estimate(rows: list[dict], ledger: list[dict], sizes: list[tuple[int, int]],
         "draft_calls_expected": in_scope, "draft_calls_at_most": queries,
         "drafts_measured": len(drafted), "plain_calls_measured": len(plain),
         "tokens_per_prompt_byte": tokens_per_byte, "output_tokens_per_card": output_per_card,
+        "cache_write_share_of_draft_input": write_share,
         "kb_conditions_with_cards": len(sizes),
         "draft_usd_mean": mean_draft, "draft_usd_largest": max_draft,
         "plain_usd_mean": mean_plain, "plain_usd_largest": max_plain,
@@ -134,7 +140,8 @@ def main() -> None:
     ap.add_argument("--allow-unreviewed", action="store_true")
     args = ap.parse_args()
     queries = practice_queries()
-    pipe = load_pipeline(allow_unreviewed=args.allow_unreviewed)
+    # as the evaluation runs it: without the model's red-flag check
+    pipe = load_pipeline(allow_unreviewed=args.allow_unreviewed, red_flag_check=False)
     meter = Metered(pipe.llm, limit_usd=LIMIT_USD, ledger=OUT / "spend.jsonl")
     pipe.llm = meter
     pipe.cache_dir = CACHE

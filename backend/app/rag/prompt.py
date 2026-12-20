@@ -9,6 +9,9 @@ from __future__ import annotations
 
 import hashlib
 import json
+import logging
+import os
+import uuid
 from pathlib import Path
 from typing import TypeVar
 
@@ -41,6 +44,9 @@ Rules:
 9. In `overview` and `explanation` give no instructions or timing, name no other condition, and
    say nothing about pregnancy, breastfeeding or children.
 Write `overview` and `explanation` in {language}."""
+
+
+log = logging.getLogger(__name__)
 
 
 class LLMDose(BaseModel):
@@ -90,18 +96,32 @@ def cached_structured(llm: LLMClient, *, system: str, text: str, schema: type[T]
         effort = getattr(llm, "reasoning_effort", None) or ""  # it changes the answers
         key = "\x1f".join([llm.model, effort, version, schema.__name__, system, text])
         path = cache_dir / f"{hashlib.sha256(key.encode('utf-8')).hexdigest()}.json"
-        if path.exists():
-            return schema.model_validate_json(path.read_text(encoding="utf-8"))
-        if path.with_suffix(".refused").exists():  # asked once: the same answer on a rerun
-            raise LLMRefusal(path.with_suffix(".refused").read_text(encoding="utf-8"))
+        try:
+            if path.exists():
+                return schema.model_validate_json(path.read_text(encoding="utf-8"))
+            refused = path.with_suffix(".refused")
+            if refused.exists():  # asked once: the same answer on a rerun
+                raise LLMRefusal(refused.read_text(encoding="utf-8"))
+        except (OSError, ValueError) as exc:  # unreadable or half-written: ask again
+            log.warning("cache entry unreadable: %s", type(exc).__name__)
     try:
         result = llm.structured(system=system, schema=schema, text=text)
     except LLMRefusal as exc:
         if path is not None:
-            path.parent.mkdir(parents=True, exist_ok=True)
-            path.with_suffix(".refused").write_text(str(exc), encoding="utf-8")
+            _store(path.with_suffix(".refused"), str(exc))
         raise
     if path is not None:
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(result.raw_json, encoding="utf-8")
+        _store(path, result.raw_json)
     return result.parsed
+
+
+def _store(path: Path, content: str) -> None:
+    """Write a cache entry in one step. A failure is only logged: the answer in hand, which may
+    be a red flag, must not be lost with it."""
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        part = path.with_name(f"{path.name}.{uuid.uuid4().hex}.part")
+        part.write_text(content, encoding="utf-8")
+        os.replace(part, path)
+    except OSError as exc:
+        log.warning("cache entry not written: %s", type(exc).__name__)

@@ -134,4 +134,6 @@ class RemedyAnswer(BaseModel):
     total_recommended: int = 0
     total_other: int = 0
     llm: LLMInfo = Field(default_factory=LLMInfo)
+    #: the model's red-flag check; "unavailable" means only the rules were applied
+    model_check: Literal["off", "clear", "flag", "unavailable"] = "off"
     disclaimer: str

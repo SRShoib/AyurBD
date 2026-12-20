@@ -15,6 +15,7 @@ from pathlib import Path
 from backend.app.llm import BudgetExceeded, LLMClient, from_env
 from backend.app.rag import safety as S
 from backend.app.rag.config import RagConfig, load_config
+from backend.app.rag.llm_red_flag import CheckResult, build_system, model_check
 from backend.app.rag.models import (
     DiseaseOption,
     Lang,
@@ -30,6 +31,7 @@ from backend.app.rag.retrieve import hazardous_plants, retrieve
 from backend.app.rag.template import code_explanation, code_overview, render_text
 from kb.disease_names import name_strings, normalise
 from kb.safety.dose_display import CHILD_CAUTION_ID, PATIENT_DETAILS_MESSAGE, localise
+from kb.safety.red_flags import messages_for
 from kb.store import KnowledgeBase
 
 log = logging.getLogger(__name__)
@@ -46,13 +48,20 @@ class RemedyPipeline:
 
     def __init__(self, kb: KnowledgeBase, resolver: Resolver, llm: LLMClient | None,
                  config: RagConfig, *, cache_dir: Path | None = DEFAULT_CACHE,
-                 allow_unreviewed: bool = False) -> None:
-        """`llm=None` gives code-written answers only. `allow_unreviewed` is for evaluation
-        runs: without it the pipeline refuses to start on unreviewed safety files."""
+                 allow_unreviewed: bool = False, red_flag_check: bool | None = None) -> None:
+        """`llm=None` gives code-written answers only, with the rules as the only red-flag
+        check. `red_flag_check` overrides the config setting for the model's check.
+        `allow_unreviewed` is for evaluation runs: without it the pipeline refuses to start on
+        unreviewed safety files."""
         if not allow_unreviewed:
             S.assert_reviewed()
         self.kb, self.resolver, self.llm, self.config = kb, resolver, llm, config
         self.cache_dir = cache_dir
+        wanted = config.llm_red_flag_check if red_flag_check is None else red_flag_check
+        self.red_flag_check = wanted and llm is not None
+        if wanted and llm is None:
+            log.warning("no model client: the rules are the only red-flag check")
+        self.red_flag_system = build_system()
         self.rules = S.SafetyRules.load(kb.red_flag_diseases(), kb.formulations)
         self.rules = replace(self.rules, red_flag_diseases=self.rules.current_red_flags(kb))
         self.hazardous = hazardous_plants(kb, self.rules.hazards)
@@ -71,28 +80,49 @@ class RemedyPipeline:
         patient = patient or PatientContext()
         base = {"lang": lang, "disclaimer": S.DISCLAIMER[lang]}
         check_ = self.rules.check_query(query, lang, patient)
-        if check_.ask_age:
-            return RemedyAnswer(status="ask_age", messages=[S.ASK_AGE[lang]], **base)
-        if check_.red_flags:
+        if check_.red_flags and not check_.ask_age:  # the rules are enough: no model call
             return self._see_doctor(base, lang, list(check_.messages))
+        if self.red_flag_check:
+            result = model_check(self.llm, query, self.red_flag_system, self.cache_dir)
+            base["model_check"] = result.outcome
+            if result.outcome == "flag":
+                return self._see_doctor(base, lang, self._model_flag_messages(result, lang))
+        if check_.ask_age:
+            return RemedyAnswer(status="ask_age",
+                                messages=[S.ASK_AGE[lang], S.IF_UNSURE[lang]], **base)
 
         if disease_id is not None and disease_id not in self.kb.diseases:
             resolution = Resolution("no_match", "selected", ())
         else:
             resolution = (self.resolver.select(disease_id) if disease_id
                           else self.resolver.resolve(query))
+        # every reply without an answer carries the standing emergency line (S.IF_UNSURE)
         if resolution.status == "no_match":
             return RemedyAnswer(status="no_match",
-                                messages=[S.NO_MATCH[lang], S.IF_UNSURE[lang]], **base)
+                                messages=[S.IF_UNSURE[lang], S.NO_MATCH[lang]], **base)
         if resolution.status == "did_you_mean":
-            return RemedyAnswer(status="did_you_mean", messages=[S.DID_YOU_MEAN[lang]],
+            return RemedyAnswer(status="did_you_mean",
+                                messages=[S.IF_UNSURE[lang], S.DID_YOU_MEAN[lang]],
                                 options=[_option(c) for c in resolution.candidates], **base)
-        return self._remedy(resolution, check_, lang, base, patient)
+        return self._unchecked(self._remedy(resolution, check_, lang, base, patient))
+
+    def _unchecked(self, answer: RemedyAnswer) -> RemedyAnswer:
+        """If the model's check could not run, say what to do in an emergency."""
+        line = S.IF_UNSURE[answer.lang]
+        if answer.model_check == "unavailable" and line not in answer.messages:
+            answer.messages.insert(0, line)
+        return answer
+
+    def _model_flag_messages(self, result: CheckResult, lang: Lang) -> list[str]:
+        """The rules' own messages for the model's category (the helpline for self-harm)."""
+        return messages_for({result.category}, self.rules.flags, lang)
 
     def _see_doctor(self, base: dict, lang: Lang, extra: list[str],
                     disease: DiseaseOption | None = None) -> RemedyAnswer:
+        # the rules can flag without the model being asked, so the number is always given
+        number = [] if S.CALL_999[lang] in extra else [S.CALL_999[lang]]
         return RemedyAnswer(status="red_flag", disease=disease,
-                            messages=[S.SEE_DOCTOR[lang], *extra], **base)
+                            messages=[S.SEE_DOCTOR[lang], *extra, *number], **base)
 
     def _remedy(self, resolution: Resolution, check_: S.QueryCheck, lang: Lang, base: dict,
                 patient: PatientContext) -> RemedyAnswer:
@@ -178,7 +208,8 @@ class RemedyPipeline:
 
 
 def load_pipeline(*, use_llm: bool = True, allow_unreviewed: bool = False,
-                  cache_dir: Path | None = DEFAULT_CACHE) -> RemedyPipeline:
+                  cache_dir: Path | None = DEFAULT_CACHE,
+                  red_flag_check: bool | None = None) -> RemedyPipeline:
     """Build the pipeline from the KB, the index, `config.yaml` and `.env`."""
     from kb.embed import TransformerEmbedder
     from kb.index import DISEASES, open_collection
@@ -199,7 +230,8 @@ def load_pipeline(*, use_llm: bool = True, allow_unreviewed: bool = False,
                    max_output_tokens=config.llm_max_output_tokens,
                    max_retries=config.llm_max_retries) if use_llm else None
     return RemedyPipeline(kb, resolver, llm, config,
-                          cache_dir=cache_dir, allow_unreviewed=allow_unreviewed)
+                          cache_dir=cache_dir, allow_unreviewed=allow_unreviewed,
+                          red_flag_check=red_flag_check)
 
 
 def main() -> None:
@@ -217,7 +249,8 @@ def main() -> None:
     ap.add_argument("--allow-unreviewed", action="store_true",
                     help="development only: run although safety files are unreviewed")
     args = ap.parse_args()
-    use_llm = not args.no_llm and load_config().show_model_text
+    config = load_config()
+    use_llm = not args.no_llm and (config.show_model_text or config.llm_red_flag_check)
     pipe = load_pipeline(use_llm=use_llm, allow_unreviewed=args.allow_unreviewed)
     signs = None
     if args.signs is not None:

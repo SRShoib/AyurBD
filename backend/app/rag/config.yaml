@@ -11,6 +11,9 @@ max_traditional: 8
 # Off (user decision 2026-12-19): the text users see is written by code. The model's text is
 # only recorded by the evaluation until a practitioner has judged a sample of it.
 show_model_text: false
+# On (user decision 2026-12-20, after the test results): every query is also screened by the
+# model; a flag from the rules or the model sends the person to a doctor.
+llm_red_flag_check: true
 # Model calls (user decision 2026-12-20: the lowest reasoning setting; gpt-6-luna accepts
 # none, low, medium (its default), high, xhigh, max). The output limit bounds the cost of one
 # call, which the hard spend limit needs.

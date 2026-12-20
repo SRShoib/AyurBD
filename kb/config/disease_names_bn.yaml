@@ -2,7 +2,7 @@
 # lay terms), so a Bangla query finds the disease. Never used as remedy content.
 # Drafted by Claude (2026-11-30) as agreed in the Phase 2 plan; the researcher corrects it.
 # Keyed by disease id (kb/registry/ids.csv is append-only, so ids are stable).
-reviewed: false
+reviewed: true  # researcher review, stated 2026-12-20
 names:
   D0001: {bn: [অম্লতা, অ্যাসিডিটি, গ্যাস্ট্রিক], bn_roman: [ombol, acidity, gastric]}
   D0002: {bn: [পেপটিক আলসার, পাকস্থলীর ঘা, ডিওডেনাল আলসার], bn_roman: [ulcer, gastric ulcer]}

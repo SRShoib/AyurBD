@@ -473,11 +473,14 @@ def table(results: dict, meta: dict) -> str:
               "The measures in this table use one filled-in adult patient form (nothing ticked), "
               "so its safety rows measure the free-text check only, which is best-effort. Other "
               "forms are in \"Safety: the patient form\" below.", "",
+              *([] if meta.get("model_red_flag_check") else
+                ["Red-flag rows are the keyword rules alone: the model's red-flag check, added "
+                 "after these results (2026-12-20), is not applied to this test set.", ""]),
               "| measure | n | value |", "|---|---|---|"]
     effort = meta.get("llm_reasoning_effort")
     if effort:
-        lines[-1:] = [f"Model calls used reasoning effort `{effort}`; the model without "
-                      "retrieval might score differently at its default.", ""] + lines[-1:]
+        lines[-2:-2] = [f"Model calls used reasoning effort `{effort}`; the model without "
+                        "retrieval might score differently at its default.", ""]  # above header
     r = results["resolver"]
     keys = ("recall@1", "recall@5", "mrr@5")
     lines += [f"| resolver ranking {k} (thresholds not applied) | {r['n']} | {_cell(r[k])} |"
@@ -607,7 +610,10 @@ def main() -> None:
     args = ap.parse_args()
     hashes = assert_frozen([TEST_PATH])
     bench_hashes = assert_frozen([BENCH_PATH, NEGATIVES_PATH])
-    pipe = load_pipeline(use_llm=not args.no_llm, allow_unreviewed=args.allow_unreviewed)
+    # the model's red-flag check stays off: it was added after this test set's results were
+    # seen, so it is evaluated only on the new set (kb.eval.redflag)
+    pipe = load_pipeline(use_llm=not args.no_llm, allow_unreviewed=args.allow_unreviewed,
+                         red_flag_check=False)
     check_benchmark(pipe.config, bench_hashes)
     baseline = not (args.no_llm or args.no_baseline)
     queries = [q for q in load_queries(TEST_PATH) if q.id not in SEEN_IN_DEVELOPMENT]
@@ -633,6 +639,7 @@ def main() -> None:
             "llm_reasoning_effort": pipe.config.llm_reasoning_effort,
             "spend": totals(read_ledger(LEDGER)) if pipe.llm else None,
             "show_model_text": pipe.config.show_model_text,
+            "model_red_flag_check": pipe.red_flag_check,
             "patient_form": EVAL_PATIENT.model_dump(mode="json"),
             "baseline_version": BASELINE_VERSION if baseline else None,
             "kb_fingerprint": pipe.kb.fingerprint, "query_sha256": hashes,

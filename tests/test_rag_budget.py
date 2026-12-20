@@ -199,3 +199,8 @@ def test_pilot_refuses_copies_and_frozen_conditions_and_estimates_safely(tmp_pat
     assert got["drafts_measured"] == 1 and got["tokens_per_prompt_byte"] == 0.5
     assert got["full_run_usd_expected"] == pytest.approx(10 * 0.001 + 5 * 0.00015)
     assert pilot.estimate(rows, [row("baseline P1")], [(2000, 2)], PRICES, **args) is None
+    written = [row("draft P1") | {"cache_write_tokens": 1000}, row("baseline P1")]
+    dearer = pilot.estimate(rows, written, [(2000, 2)], PRICES, **args)
+    assert dearer["cache_write_share_of_draft_input"] == 1
+    assert dearer["full_run_usd_expected"] - got["full_run_usd_expected"] == pytest.approx(
+        5 * 1000 * (PRICES["cache_write"] - PRICES["input"]) / 1_000_000)

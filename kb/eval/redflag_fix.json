@@ -1,0 +1,18 @@
+{
+  "pinned": "2026-12-20T13:04:50",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "max_output_tokens": 8000,
+  "prompt_version": "red-flag-v2",
+  "instructions_sha256": "4acc781aa336c7f6",
+  "files": {
+    "backend/app/llm.py": "93470324c1245aba",
+    "backend/app/rag/llm_red_flag.py": "410ddac12b76118a",
+    "backend/app/rag/pipeline.py": "7210f1a81dbb3173",
+    "backend/app/rag/prompt.py": "970e9500bd00c46b",
+    "backend/app/rag/safety.py": "d76cc2722097cf16",
+    "kb/safety/ages.py": "31dc9c7ae1ccf42a",
+    "kb/safety/red_flags.py": "bc9186d97d433d78",
+    "kb/safety/red_flags.yaml": "32732574ecc7f40c"
+  }
+}

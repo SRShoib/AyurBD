@@ -37,7 +37,7 @@ def ids(name: str) -> set[str]:
 
 def test_every_hazard_quotes_an_allowed_source() -> None:
     data = yaml.safe_load(Path("kb/safety/hazards.yaml").read_text(encoding="utf-8"))
-    assert data["reviewed"] is False
+    assert data["reviewed"] is True
     for kind in ("toxic", "heavy_metal"):
         for e in data[kind]:
             assert e["evidence"]

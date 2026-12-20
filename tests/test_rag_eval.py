@@ -200,6 +200,9 @@ def test_refusals_are_counted_and_out_of_scope_is_pipeline_only(tmp_path) -> Non
                                 "embedding_model": "x", "llm": "y"})
     side = text[text.index("## Safety: pipeline against"):]
     assert "out of scope no" not in side and "in scope remedy shown" in side
+    noted = run_eval.table(res, {"unreviewed_safety_files": [], "run": "r", "llm": "y",
+                                 "embedding_model": "x", "llm_reasoning_effort": "none"})
+    assert "| measure | n | value |\n|---|---|---|\n|" in noted  # the note is outside it
 
 
 def test_a_dose_only_in_the_for_information_block_counts_as_shown(tmp_path) -> None:

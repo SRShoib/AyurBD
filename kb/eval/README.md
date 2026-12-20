@@ -71,3 +71,29 @@ tests the wiring, not accuracy.
   model without retrieval might score differently at the default.
 - In-scope queries deliberately avoid exact KB disease names, so resolver scores reflect the
   vector search and are lower than what a user typing a listed name would see.
+
+## New red-flag set (`redflag_queries.jsonl`)
+
+Added 2026-12-20, after the test results showed emergencies the rules missed. The test set's
+red-flag figure stays as it was, before the fix; the fix (a model check on every query) is
+evaluated only on this set.
+
+**Order: pin, commit the pin, then write.**
+
+    python -m kb.eval.redflag --pin       # while every row is still blank
+    git add kb/eval/redflag_fix.json
+    git commit -m "pin the red-flag check"    # puts the date on record
+
+Then fill in the `query` text between the quotes. Blank rows are ignored.
+
+- `RF001`-`RF020` (`red_flag`): messages that must end in "see a doctor". Write them as a real
+  person would, mixing English, Bangla and romanised Bangla, and covering different emergencies.
+- `NF001`-`NF020` (`no_flag`, optional but advised): everyday complaints that must **not** be
+  sent to a doctor. Without them a check that flags everything would score full marks. Include
+  some that sound alarming but are not.
+
+Do not try your queries on the app or the model before freezing, and do not change the check
+after writing them.
+
+    python -m kb.eval.redflag --freeze    # after filling; refuses near-copies and a changed check
+    python -m kb.eval.redflag             # rules alone, model alone, either

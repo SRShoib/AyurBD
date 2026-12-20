@@ -25,6 +25,8 @@ class RagConfig(BaseModel):
     #: show the model's overview and explanations (else code-written ones). Stays off until a
     #: practitioner has judged a sample: the post-check only blocks listed wordings.
     show_model_text: bool = False
+    #: a query goes to a doctor if the rules or the model flag it (needs a model client)
+    llm_red_flag_check: bool = True
     #: request settings of the model calls; None leaves the provider's default
     llm_reasoning_effort: str | None = None
     llm_service_tier: str | None = None

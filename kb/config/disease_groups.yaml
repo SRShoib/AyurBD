@@ -5,7 +5,7 @@
 # Rule used for `groups`: the sources print the same English condition name (or a plain
 # English wording of it). All members of a group must share the same red-flag status.
 version: 1
-reviewed: false
+reviewed: true  # researcher review, stated 2026-12-20
 
 groups:
   - [D0006, D0065]          # Diarrhoea / Diarrohea (Atisara)
