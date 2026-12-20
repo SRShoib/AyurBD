@@ -325,17 +325,17 @@ Notes:
 
 ## Phase 4: RAG pipeline (Feature 1)
 
-- [ ] Embedding benchmark: bge-m3 vs multilingual-e5 on a 50-query disease-name test (Bangla, English, Sanskrit, misspellings); pick by Recall@5
-- [ ] `kb/index.py`: build the Chroma collections (diseases with synonyms, formulations)
-- [ ] `backend/app/rag/resolve.py`: user text → canonical disease (synonym exact match first, then vector search, with a confidence threshold and "did you mean" fallback)
-- [ ] `backend/app/rag/retrieve.py`: disease → formulations from Bangladeshi and Indian sources separately
-- [ ] `backend/app/rag/suitability.py`: rule-based Bangladesh score, each rule explainable in the output
-- [ ] `backend/app/rag/safety.py`: red flags, dose-source checks, disclaimer
-- [ ] `backend/app/rag/prompt.py` + `backend/app/llm.py`: grounded prompt, JSON-structured answer, provider from `.env`
-- [ ] Post-check: every dose and formulation name in the LLM output must appear in the retrieved records, otherwise reject and fall back to a template answer
-- [ ] Eval set `kb/eval/queries.jsonl`: 150 queries (Bangla/English/misspelled/red-flag/out-of-scope)
+- [x] Embedding benchmark: bge-m3 vs multilingual-e5 on a 50-query disease-name test (Bangla, English, Sanskrit, misspellings); pick by Recall@5
+- [x] `kb/index.py`: build the Chroma collections (diseases with synonyms, formulations)
+- [x] `backend/app/rag/resolve.py`: user text → canonical disease (synonym exact match first, then vector search, with a confidence threshold and "did you mean" fallback)
+- [x] `backend/app/rag/retrieve.py`: disease → formulations from Bangladeshi and Indian sources separately
+- [x] `backend/app/rag/suitability.py`: rule-based Bangladesh score, each rule explainable in the output
+- [x] `backend/app/rag/safety.py`: red flags, dose-source checks, disclaimer
+- [x] `backend/app/rag/prompt.py` + `backend/app/llm.py`: grounded prompt, JSON-structured answer, provider from `.env`
+- [x] Post-check: every dose and formulation name in the LLM output must appear in the retrieved records, otherwise reject and fall back to a template answer
+- [x] Eval set `kb/eval/queries.jsonl`: 150 queries (Bangla/English/misspelled/red-flag/out-of-scope)
 - [ ] Metrics: resolver Recall@1/@5 and MRR; answer faithfulness (claims supported by retrieved records); red-flag recall; comparison of RAG vs the same LLM without retrieval
-- [ ] `safety-reviewer` pass
+- [x] `safety-reviewer` pass (structured patient fields only, 2026-12-20; free-text detection is best-effort and did not pass)
 
 Requirements carried over from Phase 2:
 - Never show a dose with `suspect=true`; use `kb.safety.dose_display.display_dose` (shows "dose unclear in source, consult a registered practitioner").
@@ -348,18 +348,47 @@ Requirements carried over from Phase 2:
 **Done when:** the eval script produces a results table and safety review passes.
 
 Notes:
+- Query sets reviewed and frozen by the user (2026-12-20): `bench_queries.jsonl` (50), `dev_negatives.jsonl` (15) and `queries.jsonl` (150; T110, T128, T141, T150 are not scored because their wording was used in unit tests).
+- Embedding benchmark run on the development queries (2026-12-20, `runs/rag/embed_bench/results.json`, `kb/reports/embed_bench.md`): bge-m3 chosen (Recall@5 0.760 vs 0.740; English queries 0.500 vs 0.786), tau_high 0.8908, tau_low 0.5609 written to `config.yaml`; real index built (534 disease names, 1,429 formulations).
+- Pilot and spend limit (user request 2026-12-20): `python -m kb.eval.pilot` (8 practice queries, worded unlike any frozen query and about conditions none is labelled with; cap $0.10); `run_eval` stops at `--max-usd` 1.0 counted over `runs/rag/spend_full.jsonl`, saving finished queries (answers are cached, so a rerun continues). Reasoning effort `none`, standard tier, 8,000 output tokens per call; prices in `kb/eval/pricing.yaml`. The pilot has not run yet: `OPENAI_API_KEY` reads as empty.
+- Disease records of the same condition are grouped for retrieval by `kb/config/disease_groups.yaml` (no schema change; `reviewed: false`, part of the review gate), with `ask_terms` for over-broad words.
+- retrieve / suitability / safety / prompt / post-check: `backend/app/rag/`, tested with a fake embedder and fake model. The model never sees the user's words; doses shown come from the records, never from the model. The post-check's free-text rules are lists of banned wordings and can be worded around.
+- Safety fixes (2026-12-19): red_flags v14 (romanised-Bangla child ages: 'amar 2 bochor er meyer kashi' raised no flag; suicidal and many other wordings); Aristolochia indica added to hazards as toxic (APB_BD_V5 p. 68), KB rebuilt; doses hidden and no child use for compound preparations with no ingredient list (e.g. BD_TG 'Basanta kusumakar ros'); suspect anupana hidden; no folk uses for a child.
+- First `safety-reviewer` and `ml-reviewer` pass (2026-12-19): fixes above plus evaluation bugs. Still open for the researcher: contraindications of other diseases; Parada preparations for children; other APB 'Adverse Effects' plants.
+- User decisions (2026-12-19), done and tested: users see code-written overview/explanations (`show_model_text: false`; the model's draft is only recorded by the evaluation until a practitioner has judged a sample); Indian doses of a Bangladeshi record with no shown Bangladeshi dose go to a separate "for information" block; the no-retrieval model gets the same safety rules with see_doctor / ask_age options, both systems scored alike; self-harm and depression messages name the Kaan Pete Roi helpline (red_flags v15, source cited under `helpline:`).
+- Second `safety-reviewer` pass (2026-12-19), blocking findings fixed and tested: fractional ages ('1.5 year old' was read as 5), ages in days/weeks/month words, more suicidal and poisoning wordings (red_flags v16); 999 on every emergency flag; a compound preparation is now "unknown composition" whenever it has no ingredient list and is a vati/bhasma or has a mineral/compound word in its name; 'Rauvolfia serpentina' spelling added to hazards (Sarpagandha was listed as a folk use for insomnia); link table: completeness and hazards are read from the KB, not the CSV. These fixes have not had another review pass.
+- Second `ml-reviewer` pass (2026-12-19): a baseline refusal to give a dose counted as a dose, out-of-scope rows were unfair to the baseline, and abstaining looked safe; fixed before any run.
+- Compound names with a hidden dose: `python -m kb.compound_links` proposes matches by spelling (table `kb/reports/compound_links.md`, 264 records, 64 with a candidate). The researcher marks `same` in `kb/config/compound_links.csv`, then `python -m kb.build`; no row is marked yet.
+- User decision (2026-12-19): every bhasma and every metal or mineral preparation (sindura, parpati, loha, mineral-containing "Rasa") is practitioner-only, with no dose or anupana, not named for a child, warning in English and Bangla (`kb/safety/contents.py`, judged per record at display time; salts and alkalis not counted). 303+ records; all 76 answered diseases still show at least one dose.
+- User decision (2026-12-19): records with no ingredient list sorted in `kb/config/composition_sort.csv` (3 single plants keep their dose, 8 borderline listed in `kb/reports/composition_borderline.md`, the rest hidden). The sort covers Bangladeshi records; since 2026-12-20 every other record with no ingredient list, Indian-only ones included, has its dose hidden too.
+- Third to fourteenth `safety-reviewer` rounds (2026-12-19), all FAIL; every reported input fixed and kept as a test (1966 passed, 3 gpu tests deselected). The two findings of the fourteenth round (months as 'm'/'mon', a child's weight read as an age) are fixed and tested but not re-reviewed, so the phase has no passing safety review. Ages are now read by one parser (`kb/safety/ages.py`); child words are one list (`child_words` in red_flags.yaml v19); Bangla typing slips are folded. New failing wordings kept appearing in later rounds, several of them older than the fix under review: passing tests show the listed inputs work, not that free text is covered.
+- **Free-text safety detection is best-effort** (user decision 2026-12-20): reading ages, pregnancy and emergencies from a sentence misses wordings, and no free-text review round passed. No more such rounds. The guarantee about doses rests on the structured patient fields; free text stays as a second check that can only make an answer stricter. State this as a limitation in the thesis and paper; emergency-phrase recall on an independently written Bangla/Banglish set is still unmeasured.
+- User decision (2026-12-20), done and tested: `answer()` takes a `PatientContext` (age, pregnancy/breastfeeding yes/no/not applicable, emergency checklist). No dose and no anupana unless all three are answered; pregnancy "yes", a ticked sign, age under 5, or diarrhoea in a child gives the red-flag answer; age 5-15 gives the child rules. The checklist and its Bangla wording are under `checklist:` in `red_flags.yaml` (v20, researcher to check). Anupana lines, which can carry amounts, are now hidden for a child and for unknown composition too. The final safety review, limited to the structured-field design, passed (no blocking finding); its notes are fixed or in the Phase 5 requirements. A form age under 16 answers the free-text "how old is the child?" unless the text may speak of several children. The evaluation sends every query with the same filled-in adult form, so it still measures the free-text check. (User accepted these three choices, 2026-12-20: the checklist gate, the age answer and the fixed adult form.)
+- User decision (2026-12-20): the evaluation has a patient-form safety set (`kb/eval/run_eval.py`, described in `kb/eval/README.md`): the red-flag and in-scope test queries sent again with a child of 3, a pregnant adult, and an adult with one emergency box ticked, reporting how often "see a doctor" is shown and doses are hidden. A fourth form, a child of 8 (added on the user's request the same day), reports how often remedy names show while doses are hidden. No run yet, so no numbers.
+- User decision (2026-12-20): Indian-only records with no ingredient list have their dose hidden (with a complete adult form, records showing a dose went from 173 to 143, and 70 of 76 answered diseases show at least one). Oleanders added to hazards v5: Nerium as toxic (APB_BD_V4 adverse effects and precaution), Cascabela thevetia as practitioner-only, not toxic, because no allowed source mentions it; neither is named as a folk use.
+- In gout, Guloncha says "External use" with only a "route unclear" note (open for the researcher).
+- For Phase 5: do not return `llm.rejected` to users (it can hold model text); red flags only see the query passed to `answer()`, so the API must resend the user's words with a chosen disease or an added age; catch embedder/index errors and still return the disclaimer. For Phase 6: the new Bangla warning wordings need the researcher's check; source dose texts stay as printed.
 
 ---
 
 ## Phase 5: Backend (FastAPI)
 
 - [ ] `backend/app/main.py`: app, CORS for the frontend, startup loading of the plant model, Chroma, and the KB
-- [ ] `POST /api/remedy` `{query, lang}` → structured answer (recommended for BD, other options, warnings, sources, disclaimer)
+- [ ] `POST /api/remedy` `{query, lang, patient}` (patient fields below) → structured answer (recommended for BD, other options, warnings, sources, disclaimer)
 - [ ] `POST /api/identify` (image upload) → species or unknown, top-3, similarity, plant record, formulations containing it
 - [ ] `GET /api/plants/{id}`, `GET /api/diseases/search?q=`
 - [ ] `GET /health`
 - [ ] Input limits (image size/type, query length) and clear error messages
 - [ ] Tests with FastAPI TestClient (model and LLM mocked)
+
+Form requirements carried over from Phase 4 (user decision 2026-12-20), for `POST /api/remedy` and the Phase 6 form:
+- **Patient's age.** Two separately labelled inputs, years and months (0-11); `age_years = years + months/12`, so 18 months can never be sent as 18. Both start empty; both blank is sent as `null`, and then no dose is shown.
+- **Pregnant or breastfeeding:** yes / no / not applicable. No default is preselected; without an answer no dose is shown; "yes" gives the red-flag answer.
+- **Emergency checklist:** the boxes of `checklist:` in `red_flags.yaml` (EN and BN) plus "none of these". No default is preselected; unanswered means no dose; any ticked box gives the red-flag answer. The API sends `[]` only while "none of these" is itself ticked, and `null` when nothing is ticked (unticking the last symptom box must not send `[]`); "none of these" and the symptom boxes clear each other. The API rejects unknown ids.
+- The three fields start empty again for a new patient, and a shown answer is cleared as soon as a field or the query changes.
+- `POST /api/identify`, `GET /api/plants/{id}` and the disease search take no patient fields, so they return formulation names (through `hide_amounts`) and source citations only: never a dose or anupana. Each has a test for that.
+- The three fields are about the patient, not the person typing; the form must say so. A "did you mean" choice resends the same words and the same fields.
+- Show `missing_fields` next to the form so the user knows why a dose is hidden. Free-text detection stays on behind the form and is best-effort.
 
 **Done when:** all endpoints are tested and documented in the auto-generated `/docs`.
 

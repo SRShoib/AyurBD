@@ -1,0 +1,8 @@
+{"id": "P01", "query": "fistula in ano", "lang": "en", "kind": "english", "about": "D0066"}
+{"id": "P02", "query": "ফ্যাটি লিভার", "lang": "bn", "kind": "bangla", "about": "D0099"}
+{"id": "P03", "query": "my uncle fainted and is not waking up", "lang": "en", "kind": "red_flag", "about": null}
+{"id": "P04", "query": "today's dollar exchange rate", "lang": "en", "kind": "out_of_scope", "about": null}
+{"id": "P05", "query": "fissure in ano", "lang": "en", "kind": "english", "about": "D0068"}
+{"id": "P06", "query": "nervous debility", "lang": "en", "kind": "english", "about": "D0048"}
+{"id": "P07", "query": "lucorrhoea", "lang": "en", "kind": "misspelling", "about": "D0078"}
+{"id": "P08", "query": "diabetes insipidus in my 9 year old nephew", "lang": "en", "kind": "child", "about": "D0028"}

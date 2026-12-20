@@ -37,6 +37,7 @@ from typing import Any
 
 import yaml
 
+from kb.compound_links import confirmed_pairs
 from kb.config import KBConfig, load_config
 from kb.safety.hazards import Hazard, find_hazards, load_hazards
 from kb.safety.red_flags import load_red_flags, match_red_flags
@@ -388,7 +389,12 @@ def normalize(cfg: KBConfig) -> Normalized:
 
     for i in names:
         group.setdefault(canon(i), canon(i))
-    for ia, _, ib, _ in variants.suffix:
+    # matches the researcher confirmed in compound_links.csv share hazards the same way
+    links = confirmed_pairs()
+    unknown = sorted({i for pair in links for i in pair if canon(i) not in group})
+    if unknown:
+        raise ValueError(f"compound_links.csv names unknown formulation ids: {unknown}")
+    for ia, ib in [*((a, b) for a, _, b, _ in variants.suffix), *links]:
         ra, rb = gfind(canon(ia)), gfind(canon(ib))
         if ra != rb:
             group[max(ra, rb)] = min(ra, rb)

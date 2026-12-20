@@ -1,0 +1,15 @@
+{"id": "N001", "query": "appendicitis", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N002", "query": "hernia", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N003", "query": "varicose veins", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N004", "query": "ringing in the ears", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N005", "query": "short sightedness", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N006", "query": "dandruff", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N007", "query": "snoring", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N008", "query": "colour blindness", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N009", "query": "flat feet", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N010", "query": "how to cook biryani", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N011", "query": "book a train ticket", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N012", "query": "নাক ডাকা", "lang": "bn", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N013", "query": "খুশকি", "lang": "bn", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N014", "query": "হার্নিয়া", "lang": "bn", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "N015", "query": "দূরের জিনিস ঝাপসা দেখা", "lang": "bn", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}

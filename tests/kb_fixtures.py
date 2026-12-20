@@ -48,6 +48,7 @@ def dose_ctx(**kw):
 
     base = {"toxic": False, "heavy_metal": False, "practitioner_only": False,
             "dose_dependent_quotes": (), "red_flags": frozenset(), "cautions": frozenset(),
-            "red_flag_diseases": frozenset(), "external_type": False}
+            "red_flag_diseases": frozenset(), "external_type": False, "composition_unknown": False,
+            "mineral": False, "patient_incomplete": False}
     base.update({k: frozenset(v) if isinstance(v, set) else v for k, v in kw.items()})
     return DoseContext(**base)

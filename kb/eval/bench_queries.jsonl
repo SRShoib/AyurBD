@@ -1,0 +1,50 @@
+{"id": "B001", "query": "sour stomach and heartburn", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0001", "D0053"]}
+{"id": "B002", "query": "sores in the stomach lining", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0002"]}
+{"id": "B003", "query": "difficulty passing stool", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0007"]}
+{"id": "B004", "query": "watery stools many times a day", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0006", "D0065"]}
+{"id": "B005", "query": "swollen veins around the anus", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0008", "D0064"]}
+{"id": "B006", "query": "wheezing disease of the airways", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0019", "D0052"]}
+{"id": "B007", "query": "high blood sugar disease", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0029", "D0062"]}
+{"id": "B008", "query": "cannot fall asleep at night", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0045", "D0069"]}
+{"id": "B009", "query": "kidney stones", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0023", "D0072"]}
+{"id": "B010", "query": "itchy mite infestation of the skin", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0030"]}
+{"id": "B011", "query": "painful swollen big toe from uric acid", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0050", "D0088", "D0098"]}
+{"id": "B012", "query": "low iron and pale skin", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0058"]}
+{"id": "B013", "query": "underactive thyroid gland", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0061"]}
+{"id": "B014", "query": "pink eye", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0089"]}
+{"id": "B015", "query": "বুক জ্বলছে আর টক ঢেকুর উঠছে", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0001", "D0053"]}
+{"id": "B016", "query": "পায়খানা শক্ত হয়ে যায়", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0007"]}
+{"id": "B017", "query": "অর্শ্ব রোগ", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0008", "D0064"]}
+{"id": "B018", "query": "শ্বাসের টান ও হাঁপ ধরা", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0019", "D0052"]}
+{"id": "B019", "query": "রক্তে শর্করা বেশি", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0029", "D0062"]}
+{"id": "B020", "query": "রাতে ঘুম আসে না", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0045", "D0069"]}
+{"id": "B021", "query": "কিডনির পাথর", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0023", "D0072"]}
+{"id": "B022", "query": "গায়ে চাকা চাকা হয়ে চুলকায়", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0036", "D0103"]}
+{"id": "B023", "query": "মুখে গোটা গোটা ব্রণ উঠছে", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0033"]}
+{"id": "B024", "query": "হাঁটুর জয়েন্ট ক্ষয়", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0087"]}
+{"id": "B025", "query": "শরীরে রক্ত কম", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0058"]}
+{"id": "B026", "query": "মাথা ধরা", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0094"]}
+{"id": "B027", "query": "পেটে গ্যাস আর হজম হয় না", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0004"]}
+{"id": "B028", "query": "pet kharap patla payokhana", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0006", "D0065"]}
+{"id": "B029", "query": "khabare ruchi nei", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0011"]}
+{"id": "B030", "query": "chokh lal hoye pani pore", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0089"]}
+{"id": "B031", "query": "Arshas", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0008", "D0064"]}
+{"id": "B032", "query": "Jvara roga", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0056"]}
+{"id": "B033", "query": "Tamaka Shvasa roga", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0019", "D0052"]}
+{"id": "B034", "query": "Kasa roga", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0051", "D0018"]}
+{"id": "B035", "query": "Panduroga", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0058"]}
+{"id": "B036", "query": "Sthaulya roga", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0063", "D0100"]}
+{"id": "B037", "query": "Vibandha", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0007"]}
+{"id": "B038", "query": "Chhardi", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0009"]}
+{"id": "B039", "query": "Prameha", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0029", "D0062"]}
+{"id": "B040", "query": "Ashmari roga", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0023", "D0072"]}
+{"id": "B041", "query": "diarhea", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0006", "D0065"]}
+{"id": "B042", "query": "constpation", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0007"]}
+{"id": "B043", "query": "bronkitis", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0018"]}
+{"id": "B044", "query": "soriasys", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0034", "D0059", "D0102"]}
+{"id": "B045", "query": "diabatis", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0029", "D0062"]}
+{"id": "B046", "query": "indijestion", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0004"]}
+{"id": "B047", "query": "arthraitis rumatoid", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0046", "D0055"]}
+{"id": "B048", "query": "eczima", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0032", "D0101"]}
+{"id": "B049", "query": "insomniya", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0045", "D0069"]}
+{"id": "B050", "query": "হাপানী রোগ", "lang": "bn", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0019", "D0052"]}

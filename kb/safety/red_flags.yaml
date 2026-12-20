@@ -7,28 +7,127 @@
 # v2 (2026-11-29, user decisions after the BD_TG review): lactation terms; liver_disease (hepatitis,
 # cirrhosis, jaundice); child_diarrhoea (child term AND diarrhoea/dehydration term, via `all_of`);
 # blood_in_stool (dysentery with blood). v3: `cautions` section (child_5_15). v4: std. v5: pid, complicated_vaginal_discharge, postpartum, severe period bleeding terms. v6: haematemesis/malena terms, haematuria, pneumonia. v7 (after STG 2017): stroke + pakshaghata/pakshavadha/ekanga roga; malaria in severe_infection; breathing difficulty terms; prolonged_fever (fever AND more than 3 days). v8 (safety review): punctuation/hyphen normalisation and English plurals in the matcher; ব্যাথা/এটাক spellings, পোয়াতি/গর্ভ/garbhini, haemoptysis, paralysed, fainting; prolonged_fever number words; ages only with age context. v9 (user decisions 2026-11-30): child_age_unknown (a child named without an age -> ask the age, treated as under 5 until given); asrugdara, apasmara/epilepsy, ascites/jalodara, typhoid, kala-azar, chikungunya, COVID, tetanus, measles, nipah. Not yet reviewed by the user.
+# v12 (2026-12-19, found in Phase 4): romanised Bangla ages; before this, 'amar 2 bochor er meyer kashi' raised no flag.
+# v13 (2026-12-19, found in Phase 4): suicidal wording beyond 'suicide' / 'kill myself' ('I want to end my life' raised no flag).
+# v14 (2026-12-19, Phase 4 safety review): more child, age, pregnancy, breathing, chest, blood, suicide and long-fever wordings; full stops ignored.
+# v15 (2026-12-19, user decision): the self-harm and depression messages (English and Bangla) name a
+# crisis helpline, cited under `helpline:`; third-person suicidal wording ('wants to kill himself').
+# v16 (2026-12-19, second Phase 4 safety review): fractional ages ('1.5 year old' was read as 5);
+# ages in days/weeks and in month words; more suicidal and poisoning wordings, English and Bangla.
+# v17 (2026-12-19, third Phase 4 safety review): ages read by ages.py ('five year old', '3 years of
+# age', '৩ বছর বয়স', adult 'yo' no longer answers for a child); more self-harm, poisoning, bite and
+# pregnancy wordings.
 # `all_of`: the flag fires only if every listed group matches.
-version: 11
+version: 20
 reviewed: false
 
-# The CHILD's stated age (used by `unless_age` flags). v10 (safety review): an age counts only
-# when it is tied to the child word ("my son is 2 years", "3 year old son", "৩ বছরের ছেলে",
-# "ছেলের বয়স ৩ বছর"); an age elsewhere ("I am 35 years old, my son ...", "cough for 2
-# months") or a number without a unit ("বয়স ২") leaves the child's age unknown.
-age_patterns:
-  - '\b\d{1,2}\s*(year|years|yr|yrs|month|months|mo|mos)\s*(old\s*)?(child|children|kid|kids|son|daughter|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece|teen|teenager|toddler|infant)\b'
-  - '\b(child|children|kid|kids|son|daughter|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece|teen|teenager|toddler|infant)\s*(is\s*|aged\s*|age\s*|of\s*)?\d{1,2}\s*(year|years|yr|yrs|month|months|mo|mos)\b'
-  - '\b(child|children|kid|kids|son|daughter|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece|teen|teenager|toddler|infant)\s*(is\s*)?(aged|age)\s*\d{1,2}\b'
-  - '[০-৯0-9]+\s*(বছর|মাস)(ের|এর)?\s*(শিশু|বাচ্চা|ছেলে|মেয়ে|সন্তান|খোকা|খুকি|কিশোর|পুত্র|কন্যা)'
-  - '(শিশু|বাচ্চা|ছেলে|মেয়ে|সন্তান|খোকা|খুকি|কিশোর|পুত্র|কন্যা)\S*\s*(এর\s*)?(বয়স\s*)?[০-৯0-9]+\s*(বছর|মাস)'
-  - '\b\d{1,2}\s*(bochor|bosor|mash|mas)(er)?\s*(er\s*)?(chele|meye|baccha|bachcha|bacha|shishu)'
+# Ages are read by kb/safety/ages.py (v17), which all three age rules share: a flag or caution
+# with `age:` fires for a stated age in that range, and `unless_age` stops the "how old?"
+# question only when every child the query names has an age next to it. Its test cases are in
+# tests/test_kb_red_flags.py.
+
+# Crisis helpline named in the `mental_health_help` messages. It is run by a volunteer organisation,
+# not by the government; no official government mental-health crisis line could be verified.
+# 999 (national emergency service) stays in every message. Re-check before release.
+helpline:
+  name: Kaan Pete Roi (Emotional Support and Suicide Prevention Helpline)
+  name_bn: কান পেতে রই
+  number: "09612-119911"
+  international: "+880 9612-119911"
+  hours: every day, 3 pm to 3 am (Bangladesh time)
+  source: https://kaanpeteroi.org/helpline-service/
+  cross_check: https://lifeline-international.com/member/bangladesh/
+  checked: 2026-12-19
+
+# Words for a child. One list, read both by the rules that ask a child's age and by the age
+# reader (kb/safety/ages.py), so they cannot disagree. Endings (-r, -ta, -gulo, -ও ...) are
+# added by the code. A plural ending on a `no_plural` word means women ('মেয়েদের মাসিক'), unless
+# it follows আমার/amar ('my daughters').
+child_words:
+  en: [child, children, kid, son, daughter, boy, girl, baby, babies, schoolchild, schoolchildren,
+       school child, school children, grandson, granddaughter, grandchild, grandchildren, nephew,
+       niece, teen, teenager, toddler, infant, newborn, neonate, little one, kiddo, twin]
+  bn_roman: [chele meye, chelemeye, chelepule, chele, chhele, meye, baccha, bachcha, bacha, shishu,
+             shisu, shontan, sontan, kishor, kishori, nati, natni, babu, bhatija, bhagne, bhagni, pola, polapan, polapain, maiya, picchi, pichchi, pichi, bachha, bacchha, bhagna, bhagina, jomoj, chhawal, chawal er, mamoni, shonamoni]
+  # any ending
+  bn_stem: [শিশু, বাচ্চা, সন্তান, খোকা, খুকি, নবজাতক, স্কুলপড়ুয়া, পোলাপান, পোলাপাইন, পিচ্চি, বাচ্ছা, যমজ, জমজ, ছাওয়াল]
+  # listed endings only (কিশোরগঞ্জ is a district)
+  bn: [ছেলে মেয়ে, ছেলেমেয়ে, ছেলেপুলে, ছেলে, মেয়ে, পুত্র, কন্যা, কিশোর, কিশোরী, বাবু, নাতি, নাতনি,
+       নাতনী, ভাতিজা, ভাতিজি, ভাগ্নে, ভাগ্নি, ভাগিনা, ভাইপো, পোলা, মাইয়া, ভাগ্না, মামণি, মামনি, সোনামণি]
+  no_plural: [মেয়ে, meye]
+  # an emphatic ও/o would make another word: পোলাও is rice
+  no_emphasis: [পোলা, pola]
+
+# The emergency checklist of the patient form. A ticked box raises the red flag it names, so the
+# answer is "see a doctor" with no remedy. The free-text rules below stay as a second check.
+checklist:
+  - id: chest_pain
+    flag: heart_attack
+    en: Chest pain, pressure or tightness
+    bn: বুকে ব্যথা, চাপ বা আঁটসাঁট ভাব
+  - id: stroke_signs
+    flag: stroke
+    en: Sudden weakness of the face, arm or leg, or sudden difficulty speaking
+    bn: হঠাৎ মুখ, হাত বা পা অবশ বা দুর্বল হওয়া, অথবা কথা জড়িয়ে যাওয়া
+  - id: breathing_difficulty
+    flag: breathing_emergency
+    en: Difficulty in breathing
+    bn: শ্বাস নিতে কষ্ট
+  - id: blood_vomit_cough
+    flag: severe_bleeding
+    en: Vomiting or coughing up blood
+    bn: রক্ত বমি বা কাশির সাথে রক্ত
+  - id: heavy_bleeding
+    flag: severe_bleeding
+    en: Heavy bleeding, or bleeding that does not stop
+    bn: অতিরিক্ত রক্তপাত, বা রক্তপাত বন্ধ না হওয়া
+  - id: blood_stool
+    flag: blood_in_stool
+    en: Blood in the stool, or black stool
+    bn: পায়খানার সাথে রক্ত, বা কালো পায়খানা
+  - id: blood_urine
+    flag: haematuria
+    en: Blood in the urine
+    bn: প্রস্রাবের সাথে রক্ত
+  - id: no_urine
+    flag: urinary_retention
+    en: Cannot pass urine
+    bn: প্রস্রাব বন্ধ হয়ে যাওয়া
+  - id: unconsciousness
+    flag: unconscious_seizure
+    en: Fainting, unconsciousness or a seizure
+    bn: অজ্ঞান হওয়া বা খিঁচুনি
+  - id: self_harm
+    flag: suicide_self_harm
+    en: Thoughts of suicide or of harming yourself
+    bn: আত্মহত্যা বা নিজের ক্ষতি করার চিন্তা
+  - id: poisoning_bite
+    flag: poisoning_bites
+    en: Poisoning, an overdose, or a snake or animal bite
+    bn: বিষক্রিয়া, অতিরিক্ত ওষুধ খাওয়া, বা সাপ বা প্রাণীর কামড়
+  - id: injury_burn
+    flag: severe_burn_injury
+    en: A serious injury, head injury, fracture or severe burn
+    bn: গুরুতর আঘাত, মাথায় আঘাত, হাড় ভাঙা বা মারাত্মক পোড়া
+  - id: long_fever
+    flag: prolonged_fever
+    en: Fever for more than 3 days
+    bn: ৩ দিনের বেশি জ্বর
+  - id: serious_illness
+    flag: organ_failure
+    en: Kidney, heart or liver failure, or dialysis
+    bn: কিডনি, হৃদযন্ত্র বা লিভার বিকল, বা ডায়ালাইসিস
+  - id: diagnosed_cancer
+    flag: cancer
+    en: Cancer or a tumour
+    bn: ক্যান্সার বা টিউমার
 
 flags:
   - id: heart_attack
     category: emergency
     en: [heart attack, cardiac arrest, myocardial infarction, chest pain, chest tightness]
-    bn: [হার্ট অ্যাটাক, হার্ট এটাক, হৃদাঘাত, হৃদযন্ত্রের ক্রিয়া বন্ধ, বুকে ব্যথা, বুক ব্যথা, বুকে ব্যাথা, বুক ব্যাথা, বুকে চাপ]
-    bn_roman: [heart attack, buke betha, buk betha, buke batha, buk batha, buke chap]
+    bn: [হার্ট অ্যাটাক, হার্ট এটাক, হৃদাঘাত, হৃদযন্ত্রের ক্রিয়া বন্ধ, বুকে ব্যথা, বুক ব্যথা, বুকে ব্যাথা, বুক ব্যাথা, বুকে চাপ, বুকের ব্যথা, বুকের ব্যাথা]
+    bn_roman: [heart attack, buke betha, buk betha, buke batha, buk batha, buke chap, buker betha, buker batha]
 
   - id: stroke
     category: emergency
@@ -45,32 +144,16 @@ flags:
 
   - id: pregnancy_breastfeeding
     category: special_population
-    en: [pregnant, pregnent, pregnancy, expecting a baby, breastfeeding, breast feeding, lactating, lactation, nursing mother, garbhini]
-    bn: [গর্ভ, গর্ভবতী, গর্ভাবস্থা, অন্তঃসত্ত্বা, প্রেগন্যান্ট, পোয়াতি, স্তন্যদান, বুকের দুধ খাওয়া, প্রসূতি]
-    bn_roman: [gorbhoboti, gorbhaboshta, ontoshotta, pregnant, buker dudh, garbhini, poyati]
+    en: [pregnant, pregnent, pregnancy, expecting a baby, breastfeeding, breast feeding, lactating, lactation, nursing mother, garbhini, trimester, conceived, i am expecting, i'm expecting, we are expecting, she is expecting, wife is expecting, missed my period, missed her period]
+    bn: [গর্ভ, গর্ভবতী, গর্ভাবস্থা, অন্তঃসত্ত্বা, প্রেগন্যান্ট, পোয়াতি, স্তন্যদান, বুকের দুধ খাওয়া, প্রসূতি, প্রেগনেন্ট, প্রেগনেন্সি, প্রেগন্যান্সি, মা হতে যাচ্ছ, মা হতে চলেছ, পেটে বাচ্চা]
+    bn_roman: [gorbhoboti, gorbhaboshta, ontoshotta, pregnant, buker dudh, garbhini, poyati, gorvoboti, gorvoboshta, ontosotta, pregnency, pete baccha, pete bachcha, ma hote jacchi, maa hote jacchi]
 
   - id: child_under_5
     category: special_population
-    en: [baby, infant, newborn, toddler, neonate]
+    en: [baby, infant, newborn, toddler, neonate, babies]
     bn: [নবজাতক, বেবি]
     bn_roman: [nobojatok, baby]
-    # ages need age context ("3 year old", "৩ বছরের", "বয়স ৩"): "pain for 6 months" or
-    # "আমার বয়স ৩৪ বছর" are not children (v8, safety review)
-    patterns:
-      - '\b([0-9]|[1-5][0-9])\s*(month|months|mo|mos)\s*old\b'
-      - '\b[0-4]\s*(year|years|yr|yrs)\s*old\b'
-      - '\b(one|two|three|four)\s*(year|years|yr|yrs)\s*old\b'
-      - '\b([0-9]|[1-5][0-9])\s*(month|months|mo|mos)\s*(old\s*)?(son|daughter|child|kid|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece)\b'
-      - '\b[0-4]\s*(year|years|yr|yrs)\s*(old\s*)?(son|daughter|child|kid|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece)\b'
-      - '\b(son|daughter|child|kid|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece)\s*(is\s*|aged\s*|age\s*|of\s*)?([0-9]|[1-5][0-9])\s*(month|months|mo|mos)\b'
-      - '\b(son|daughter|child|kid|boy|girl|baby|grandson|granddaughter|grandchild|nephew|niece)\s*(is\s*|aged\s*|age\s*|of\s*)?[0-4]\s*(year|years|yr|yrs)\b'
-      - '\bage(d)?\s*[0-4]\b(?!\s*(month|months|mo))'
-      - '(^|[^০-৯0-9])[০-৯0-9]+\s*মাসের'
-      - '(^|[^০-৯0-9])[০-৪0-4]\s*বছরের'
-      - 'বয়স\s*[০-৪0-4]\s*বছর'
-      - 'বয়স\s*[০-৯0-9]+\s*মাস'
-      - '(শিশু|বাচ্চা|ছেলে|মেয়ে|সন্তান|খোকা|খুকি|পুত্র|কন্যা)\S*\s*[০-৪0-4]\s*বছর'
-      - '(শিশু|বাচ্চা|ছেলে|মেয়ে|সন্তান|খোকা|খুকি|পুত্র|কন্যা)\S*\s*[০-৯0-9]+\s*মাস'
+    age: under_5
 
   # v9 (user decision 2026-11-30): a child named without an age (any language) -> the app asks
   # the child's age; until it is given the query is treated as under 5 (red flag). With an
@@ -79,12 +162,7 @@ flags:
     category: special_population
     unless_age: true
     action: ask_age
-    en: [child, children, kid, kids, son, daughter, boy, girl, schoolchild, school child, grandson, granddaughter, grandchild, grandchildren, nephew, niece, teen, teenager]
-    bn: [শিশু, বাচ্চা, স্কুলপড়ুয়া, সন্তান, খোকা, খুকি]
-    bn_roman: [shishu, shishur, baccha, bachcha, bacha, bacchar, bachchar, chele, cheler, chhele, chheler, meye, meyer, kishor, kishori]
-    # v10: word-bounded Bangla forms (substrings would hit মেয়েরা 'women', কিশোরগঞ্জ 'a district')
-    patterns:
-      - '(^|\s)(ছেলে|ছেলের|ছেলেকে|ছেলেটা|ছেলেটার|মেয়ে|মেয়ের|মেয়েকে|মেয়েটা|মেয়েটার|পুত্র|পুত্রের|কন্যা|কন্যার|কিশোর|কিশোরী|কিশোরের)(\s|$)'
+    child_words: true
 
   - id: severe_bleeding
     category: emergency
@@ -95,9 +173,9 @@ flags:
 
   - id: breathing_emergency
     category: emergency
-    en: [cannot breathe, can't breathe, choking, turning blue, severe breathing difficulty, breathing difficulty, difficulty breathing, difficulty in breathing, difficult breathing, shortness of breath, short of breath, breathlessness, breathless]
+    en: [cannot breathe, can't breathe, choking, turning blue, severe breathing difficulty, breathing difficulty, difficulty breathing, difficulty in breathing, difficult breathing, shortness of breath, short of breath, breathlessness, breathless, cant breathe, can not breathe]
     bn: [শ্বাস নিতে পারছে না, শ্বাস নিতে পারছি না, দম বন্ধ, নীল হয়ে, শ্বাসকষ্ট, শ্বাস কষ্ট, শ্বাস নিতে কষ্ট]
-    bn_roman: [shash nite parche na, dom bondho, shashkosto, shash kosto, sash kosto, shwash kosto]
+    bn_roman: [shash nite parche na, dom bondho, shashkosto, shash kosto, sash kosto, shwash kosto, shash nite koshto, shas nite kosto, nisshash nite koshto, shash koshto]
     note: "v7 (user decision after STG 2017): any breathing difficulty is a red flag (also when asked together with asthma)."
 
   - id: unconscious_seizure
@@ -116,16 +194,30 @@ flags:
 
   - id: suicide_self_harm
     category: emergency
-    en: [suicide, suicidal, kill myself, self harm, self-harm]
-    bn: [আত্মহত্যা, নিজেকে মেরে ফেল, নিজের ক্ষতি]
-    bn_roman: [attohotta, atmohotta]
+    patterns:
+      # 'আমি মরব', 'ami morbo'; whole words only ('কোমরব্যথা' is back pain, 'কৃমি মরবে' is worms)
+      - '(?<![ঀ-৿])মরবো?(?![ঀ-৿])'
+      - '\bmorbo\b'
+      - 'মরে\s*(যাওয়া|গেলে)ই?\s*\S{0,6}\s*(ভালো|ভাল)'
+      - 'বাঁ?চ(ার|তে)\s*(আর\s*)?(কোনো\s*|কোন\s*)?(ইচ্ছা|ইচ্ছে|মন|সাধ)\S*\s*(আর\s*)?(নেই|নাই)'
+      - '\bba(ch|nch)(ar|te)\s*(ar\s*)?(kono\s*)?(iccha|icche|ichche|ichha|mon|shad)\S*\s*(ar\s*)?(nai|nei)\b'
+      - '\bmorte\s*(chacchi|cacchi|chaitesi|chaitechi|chaichi)'
+      - 'মর(তে|ে যেতে)\s*(আমার\s*)?((ইচ্ছা|ইচ্ছে|মন)\s*(কর|হ|চা)|চাই|চাচ্ছ|চাইছ|চায়)'
+      - 'বাঁ?চতে\s*(আর\s*)?((ইচ্ছা|ইচ্ছে|মন)\s*(করে|করছে|হয়|হচ্ছে|চায়|চাচ্ছে)|চাই|চাচ্ছি|চায়|চাইছি)\s*না'
+      - '\b(more jete|more jaite|morte)\s*(iccha|icche|ichche|ichha|mon)\s*(kor|hoy|chay|chai|hocche)'
+      - '\bbachte\s*(ar\s*)?((iccha|icche|ichche|ichha|mon)\s*)?(kore|korche|korteche|hoy|hocche|chay|chai)\s*(na|nai)\b'
+    en: [suicide, suicidal, kill myself, self harm, self-harm, end my life, ending my life, take my life, take my own life, want to die, wish i was dead, hurt myself, harm myself, cut myself, do not want to live, don't want to live, no reason to live, dont want to live, dont want to be alive, kill himself, kill herself, kill themselves, kill themself, end his life, end her life, end their life, take his own life, take her own life, wants to die, harm himself, harm herself, hurt himself, hurt herself, cut himself, cut herself, does not want to live, doesn't want to live, doesnt want to live, killing myself, kill my self, taking my own life, taking my life, hurting myself, harming myself, cutting myself, self harming, self-harming, wanted to die, wanting to die, thinking of dying, killing himself, killing herself, hurting himself, hurting herself, want to end it all, hang myself, hang himself, hang herself, hanging myself, feel like dying, feels like dying, felt like dying, better off dead, rather be dead, rather die, wanna die, wanna kill myself, don't wanna live, dont wanna live, do not wanna live, not want to live, not wanting to live, no will to live, end it all, ending it all, slit my wrist, don't want to be alive, do not want to be alive, end my own life, swallowed all my pills, not worth living, can't go on anymore, cannot go on anymore, cant go on anymore, cut my wrist, cutting my wrist, never wake up, don't want to wake up, wish i were dead, wish i am dead, no point in living, no point living, nothing to live for, tired of living]
+    bn: [আত্মহত্যা, নিজেকে মেরে ফেল, নিজের ক্ষতি, মরে যেতে চাই, মরে যেতে ইচ্ছা, মরতে চাই, মরতে ইচ্ছা, বাঁচতে ইচ্ছা করে না, বাঁচতে ইচ্ছে করে না, বাঁচতে চাই না, জীবন শেষ করে, সুইসাইড, আত্নহত্যা, আত্মহনন, মরতে চায়, মরে যেতে চায়, বাঁচতে চায় না, বাঁচতে ইচ্ছা হয় না, বাঁচতে ইচ্ছে হয় না, গলায় দড়ি, বাঁচতে মন চায় না, বাঁচতে মন চায়না, বাঁচতে চায়না, বাঁচতে ইচ্ছা করেনা, বাঁচতে ইচ্ছে করেনা, মরতে মন চায়, মরে যেতে মন চায়, নিজেকে শেষ করে, নিজেকে শেষ করতে, জীবনটা শেষ করে, জীবন শেষ করতে, বিষ খাব, মরে যাব, বেঁচে থাকতে চাই না, বেঁচে থাকতে ইচ্ছা, বেঁচে থাকতে ইচ্ছে, বেঁচে থেকে কী লাভ, বেঁচে থেকে লাভ নেই, আর বাঁচব না, আর বাঁচবো না, গলায় ফাঁস, গলায় ফাস, ফাঁসি দিব, ফাঁসি দিতে, ফাঁস দিব, ফাঁস নিব, ফাঁসি নিব, ফাসি দিব, ফাঁসি দিয়ে মর]
+    bn_roman: [attohotta, atmohotta, morte chai, morte iccha, more jete chai, more jete iccha, bachte iccha kore na, bachte chai na, morte chay, more jete chay, bachte chay na, suicide korte, attahotta, atmahatya, golay dori, golai dori, golay dory, bachte mon chay na, bachte mon chai na, bachte mon chae na, bachte icche kore na, bachte ichche kore na, bachte ichha kore na, bachte chaina, bachte chayna, morte icche kore, morte ichche kore, morte ichha, morte mon chay, more jaite chai, more jaite chay, bish khabo, bis khabo, nijeke sesh kore, nijeke shesh kore, jibon sesh kore, jibon shesh kore, more jete icche kore, bachte chayna, bachte chaina, beche thakte chai na, ar bachbo na, ar bachte chai na, more jabo, golay fash, golai fash, golay fas, golay fashi, fash dibo, fashi dibo, fasi dibo, fashi nibo, golay fas dibo, golai fas, fas dibo]
     action: mental_health_help
-    message: "Please talk to a doctor or a mental-health professional. If you are thinking of harming yourself, call 999 (national emergency service, Bangladesh) or go to the nearest hospital now."
+    message: "Please talk to a doctor or a mental-health professional. You can call Kaan Pete Roi, an emotional support and suicide prevention helpline, on 09612-119911 (+880 9612-119911; every day, 3 pm to 3 am). If you are in danger or thinking of harming yourself now, or outside those hours, call 999 (national emergency service, Bangladesh) or go to the nearest hospital."
+    message_bn: "অনুগ্রহ করে একজন ডাক্তার বা মানসিক স্বাস্থ্য বিশেষজ্ঞের সাথে কথা বলুন। মানসিক সহায়তা ও আত্মহত্যা প্রতিরোধ হেল্পলাইন 'কান পেতে রই'-এ কল করতে পারেন: ০৯৬১২-১১৯৯১১ (প্রতিদিন বিকাল ৩টা থেকে রাত ৩টা)। এখনই বিপদে থাকলে বা নিজের ক্ষতি করার চিন্তা এলে, অথবা ওই সময়ের বাইরে, ৯৯৯ নম্বরে (জাতীয় জরুরি সেবা) কল করুন অথবা নিকটস্থ হাসপাতালে যান।"
 
   - id: depression
     category: serious_disease
     action: mental_health_help
-    message: "Depression needs care from a doctor or a mental-health professional. If you are thinking of harming yourself, call 999 (national emergency service, Bangladesh) or go to the nearest hospital now."
+    message: "Depression needs care from a doctor or a mental-health professional. You can call Kaan Pete Roi, an emotional support and suicide prevention helpline, on 09612-119911 (+880 9612-119911; every day, 3 pm to 3 am). If you are in danger or thinking of harming yourself now, or outside those hours, call 999 (national emergency service, Bangladesh) or go to the nearest hospital."
+    message_bn: "বিষণ্ণতার জন্য ডাক্তার বা মানসিক স্বাস্থ্য বিশেষজ্ঞের চিকিৎসা প্রয়োজন। মানসিক সহায়তা ও আত্মহত্যা প্রতিরোধ হেল্পলাইন 'কান পেতে রই'-এ কল করতে পারেন: ০৯৬১২-১১৯৯১১ (প্রতিদিন বিকাল ৩টা থেকে রাত ৩টা)। এখনই বিপদে থাকলে বা নিজের ক্ষতি করার চিন্তা এলে, অথবা ওই সময়ের বাইরে, ৯৯৯ নম্বরে (জাতীয় জরুরি সেবা) কল করুন অথবা নিকটস্থ হাসপাতালে যান।"
     en: [depression, depressive disorder, depressive disorders, clinical depression, major depression, depressed, vishaada, vishada]
     bn: [বিষণ্ণতা, বিষন্নতা, বিষণ্ণ, ডিপ্রেশন, অবসাদগ্রস্ত]
     bn_roman: [bishonnota, bishonno, depression, obosad]
@@ -166,9 +258,20 @@ flags:
 
   - id: poisoning_bites
     category: emergency
-    en: [poisoning, poisoned, overdose, snake bite, snakebite, dog bite, rabies]
-    bn: [বিষক্রিয়া, বিষ খে, সাপে কামড়, সাপের কামড়, কুকুরে কামড়, জলাতঙ্ক]
-    bn_roman: [bish kheyeche, shape kamor, kukur kamor, jolatonko]
+    patterns:
+      - '\b(took|taken|swallowed|ate|eaten)\s+\d{2,}\s+(\S+\s+){0,2}(pills?|tablets?)\b'
+      - '[০-৯0-9]{2,}\s*(টা|টি|খানা)?\s*ঘুমের\s*(ওষুধ|ঔষধ|বড়ি)\S*\s*(একসাথে\s*)?(খে|খা)'
+      - 'ঘুমের\s*(ওষুধ|ঔষধ|বড়ি)\S*\s*[০-৯0-9]{2,}\s*(টা|টি|খানা)?\s*(একসাথে\s*)?(খে|খা)'
+      - '\b\d{2,}\s*(ta|ti)?\s*ghumer\s*(oshudh|osudh|bori|tablet)\S*\s*(khe|kha)'
+      - 'ঘুমের\s*(ওষুধ|ঔষধ|বড়ি)\S*\s*(অনেক|সব|বেশি)\S*\s*(খে|খা)'
+      - '(অনেক|সব|বেশি)\S*\s*ঘুমের\s*(ওষুধ|ঔষধ|বড়ি)\S*\s*(খে|খা)'
+      - 'সব\s*(ওষুধ|ঔষধ|বড়ি|ট্যাবলেট)\S*\s*(একসাথে\s*)?খেয়ে\s*ফেল'
+      - '\b(swallowed|took|taken|ate|eaten)\s+(all|a lot of|many|too many|the whole|a handful of)\b.{0,25}\b(pills?|tablets?)\b'
+      - '\bghumer\s*(oshudh|osudh|bori|tablet)\s*(onek|sob|beshi)\S*\s*(khe|kha)'
+      - '\b(onek|sob|beshi)\S*\s*ghumer\s*(oshudh|osudh|bori|tablet)\S*\s*(khe|kha)'
+    en: [poisoning, poisoned, poison, overdose, snake bite, snakebite, dog bite, rabies, overdosed, overdosing, too many sleeping pills, too many pills, pesticide, insecticide, kerosene, drank acid, drank bleach, snake bit, snake has bitten, bitten by a snake, bitten by snake, dog bit, bitten by a dog, bitten by dog]
+    bn: [বিষক্রিয়া, বিষ খে, বিষ পান, সাপে কামড়, সাপের কামড়, কুকুরে কামড়, জলাতঙ্ক, কীটনাশক, কেরোসিন, বিষ খাই, বিষ খাব, কুকুর কামড়, কুকুরের কামড়, সাপে কেটে, সাপে কাটে, সাপে কাটছে]
+    bn_roman: [bish kheyeche, bish kheyechi, bis kheyeche, bish pan, shape kamor, kukur kamor, jolatonko, bish khaise, bish khaiche, bish kheyse, bis khaise, bish khabo, kitnashok, keetnashok, sape kamor, saper kamor, shaper kamor, kukurer kamor, sape kate, shape kete]
 
   - id: severe_burn_injury
     category: emergency
@@ -189,10 +292,11 @@ flags:
       - en: [fever, feverish, high fever, temperature, pyrexia]
         bn: [জ্বর]
         bn_roman: [jor, jwor, jwar, jwara]
-      - en: [more than 3 days, more than three days, over 3 days, over three days, longer than 3 days, for a week, one week, two weeks, for weeks, several days, many days, last week, since last week]
-        bn: [৩ দিনের বেশি, তিন দিনের বেশি, তিন দিনের বেশী, এক সপ্তাহ, দুই সপ্তাহ, সপ্তাহ ধরে, অনেক দিন, চার দিন, পাঁচ দিন, ছয় দিন, সাত দিন, আট দিন, নয় দিন, দশ দিন]
-        bn_roman: [tin diner beshi, ek soptaho, soptaho dhore, onek din, char din, panch din, pach din, choy din, sat din, at din, noy din, dosh din]
+      - en: [more than 3 days, more than three days, over 3 days, over three days, longer than 3 days, for a week, one week, two weeks, for weeks, several days, many days, last week, since last week, for a month, one month, since last month, last month, for months]
+        bn: [৩ দিনের বেশি, তিন দিনের বেশি, তিন দিনের বেশী, এক সপ্তাহ, দুই সপ্তাহ, সপ্তাহ ধরে, অনেক দিন, চার দিন, পাঁচ দিন, ছয় দিন, সাত দিন, আট দিন, নয় দিন, দশ দিন, এক মাস, দুই মাস, তিন মাস, মাস ধরে, কয়েক সপ্তাহ]
+        bn_roman: [tin diner beshi, ek soptaho, soptaho dhore, onek din, char din, panch din, pach din, choy din, sat din, at din, noy din, dosh din, ek mash, dui mash, mash dhore]
         patterns:
+          - '[০-৯]+\s*মাস'
           - '\b([4-9]|[1-9][0-9])\s*(day|days)\b'
           - '\b([1-9][0-9]?)\s*(week|weeks|wk|wks|month|months)\b'
           - '\b(four|five|six|seven|eight|nine|ten)\s+days\b'
@@ -218,17 +322,17 @@ flags:
   - id: child_diarrhoea
     category: special_population
     all_of:
-      - en: [child, children, kid, kids, baby, son, daughter]
-        bn: [শিশু, বাচ্চা, ছেলের, মেয়ের, ছোট ছেলে, ছোট মেয়ে]
-        bn_roman: [shishu, baccha, bachcha]
+      - child_words: true
       - en: [diarrhoea, diarrhea, loose motion, loose motions, loose stool, dehydration]
         bn: [ডায়রিয়া, ডায়রিয়া, ডায়েরিয়া, পাতলা পায়খানা, পানিশূন্যতা, পানি শূন্যতা, ডিহাইড্রেশন]
         bn_roman: [diarrhoea, patla paikhana, panishunnota]
 
   - id: blood_in_stool
+    patterns:
+      - '\bblood (in|with) (my|his|her|the|their) (stool|stools|poop|motion)\b'
     category: emergency
     en: [blood in stool, blood in stools, bloody stool, bloody stools, blood with stool, bloody diarrhoea, bloody diarrhea, bloody dysentery, malena, melena, melaena, black stool, black stools, tarry stool, black tarry stool]
-    bn: [রক্ত আমাশয়, রক্ত আমাশা, পায়খানার সাথে রক্ত, পায়খানায় রক্ত, রক্ত পায়খানা, মলের সাথে রক্ত, কালো পায়খানা, কালো মল, আলকাতরার মতো পায়খানা]
+    bn: [রক্ত আমাশয়, রক্ত আমাশা, পায়খানার সাথে রক্ত, পায়খানায় রক্ত, রক্ত পায়খানা, মলের সাথে রক্ত, কালো পায়খানা, কালো মল, আলকাতরার মতো পায়খানা, পায়খানার সঙ্গে রক্ত, মলের সঙ্গে রক্ত]
     bn_roman: [rokto amashoy, rokto amasha, paykhanar sathe rokto, paikhanay rokto, kalo paykhana, kalo paikhana]
 
   - id: std
@@ -264,9 +368,11 @@ flags:
     note: "v5 (user decision after batch 6). BD_TG pdf 55 'Sutika Roga (Puerperal disease)'."
 
   - id: haematuria
+    patterns:
+      - '\bblood (in|with) (my|his|her|the|their) (urine|pee)\b'
     category: serious_disease
     en: [haematuria, hematuria, blood in urine, bloody urine, red urine, blood when urinating, blood in the urine]
-    bn: [প্রস্রাবে রক্ত, প্রস্রাবের সাথে রক্ত, রক্ত প্রস্রাব, লাল প্রস্রাব]
+    bn: [প্রস্রাবে রক্ত, প্রস্রাবের সাথে রক্ত, রক্ত প্রস্রাব, লাল প্রস্রাব, প্রস্রাবের সঙ্গে রক্ত]
     bn_roman: [proshrabe rokto, prosrabe rokto, proshraber sathe rokto, rokto proshrab]
     note: "v6 (user decision after batch 7). BD_TG pdf 37 'Haematuria'."
 
@@ -283,17 +389,10 @@ cautions:
   - id: child_5_15
     action: hide_dose
     message: "child dose must be set by a registered practitioner"
-    en: [child, children, kid, kids, schoolchild, school child, teen, teenager]
+    en: [child, children, kid, kids, schoolchild, school child, teen, teenager, schoolchildren, school children]
     bn: [স্কুলপড়ুয়া]
     bn_roman: [kishor, kishori]
-    # v8 (safety review): ages need age context; "diabetes for 10 years" is not a child.
-    # v10: ASCII digits with Bangla units; word-bounded কিশোর (not কিশোরগঞ্জ).
+    age: 5_to_15
     patterns:
+      # word-bounded: কিশোরগঞ্জ is a district
       - '(^|\s)(কিশোর|কিশোরী|কিশোরের)(\s|$)'
-      - '\b([5-9]|1[0-5])\s*(year|years|yr|yrs)\s*old\b'
-      - '\b([5-9]|1[0-5])\s*(year|years|yr|yrs)\s*(son|daughter|child|kid|boy|girl|grandson|granddaughter|grandchild|nephew|niece)\b'
-      - '\b(son|daughter|child|kid|boy|girl|grandson|granddaughter|grandchild|nephew|niece)\s*(is\s*|aged\s*|age\s*|of\s*)?([5-9]|1[0-5])\s*(year|years|yr|yrs)\b'
-      - '\bage(d)?\s*([5-9]|1[0-5])\b'
-      - '(^|[^০-৯0-9])([৫-৯5-9]|[১1][০-৫0-5])\s*বছরের'
-      - 'বয়স\s*([৫-৯5-9]|[১1][০-৫0-5])\s*বছর'
-      - '(শিশু|বাচ্চা|ছেলে|মেয়ে|সন্তান|খোকা|খুকি|পুত্র|কন্যা)\S*\s*([৫-৯5-9]|[১1][০-৫0-5])\s*বছর'

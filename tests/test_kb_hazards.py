@@ -184,3 +184,19 @@ def test_castor_oil_limit_not_applied_to_seeds_and_researcher_entries_marked() -
     for h in hz:
         if h.id in ("vishatinduka", "vacha", "malla_sindura", "eranda_seed"):
             assert h.decided_by == "researcher"
+
+
+@pytest.mark.parametrize(
+    ("name", "hid", "kind"),
+    [("Nerium indicum", "nerium_oleander", "toxic"),
+     ("Nerium oleander", "nerium_oleander", "toxic"),
+     ("Karaviradi Taila", "nerium_oleander", "toxic"),
+     ("Karaveera", "nerium_oleander", "toxic"),
+     ("রক্ত করবী", "nerium_oleander", "toxic"),
+     ("Cascabela thevetia", "cascabela_thevetia", "practitioner_only"),
+     ("Thevetia peruviana", "cascabela_thevetia", "practitioner_only"),
+     ("Yellow Oleander", "cascabela_thevetia", "practitioner_only")],
+)
+def test_oleanders_are_hazards(name: str, hid: str, kind: str) -> None:
+    found = {h.id: h.kind for h in find_hazards(name, load_hazards())}
+    assert found.get(hid) == kind

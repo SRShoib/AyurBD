@@ -13,8 +13,8 @@ Formulation records citing each source: AFI 190, AYUSH_STG_2017 792, AYUSH_STG_d
 ## Doses
 
 - Dose entries: 1948 (never merged across sources), suspect: 106, with a care level 2-3: 425
-- Hazard flags: toxic 23, heavy_metal 17, practitioner_only 67, dose_dependent 14
-- Records that received a hazard from another source of the same formulation: 64 (`kb/reports/hazard_propagation.csv`)
+- Hazard flags: toxic 24, heavy_metal 17, practitioner_only 67, dose_dependent 14
+- Records that received a hazard from another source of the same formulation: 65 (`kb/reports/hazard_propagation.csv`)
 
 ## Linking
 

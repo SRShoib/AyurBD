@@ -22,6 +22,7 @@ from kb.safety.dose_display import (
     DoseContext,
     is_external_type,
     route_kind,
+    view_anupana,
     view_dose,
 )
 from kb.schema import SourcedText
@@ -207,3 +208,42 @@ def test_mixed_route_on_external_type_hides_the_dose() -> None:
     assert v.dose is None and MIXED_ROUTE_MESSAGE in v.messages
     assert EXTERNAL_FORM_ROUTE_MESSAGE in " ".join(v.messages)
     assert view_dose(st, dose_ctx(external_type=False)).dose is not None
+
+
+def test_suspect_anupana_is_hidden() -> None:
+    from kb.safety.dose_display import view_anupana
+    from kb.schema import SourcedText
+    from tests.kb_fixtures import dose_ctx
+
+    st = SourcedText(text="honey", source_id="BD_TG", page=1, alignment="ambiguous", suspect=True)
+    assert view_anupana(st, dose_ctx()) is None
+
+
+@pytest.mark.parametrize(
+    ("name", "form"),
+    [("Laksmibilas/Naradya mahalakshmi bilas.", "other"), ("Tab Chanprabha", "other"),
+     ("Tab. Lila bilash", "other"), ("Mohayogaraj/ Singhanad Gugulu", "other"),
+     ("Punarnava mandura", "churna"), ("Tab. Kankayangurika", "other"),
+     ("Subarna basantamalati", "other"), ("Panchamrita/Bijoy parpoti", "other"),
+     ("Bhubaneswar", "vati")],
+)
+def test_compounds_found_by_the_second_safety_review(name: str, form: str) -> None:
+    from kb.safety.dose_display import composition_unknown
+
+    assert composition_unknown(name, has_ingredients=False, form=form)
+
+
+def test_plain_preparations_are_not_taken_for_compounds() -> None:
+    from kb.safety.dose_display import composition_unknown
+
+    for name, form in (("Triphala Churna", "churna"), ("Dasamularishta", "arishta")):
+        assert not composition_unknown(name, has_ingredients=False, form=form)
+
+
+@pytest.mark.parametrize("why", [{"cautions": {"child_5_15"}}, {"composition_unknown": True},
+                                 {"patient_incomplete": True}])
+def test_anupana_is_hidden_where_the_dose_is(why: dict) -> None:
+    st = SourcedText(text="1 tsp honey", source_id="BD_TG", page=24, route="oral",
+                     route_basis="source")
+    assert view_anupana(st, dose_ctx()) is not None
+    assert view_anupana(st, dose_ctx(**why)) is None

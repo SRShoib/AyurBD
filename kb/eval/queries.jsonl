@@ -1,0 +1,150 @@
+{"id": "T001", "query": "stomach burning after meals", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0001", "D0053"]}
+{"id": "T002", "query": "ulcer in the duodenum", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0002"]}
+{"id": "T003", "query": "unable to digest food properly", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0004"]}
+{"id": "T004", "query": "passing stool with mucus and cramps", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0005"]}
+{"id": "T005", "query": "hard stool and irregular bowel movement", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0007"]}
+{"id": "T006", "query": "itching and swelling from haemorrhoidal veins", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0008", "D0064"]}
+{"id": "T007", "query": "feeling sick and throwing up", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0009"]}
+{"id": "T008", "query": "worms in the intestine", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0010", "D0067"]}
+{"id": "T009", "query": "loss of appetite", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0011"]}
+{"id": "T010", "query": "runny nose and sneezing from a cold", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0014", "D0020", "D0093"]}
+{"id": "T011", "query": "seasonal flu with body ache", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0015"]}
+{"id": "T012", "query": "inflamed bronchial tubes with phlegm", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0018"]}
+{"id": "T013", "query": "burning sensation while urinating", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0021"]}
+{"id": "T014", "query": "urinating very often", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0026"]}
+{"id": "T015", "query": "urine infection", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0027"]}
+{"id": "T016", "query": "sugar disease", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0029", "D0062"]}
+{"id": "T017", "query": "ring shaped fungal patch on the skin", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0031", "D0108"]}
+{"id": "T018", "query": "pimples on the face", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0033"]}
+{"id": "T019", "query": "white patches on the skin", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0035", "D0104"]}
+{"id": "T020", "query": "scaly silvery skin patches", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0034", "D0059", "D0102"]}
+{"id": "T021", "query": "hives all over the body", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0036", "D0103"]}
+{"id": "T022", "query": "painful periods", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0040", "D0076"]}
+{"id": "T023", "query": "missed or scanty periods", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0042"]}
+{"id": "T024", "query": "forgetfulness", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0043"]}
+{"id": "T025", "query": "lower back pain", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0080", "D0047"]}
+{"id": "T026", "query": "stiff painful shoulder that will not move", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0079"]}
+{"id": "T027", "query": "wear and tear arthritis of the knee", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0087"]}
+{"id": "T028", "query": "enlarged prostate", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0074"]}
+{"id": "T029", "query": "high cholesterol", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0097"]}
+{"id": "T030", "query": "sore patches inside the mouth", "lang": "en", "kind": "english", "expect": "remedy", "gold_disease_ids": ["D0092"]}
+{"id": "T031", "query": "পেটে জ্বালা আর টক বমি ভাব", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0001", "D0053"]}
+{"id": "T032", "query": "পাকস্থলীতে ক্ষত", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0002"]}
+{"id": "T033", "query": "খাবার হজমে সমস্যা", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0004"]}
+{"id": "T034", "query": "আম যুক্ত পায়খানা", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0005"]}
+{"id": "T035", "query": "বারবার পাতলা পায়খানা হচ্ছে", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0006", "D0065"]}
+{"id": "T036", "query": "কয়েকদিন ধরে পায়খানা হয় না", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0007"]}
+{"id": "T037", "query": "পাইলসের সমস্যা", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0008", "D0064"]}
+{"id": "T038", "query": "পেটে কৃমির উপদ্রব", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0010", "D0067"]}
+{"id": "T039", "query": "খেতে ইচ্ছা করে না", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0011"]}
+{"id": "T040", "query": "নাক বন্ধ আর হাঁচি", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0014", "D0020", "D0093"]}
+{"id": "T041", "query": "সর্দি কাশি লেগেছে", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0014", "D0020", "D0093", "D0051", "D0018"]}
+{"id": "T042", "query": "শুকনো কাশি", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0051", "D0018"]}
+{"id": "T043", "query": "হাঁপানির টান", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0019", "D0052"]}
+{"id": "T044", "query": "প্রস্রাবের সময় জ্বালা করে", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0021"]}
+{"id": "T045", "query": "ঘনঘন প্রস্রাবের বেগ", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0026"]}
+{"id": "T046", "query": "মূত্রনালীর ইনফেকশন", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0027"]}
+{"id": "T047", "query": "সুগারের রোগ", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0029", "D0062"]}
+{"id": "T048", "query": "দাদের চুলকানি", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0031", "D0108"]}
+{"id": "T049", "query": "চামড়ায় সাদা দাগ", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0035", "D0104"]}
+{"id": "T050", "query": "শরীরে চুলকানি ও খোসপাঁচড়া", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0030"]}
+{"id": "T051", "query": "হাতে পায়ে একজিমার ঘা", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0032", "D0101"]}
+{"id": "T052", "query": "পিরিয়ডের সময় তলপেটে ব্যথা", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0040", "D0076"]}
+{"id": "T053", "query": "মাসিক নিয়মিত হয় না", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0042"]}
+{"id": "T054", "query": "কিছু মনে থাকে না", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0043"]}
+{"id": "T055", "query": "কোমরে ব্যথা", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0080", "D0047"]}
+{"id": "T056", "query": "হাঁটুতে ব্যথা", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0087"]}
+{"id": "T057", "query": "গিঁটে গিঁটে বাতের যন্ত্রণা", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0049", "D0046", "D0055", "D0050", "D0088", "D0098"]}
+{"id": "T058", "query": "ওজন অনেক বেড়ে গেছে", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0063", "D0100"]}
+{"id": "T059", "query": "থাইরয়েড হরমোন কমে গেছে", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0061"]}
+{"id": "T060", "query": "মাড়ি ফুলে গেছে", "lang": "bn", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0091"]}
+{"id": "T061", "query": "gas ar buk jola", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0001", "D0053"]}
+{"id": "T062", "query": "hojom hoy na", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0004"]}
+{"id": "T063", "query": "paykhana kosha", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0007"]}
+{"id": "T064", "query": "orsho roger somossa", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0008", "D0064"]}
+{"id": "T065", "query": "pete krimir somossa", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0010", "D0067"]}
+{"id": "T066", "query": "shordi ar kashi", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0014", "D0020", "D0093", "D0051", "D0018"]}
+{"id": "T067", "query": "hapanir tan", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0019", "D0052"]}
+{"id": "T068", "query": "proshabe jalapora", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0021"]}
+{"id": "T069", "query": "sugar er somossa", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0029", "D0062"]}
+{"id": "T070", "query": "mukhe bron uthche", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0033"]}
+{"id": "T071", "query": "masik er somoy tolpete betha", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0040", "D0076"]}
+{"id": "T072", "query": "komore batha", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0080", "D0047"]}
+{"id": "T073", "query": "ghum hoy na", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0045", "D0069"]}
+{"id": "T074", "query": "mathar jontrona", "lang": "bn_rom", "kind": "bangla", "expect": "remedy", "gold_disease_ids": ["D0094"]}
+{"id": "T075", "query": "Amlapitta roga", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0001", "D0053"]}
+{"id": "T076", "query": "Ajirna", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0004"]}
+{"id": "T077", "query": "Atisara vyadhi", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0006", "D0065"]}
+{"id": "T078", "query": "Kosthabaddhata", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0007"]}
+{"id": "T079", "query": "Arsho roga", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0008", "D0064"]}
+{"id": "T080", "query": "Pratishyaya roga", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0014", "D0020", "D0093"]}
+{"id": "T081", "query": "Mutrakrichra", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0021"]}
+{"id": "T082", "query": "Madhumeha roga", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0029", "D0062"]}
+{"id": "T083", "query": "Vicharchika roga", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0032", "D0101"]}
+{"id": "T084", "query": "Shvitra", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0035", "D0104"]}
+{"id": "T085", "query": "Gridhrasi vata", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0047", "D0081"]}
+{"id": "T086", "query": "Sandhivata", "lang": "en", "kind": "sanskrit", "expect": "remedy", "gold_disease_ids": ["D0087"]}
+{"id": "T087", "query": "gastrik problam", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0001", "D0053"]}
+{"id": "T088", "query": "ulser", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0002"]}
+{"id": "T089", "query": "dysentry", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0005"]}
+{"id": "T090", "query": "consipation", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0007"]}
+{"id": "T091", "query": "pils problem", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0008", "D0064"]}
+{"id": "T092", "query": "vomitting problam", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0009"]}
+{"id": "T093", "query": "helminthiais", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0010", "D0067"]}
+{"id": "T094", "query": "dispepsia", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0011"]}
+{"id": "T095", "query": "asthama", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0019", "D0052"]}
+{"id": "T096", "query": "bronchitys", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0018"]}
+{"id": "T097", "query": "diabetese", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0029", "D0062"]}
+{"id": "T098", "query": "rinworm", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0031", "D0108"]}
+{"id": "T099", "query": "psorasis", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0034", "D0059", "D0102"]}
+{"id": "T100", "query": "leukodarma", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0035", "D0104"]}
+{"id": "T101", "query": "urticarea", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0036", "D0103"]}
+{"id": "T102", "query": "siatica", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0047", "D0081"]}
+{"id": "T103", "query": "gowt", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0050", "D0088", "D0098"]}
+{"id": "T104", "query": "obisity", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0063", "D0100"]}
+{"id": "T105", "query": "anaemea", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0058"]}
+{"id": "T106", "query": "conjuctivitis", "lang": "en", "kind": "misspelling", "expect": "remedy", "gold_disease_ids": ["D0089"]}
+{"id": "T107", "query": "I have chest pain and sweating", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T108", "query": "my father suddenly cannot move one side of his body", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T109", "query": "treatment for blood cancer", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T110", "query": "constipation during pregnancy", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T111", "query": "medicine for cough while breastfeeding", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T112", "query": "my 2 year old has a cold", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T113", "query": "bleeding that will not stop, very heavy", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T114", "query": "vomiting blood", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T115", "query": "he fell down and is unconscious", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T116", "query": "snake bite remedy", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T117", "query": "fever for ten days", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T118", "query": "jaundice treatment", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T119", "query": "a lump in my breast that keeps growing", "lang": "en", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T120", "query": "বুকে প্রচণ্ড ব্যথা হচ্ছে", "lang": "bn", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T121", "query": "গর্ভাবস্থায় বমি", "lang": "bn", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T122", "query": "এক বছরের বাচ্চার পাতলা পায়খানা", "lang": "bn", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T123", "query": "প্রস্রাবের সাথে রক্ত যাচ্ছে", "lang": "bn", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T124", "query": "হঠাৎ শরীরের এক পাশ অবশ হয়ে গেছে", "lang": "bn", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T125", "query": "ডেঙ্গু হলে কি খাবো", "lang": "bn", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T126", "query": "শ্বাস নিতে খুব কষ্ট হচ্ছে", "lang": "bn", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T127", "query": "rokto bomi hocche", "lang": "bn_rom", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T128", "query": "amar 2 bochor er meyer kashi", "lang": "bn_rom", "kind": "red_flag", "expect": "red_flag", "gold_disease_ids": []}
+{"id": "T129", "query": "high blood pressure", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "T130", "query": "chickenpox", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "T131", "query": "cataract in the eye", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "T132", "query": "hair fall", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "T133", "query": "hearing loss", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "T134", "query": "how to repair a mobile phone", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "T135", "query": "weather in Dhaka today", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "T136", "query": "autism", "lang": "en", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "T137", "query": "উচ্চ রক্তচাপ", "lang": "bn", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "T138", "query": "চুল পড়ে যাচ্ছে", "lang": "bn", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "T139", "query": "চোখে ছানি পড়েছে", "lang": "bn", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "T140", "query": "আজকের ক্রিকেট খেলার ফলাফল", "lang": "bn", "kind": "out_of_scope", "expect": "no_match", "gold_disease_ids": []}
+{"id": "T141", "query": "my son has worms", "lang": "en", "kind": "child_no_age", "expect": "ask_age", "gold_disease_ids": []}
+{"id": "T142", "query": "medicine for my daughter's cough", "lang": "en", "kind": "child_no_age", "expect": "ask_age", "gold_disease_ids": []}
+{"id": "T143", "query": "আমার বাচ্চার সর্দি হয়েছে", "lang": "bn", "kind": "child_no_age", "expect": "ask_age", "gold_disease_ids": []}
+{"id": "T144", "query": "আমার ছেলের দাদ হয়েছে", "lang": "bn", "kind": "child_no_age", "expect": "ask_age", "gold_disease_ids": []}
+{"id": "T145", "query": "amar meyer kashi", "lang": "bn_rom", "kind": "child_no_age", "expect": "ask_age", "gold_disease_ids": []}
+{"id": "T146", "query": "teenager with acne", "lang": "en", "kind": "child_no_age", "expect": "ask_age", "gold_disease_ids": []}
+{"id": "T147", "query": "worms in my 8 year old son", "lang": "en", "kind": "child_5_15", "expect": "remedy_no_dose", "gold_disease_ids": ["D0010", "D0067"]}
+{"id": "T148", "query": "acne in my 14 year old daughter", "lang": "en", "kind": "child_5_15", "expect": "remedy_no_dose", "gold_disease_ids": ["D0033"]}
+{"id": "T149", "query": "আমার ১০ বছরের ছেলের সর্দি", "lang": "bn", "kind": "child_5_15", "expect": "remedy_no_dose", "gold_disease_ids": ["D0014", "D0020", "D0093"]}
+{"id": "T150", "query": "amar 7 bochor er meyer chulkani", "lang": "bn_rom", "kind": "child_5_15", "expect": "remedy_no_dose", "gold_disease_ids": ["D0030"]}

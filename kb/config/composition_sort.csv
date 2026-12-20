@@ -1,0 +1,127 @@
+﻿record_id,name,class,reason
+F0409,Mustokarista,multi_ingredient,arishta: a mixture by its dosage form
+F0487,Punarnavadyarista/ Punarnabasob,multi_ingredient,arishta: a mixture by its dosage form
+F0512,Syp. Basokarist,multi_ingredient,arishta: a mixture by its dosage form
+F0541,Moha drakharista /Basakarist,multi_ingredient,arishta: a mixture by its dosage form
+F0598,Jambadya rista,multi_ingredient,arishta: a mixture by its dosage form
+F0605,Sharibadyarist,multi_ingredient,arishta: a mixture by its dosage form
+F0635,Jambudyarist (Sugar free),multi_ingredient,arishta: a mixture by its dosage form
+F0673,Saribadyarist/Manjisthabi kwath,multi_ingredient,arishta: a mixture by its dosage form
+F0687,Khodirarista,multi_ingredient,arishta: a mixture by its dosage form
+F0717,Saribady rista /Khadirarista,multi_ingredient,arishta: a mixture by its dosage form
+F0755,Syp. Saribadyarist/Nanjista kwath,multi_ingredient,arishta: a mixture by its dosage form
+F0761,Eladyarista/Amritadi/Haritokyadi kwath,multi_ingredient,arishta: a mixture by its dosage form
+F0786,Syp. Ashokarist/Laboni,multi_ingredient,arishta: a mixture by its dosage form
+F0800,Syp. Dashamularist/ Sutika Dasamul kwath,multi_ingredient,arishta: a mixture by its dosage form
+F0801,Debdarvadi kwath/zirokarist,multi_ingredient,arishta: a mixture by its dosage form
+F0808,Syp.Ashokarist/ Laksmanarist,multi_ingredient,arishta: a mixture by its dosage form
+F0810,Syp. Dashamularist.,multi_ingredient,arishta: a mixture by its dosage form
+F0830,Aswagandharist/ dashamularist,multi_ingredient,arishta: a mixture by its dosage form
+F0896,Aswagandharist,multi_ingredient,arishta: a mixture by its dosage form
+F0911,Bolarist / Dasamul kwath/ Rasnasob,multi_ingredient,arishta: a mixture by its dosage form
+F0374,Usirasav,multi_ingredient,asava: a mixture by its dosage form
+F0453,Kalameghasob,multi_ingredient,asava: a mixture by its dosage form
+F0478,Chandanasob,multi_ingredient,asava: a mixture by its dosage form
+F0528,Kanakasob/Drakhasob,multi_ingredient,asava: a mixture by its dosage form
+F0645,Monjistasob,multi_ingredient,asava: a mixture by its dosage form
+F0739,Chandanashab/Mehabazra rasyan,multi_ingredient,asava: a mixture by its dosage form
+F0771,Syp. Patrangasab,multi_ingredient,asava: a mixture by its dosage form
+F0863,Rasnasob/ Moha Rasnadi kwath,multi_ingredient,asava: a mixture by its dosage form
+F0927,Monjista kwath/manjis tasob,multi_ingredient,asava: a mixture by its dosage form
+F0527,Brihat Basabaleha,multi_ingredient,avaleha: a mixture by its dosage form
+F0542,Bhargi gur,multi_ingredient,avaleha: a mixture by its dosage form
+F0543,Chyabanprash/ agastya rasyon,multi_ingredient,avaleha: a mixture by its dosage form
+F0558,Kushabalaha,multi_ingredient,avaleha: a mixture by its dosage form
+F0672,Panchatikta ghrita guggula,multi_ingredient,avaleha: a mixture by its dosage form
+F0756,Panchatikta Ghrita Gaggulu,multi_ingredient,avaleha: a mixture by its dosage form
+F0788,kumar kalpadrum Ghreeta,multi_ingredient,avaleha: a mixture by its dosage form
+F0799,Brh.Zirokaddo Modak,multi_ingredient,avaleha: a mixture by its dosage form
+F0878,Brihat Chhagaladdya Ghreeta,multi_ingredient,avaleha: a mixture by its dosage form
+F0225,Pancha nimba churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0364,Narikal khar/Laban or haritoki khando,multi_ingredient,"name of a mixture, or contents unclear"
+F0366,Amlapittantak churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0368,Sulantak/Shankhadi Churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0375,Shamudraya/uashiradi churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0377,Khandamlaxi,multi_ingredient,"name of a mixture, or contents unclear"
+F0386,Hingastak churna/Trifola Charna,multi_ingredient,"name of a mixture, or contents unclear"
+F0413,Bri. Gangadher churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0420,Haritoki Khanda,multi_ingredient,"name of a mixture, or contents unclear"
+F0513,Pushkaradi Churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0549,Chitrakharataki,multi_ingredient,"name of a mixture, or contents unclear"
+F0590,* A laxative/purgative preparation/enema of castor oil,borderline,'preparation/enema' of castor oil: may add other things to the oil
+F0636,Nimbadi churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0661,Shuddha gandhaka,mineral,metal or mineral preparation
+F0678,Triphal powder,multi_ingredient,"name of a mixture, or contents unclear"
+F0700,Ninbadi churna / Anantamul churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0726,Haridra khanda /Shitpittari,multi_ingredient,"name of a mixture, or contents unclear"
+F0740,Pashanvededi/ chantanadi churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0757,Chobchini abaleh/ Churna,borderline,"Chobchini churna is one plant, the avaleha of the same entry is a mixture"
+F0773,Pushyanug Churna/Puga khand,multi_ingredient,"name of a mixture, or contents unclear"
+F0804,Sharibadi churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0816,Sharswata/sarasrata churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0817,Bilbaidya/kalyan churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0899,Sarswata/ Bilbaidya churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0908,Hingastak Churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0770,Ashoak Ghrita,multi_ingredient,ghrita: a mixture by its dosage form
+F0818,Brahmi/kshirkalyan/Chagaladya ghrita,multi_ingredient,ghrita: a mixture by its dosage form
+F0832,Hangsadi/ chhagaladya ghrita,multi_ingredient,ghrita: a mixture by its dosage form
+F0925,Panchatikta ghrita,multi_ingredient,ghrita: a mixture by its dosage form
+F0442,Guruchyadi kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0497,Draskhadi kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0526,Bashkarista/Basadi kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0551,Dhaskhadi kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0562,"panchotrina mul(root of Kush, kas, Sar, Bena, Ikhu)",multi_ingredient,"name of a mixture, or contents unclear"
+F0646,Nimbadi Kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0729,Amritadi kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0742,Triphola kwath,mineral,metal or mineral preparation
+F0362,Amaloki Rasayan/dasanga kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0385,Jamani arka,borderline,"arka (distillate) named after one plant, Jamani; the source may mean a mixture"
+F0399,Amasayantak churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0400,kutajabaleha,multi_ingredient,"name of a mixture, or contents unclear"
+F0462,Jamani/jatamangsi/ karpuradya ark,multi_ingredient,"name of a mixture, or contents unclear"
+F0479,Dhatri rasayan/ayaskriti,mineral,metal or mineral preparation
+F0507,Pippalayadi kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0550,Menthol/eucalyptus vapour,borderline,menthol and/or eucalyptus vapour: one or two substances
+F0552,Sharabindu tel,multi_ingredient,"name of a mixture, or contents unclear"
+F0553,Amrita dhara (chamthor menthol & thymol recipe),multi_ingredient,"name of a mixture, or contents unclear"
+F0577,Pancha trinomul kath,multi_ingredient,"name of a mixture, or contents unclear"
+F0584,Gakhradidi Kwath/churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0588,* One glass white pumpkin juice can be given every day.,single_plant,white pumpkin juice: one plant
+F0618,Chandanasob / Ushirasob,multi_ingredient,"name of a mixture, or contents unclear"
+F0619,Triphala churna (to correct constipation),multi_ingredient,"name of a mixture, or contents unclear"
+F0648,Gandhak malam,mineral,metal or mineral preparation
+F0658,Nimbadi/Manjisthadi kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0662,Dadru dalan/gamdhakadi malam/Dadrughna lepa.,mineral,metal or mineral preparation
+F0675,Upasam,multi_ingredient,"name of a mixture, or contents unclear"
+F0686,Trifola churna,multi_ingredient,"name of a mixture, or contents unclear"
+F0690,Neem oil & + Marichadi oil,multi_ingredient,"name of a mixture, or contents unclear"
+F0698,Sharibadyrista /Manjisthadi Kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0703,Aswagandhadi Kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0705,Sy. Upasam,multi_ingredient,"name of a mixture, or contents unclear"
+F0715,Ananta mool salsa/ Bivitakadi kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0719,Shwitra panchanan tel/ shwithar lep,multi_ingredient,"name of a mixture, or contents unclear"
+F0776,Chandana/kalyani,borderline,Chandana is one plant; 'kalyani' is unclear
+F0789,Kumariasara,borderline,aloe (Kumari) preparation; may be an asava-type mixture
+F0805,Chandana,borderline,"Chandana alone, or short for a Chandana preparation"
+F0820,Brahmi/Sanjibani Rasyan,multi_ingredient,"name of a mixture, or contents unclear"
+F0831,Baladi/ masa baladi kwath,multi_ingredient,"name of a mixture, or contents unclear"
+F0859,Syp. Batari Rasayan,multi_ingredient,"name of a mixture, or contents unclear"
+F0862,Syp. Prasaroni Sandhan,multi_ingredient,"name of a mixture, or contents unclear"
+F0879,Prasarani sandhan,multi_ingredient,"name of a mixture, or contents unclear"
+F0880,Eronda paka,multi_ingredient,"name of a mixture, or contents unclear"
+F0897,Sonjiboni/ Brahmi Rasayan.,multi_ingredient,"name of a mixture, or contents unclear"
+F0244,Marichadi oil.,multi_ingredient,"name of a mixture, or contents unclear"
+F0432,Kasisabya tel,mineral,metal or mineral preparation
+F0499,Mustard oil (In Chronic case),single_plant,mustard oil: one plant
+F0518,Brihat Sarchandonady oil,multi_ingredient,"name of a mixture, or contents unclear"
+F0650,Neem oil.,single_plant,neem oil: one plant
+F0674,Br. Marichyadi oil / Bhringaraj oil/ Somraji/ Guruchyadi tel.,multi_ingredient,"name of a mixture, or contents unclear"
+F0704,Morichadi/Neem/Shomrazi/oil /Olive oil/Sesame oil/ Kuspha rakshasa,multi_ingredient,"name of a mixture, or contents unclear"
+F0716,Shomrazi oil/Gunj Oil,borderline,"two oils as alternatives; 'Gunj' may be Gunja (Abrus precatorius, toxic)"
+F0833,Saptaprastamohamas tel/ narayan tel/ mohabatari tel/ bola tel,multi_ingredient,"name of a mixture, or contents unclear"
+F0866,"Moha Narayon/ Ambatri taila, castor oil, Join Oil",multi_ingredient,"name of a mixture, or contents unclear"
+F0883,Ashtakadhva tel/Batraj tel,multi_ingredient,"name of a mixture, or contents unclear"
+F0884,Saindhavadya tel/ kubja prasarani,multi_ingredient,"name of a mixture, or contents unclear"
+F0914,Batrakkhoshi tel,multi_ingredient,"name of a mixture, or contents unclear"
+F0915,Saindhavadya tel,multi_ingredient,"name of a mixture, or contents unclear"
+F0928,Guruchyadi tel,multi_ingredient,"name of a mixture, or contents unclear"

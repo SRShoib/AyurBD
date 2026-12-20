@@ -1,0 +1,42 @@
+# Which KB disease records are the same condition in different sources. The KB keeps one
+# record per source wording; retrieval needs the whole group to show Bangladeshi and Indian
+# remedies together. This changes no KB record. Drafted by Claude (2026-12-19) for the
+# researcher to check; `proposals` are NOT applied until moved into `groups`.
+# Rule used for `groups`: the sources print the same English condition name (or a plain
+# English wording of it). All members of a group must share the same red-flag status.
+version: 1
+reviewed: false
+
+groups:
+  - [D0006, D0065]          # Diarrhoea / Diarrohea (Atisara)
+  - [D0008, D0064]          # Piles / Hemorrhoids
+  - [D0010, D0067]          # Helminthiasis / Intestinal Worm Infestation
+  - [D0019, D0052]          # Bronchial asthma
+  - [D0020, D0093]          # Rhinitis
+  - [D0023, D0072]          # Stone in kidney or bladder / Urinary Calculus
+  - [D0029, D0062]          # Diabetes mellitus
+  - [D0032, D0101]          # Eczema/Dermatitis / Dermatitis
+  - [D0034, D0059, D0102]   # Psoriasis
+  - [D0035, D0104]          # Vitiligo
+  - [D0036, D0103]          # Urticaria
+  - [D0040, D0076]          # Dysmenorrhoea
+  - [D0044, D0083]          # Paralysis / Pakshaghata (both red-flagged)
+  - [D0045, D0069]          # Insomnia
+  - [D0046, D0055]          # Rheumatoid Arthritis
+  - [D0050, D0088, D0098]   # Gout
+  - [D0063, D0100]          # Obesity
+
+# Words too broad to stand for one disease: an exact match asks "did you mean" instead of
+# showing remedies ('chulkani' is any itching, 'thyroid' may be the over-active kind).
+ask_terms: [চুলকানি, chulkani, চর্মরোগ, থাইরয়েড, thyroid]
+
+proposals:
+  - ids: [D0001, D0053]
+    note: "Hyper acidity (BD_TG) and Amlapitta (STG 2017): common correspondence, not printed."
+  - ids: [D0031, D0108]
+    note: "Ringworm and Dermatophytosis: medical synonym, not printed by either source."
+  - ids: [D0047, D0081]
+    note: "BD_TG 'Sciatica/ Lumbago' is one heading for two conditions; grouping it with STG
+      Sciatica would show sciatica remedies to a lower-back-pain query."
+  - ids: [D0047, D0080]
+    note: "Same heading with STG Lumbago (Katigraha), the other way round."

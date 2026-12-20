@@ -33,6 +33,15 @@ def kosha_ev(i, quote):
             "section": kosha[i]["name"], "quote": quote}
 
 
+def mpbd_ref(sci):
+    """Where MPBD lists a plant (not evidence: MPBD is not an allowed source)."""
+    for line in open("data/processed/kb/staging/MPBD.jsonl", encoding="utf-8"):
+        r = json.loads(line)["record"]
+        if r["scientific_name"] == sci:
+            return r["sources"][0]["raw_text_ref"]
+    raise KeyError(sci)
+
+
 def names(v, sci, drop=()):
     r = apb[(v, sci)]["record"]
     out = [sci] + r["names_bangla"] + r["names_sanskrit"] + r["names_english"]
@@ -180,8 +189,46 @@ toxic.append(
              "Spellings linked by the user: Dhutura (Datura alba) pdf 32/45, Dhatura (Datura indica) pdf 54, "
              "Dhatura (Datura stramoniun) pdf 59, Dhattura (KOSHA #46, #153)."})
 
+# Aristolochia: added 2026-12-19 after the Phase 4 safety review (the app recommended it for gout
+# with a dose); awaiting the researcher's review.
+toxic.append(
+    {"id": "aristolochia_indica", "scientific_name": "Aristolochia indica", "part": "crude drug",
+     "aliases": names("APB_BD_V5", "Aristolochia indica",
+                      drop=("Snake root", "Nakuli", "Sunanda")) + ["Aswarmul", "Ishwarmul", "Isharmul"],
+     "evidence": [apb_ev("APB_BD_V5", "Aristolochia indica", "Adverse Effects",
+                         "In high doses, aristolochic acid causes severe necrosis of renal tubules")],
+     "note": "'Aswarmul' is the spelling BD_TG prints beside '(Aristolochia indica)'. 'Snake root' is "
+             "not used (also a name of Sarpagandha)."})
+
+# Oleanders: added 2026-12-20 on the researcher's instruction. APB_BD prints adverse effects and a
+# precaution for Nerium, so it is source-backed; no allowed source mentions Cascabela (only MPBD
+# lists it), so it is practitioner_only below. Awaiting the researcher's review.
+toxic.append(
+    {"id": "nerium_oleander", "scientific_name": "Nerium indicum", "part": "root (and plant)",
+     "aliases": names("APB_BD_V4", "Nerium indicum")
+     + ["Nerium", "Nerium oleander", "Oleander", "Karavira", "Karaveera", "Karabi", "Karobi",
+        "করবি"],
+     "evidence": [
+         apb_ev("APB_BD_V4", "Nerium indicum", "Adverse Effects",
+                "The cardiac glycosides of this plant may affecting the sinus or AV nodes"),
+         apb_ev("APB_BD_V4", "Nerium indicum", "Precautions",
+                "Do not use in a high dose or for longer periods of time.")],
+     "note": "'Nerium oleander' (the MPBD name) and the spellings Karaveera, Karabi, Karobi and "
+             "করবি linked by researcher decision (2026-12-20), not by a source statement. APB "
+             "lists Manikya Ras, Brihat Marichadi Taila and Brihat Kasisadya Taila as containing "
+             "it; they are flagged only through an ingredient list, not by name."})
+
 # Researcher decisions (NOT source statements): hide the dose, practitioner only, not labelled toxic.
 practitioner_only = [
+    {"id": "cascabela_thevetia",
+     "aliases": ["Cascabela", "Cascabela thevetia", "Thevetia", "Thevetia peruviana",
+                 "Thevetia neriifolia", "Yellow Oleander", "Halde Korobi"],
+     "decided_by": "researcher", "decision_ref": "user 2026-12-20",
+     "reason": "Researcher instruction to add the oleanders; no allowed source (APB_BD, KOSHA, "
+               "BD_TG) mentions this plant, so it is not labelled toxic.",
+     "where_found": [{"source_id": "MPBD", "page": None,
+                      "raw_text_ref": mpbd_ref("Cascabela thevetia"),
+                      "quote": "Cascabela thevetia"}]},
     {"id": "bach", "aliases": ["Bach", "Bacha", "Acorus calamus", "Acours calamus"],
      "decided_by": "researcher", "decision_ref": USER,
      "reason": "Same BD_TG purification note as Dhutura; no poison statement.",
@@ -220,7 +267,8 @@ practitioner_only = [
      "where_found": [{"source_id": "BD_TG", "page": 39, "raw_text_ref": "BD_TG/p0038",
                       "section": "Bed Wetting, compound drug 5", "quote": "Swarna sindur"}]},
     {"id": "sarpagandha",
-     "aliases": ["Sarpagandha", "sapeagandha", "Rauwolfia serpentina"],
+     "aliases": ["Sarpagandha", "sapeagandha", "Rauwolfia serpentina",
+                 "Rauvolfia serpentina"],
      "decided_by": "researcher", "decision_ref": USER6,
      "reason": "BD_TG pdf 60: 'Large dose of sapeagandha causes deep sleep, paralysis of respiratory "
                "organ & even death'.",
@@ -306,7 +354,7 @@ not_applied = [
      "found": "Stored as a contraindication with note_scope 'block' on the Syphilis compound rows."},
 ]
 unsure = []
-doc = {"version": 3, "reviewed": False,
+doc = {"version": 5, "reviewed": False,
        "rules": "toxic and heavy_metal: ONLY statements in APB_BD, KOSHA and BD_TG text, each quoted "
                 "verbatim with source_id and page (KOSHA: raw_text_ref KOSHA#<entry>); spelling "
                 "variants may be linked by user decision (noted per entry). practitioner_only and "
