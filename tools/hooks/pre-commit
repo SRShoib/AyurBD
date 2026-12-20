@@ -1,0 +1,14 @@
+#!/bin/sh
+# Blocks a commit that would put copied source text into git: forbidden paths, files over 5 MB,
+# and runs of 25+ words from the source documents. Install once per clone:
+#     git config core.hooksPath tools/hooks
+root=$(git rev-parse --show-toplevel) || exit 1
+cd "$root" || exit 1
+if [ -x .venv/Scripts/python.exe ]; then
+    py=.venv/Scripts/python.exe
+elif [ -x .venv/bin/python ]; then
+    py=.venv/bin/python
+else
+    py=python
+fi
+exec "$py" -m tools.hooks.copied_text staged

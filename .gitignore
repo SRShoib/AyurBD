@@ -33,9 +33,17 @@ artifacts/chroma/
 *.pkl
 *.joblib
 
-# Samples of MPBD records reproduce MPBD text. An already tracked file stays tracked
-# until it is removed with `git rm --cached`.
-kb/reports/MPBD_*.jsonl
+# Copied source text never goes into git (see CLAUDE.md). Everything that repeats source
+# rows or page text is written under data/processed/; these are the old locations.
+kb/reports/*_sample*
+kb/reports/*_parse.json
+kb/reports/ayush_stg_review_lists.md
+kb/reports/bd_tg_note_changes.json
+docs/bd_tg_references.md
+**/transcribed/
+**/transcripts/
+reports/phase1_samples/
+*.pdf
 
 # Python
 __pycache__/

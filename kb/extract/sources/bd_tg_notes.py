@@ -116,7 +116,8 @@ def main() -> None:
         if ch:
             f.write_text(t.model_dump_json(indent=1), encoding="utf-8")
             changes += ch
-    out = cfg.reports_dir / "bd_tg_note_changes.json"
+    out = cfg.private_dir / "bd_tg_note_changes.json"  # source rows: ignored folder
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(changes, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(changes)} contraindication cells changed -> {out}", file=sys.stderr)
 

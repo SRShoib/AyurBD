@@ -35,6 +35,11 @@ class KBConfig:
     classes: Path
     sources: dict[str, SourceSpec] = field(default_factory=dict)
 
+    @property
+    def private_dir(self) -> Path:
+        """Ignored folder for files that repeat source rows or page text."""
+        return self.processed_dir / "reports"
+
     def source(self, source_id: str) -> SourceSpec:
         """Return the spec for `source_id`; raise KeyError if it is not configured."""
         return self.sources[source_id]

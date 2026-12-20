@@ -983,7 +983,7 @@ def main() -> None:
     out = cfg.processed_dir / "staging" / f"{args.source}.jsonl"
     write_staged(out, staged)
     registry.save()
-    write_report(res, cfg.reports_dir / f"{args.source.lower()}_parse.json")
+    write_report(res, cfg.private_dir / f"{args.source.lower()}_parse.json")  # source text
     print(f"{out}: {json.dumps(stats)}")
 
 

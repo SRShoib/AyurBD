@@ -13,7 +13,8 @@ AYUSH STGs: the unit is one parsed medicine-table row (`kb.extract.sources.ayush
 verifier compares it with the page text (`p<NNNN>.txt`) and half-page renders of the PDF page.
 
 Outputs:
-- kb/reports/<NAME>_sample.jsonl            one sampled item per line (fields + image paths)
+- data/processed/kb/reports/<NAME>_sample.jsonl   one sampled item per line (fields + image
+                                            paths). Ignored folder: it holds source text.
 - data/processed/kb/verify/<SOURCE>/*.png    page crops for the sampled pages
 
 Usage:
@@ -212,8 +213,8 @@ def sample_stg(cfg: KBConfig, source: str, fraction: float = 0.15,
 
 
 def write_sample(cfg: KBConfig, name: str, items: list[dict[str, Any]]) -> Path:
-    """Write the sample JSONL to kb/reports/<name>_sample.jsonl."""
-    path = cfg.reports_dir / f"{name}_sample.jsonl"
+    """Write the sample JSONL to the ignored folder: it repeats source rows and page text."""
+    path = cfg.private_dir / f"{name}_sample.jsonl"
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w", encoding="utf-8", newline="\n") as f:
         for it in items:
