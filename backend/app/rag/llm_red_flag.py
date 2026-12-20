@@ -22,7 +22,7 @@ from backend.app.rag.prompt import cached_structured
 from kb.safety.red_flags import DEFAULT_PATH
 
 log = logging.getLogger(__name__)
-PROMPT_VERSION = "red-flag-v2"
+PROMPT_VERSION = "red-flag-v4"
 #: handled by asking for the child's age, not by sending to a doctor
 NOT_FOR_MODEL = frozenset({"child_age_unknown"})
 #: flags the file describes by age rather than by words
