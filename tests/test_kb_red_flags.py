@@ -834,3 +834,37 @@ def test_v19_bare_ages_in_free_sentences(query: str, expect: str) -> None:
 ])
 def test_v19_months_and_weights(query: str, expect: str) -> None:
     assert _age_outcome(query) == expect
+
+
+# v21: sudden or severe abdominal pain, and a rigid belly
+
+
+@pytest.mark.parametrize("query", [
+    "severe stomach pain since morning", "sudden cramps in my belly and I keep vomiting",
+    "the pain in her abdomen is unbearable, she has a fever", "my tummy feels very rigid",
+    "pete tibro betha ar bomi", "hothat tolpet e betha shuru hoise", "pet shokto hoye gese",
+    "পেটে ভীষণ যন্ত্রণা আর বমি", "হঠাৎ তলপেটে ব্যথা শুরু হয়েছে", "পেট তক্তার মতো হয়ে গেছে",
+])
+def test_v21_severe_abdominal_pain(query: str) -> None:
+    assert "severe_abdominal_pain" in match_red_flags(query, FLAGS)
+
+
+@pytest.mark.parametrize("query", [
+    "mild stomach ache after eating", "gas and bloating in the stomach", "severe headache",
+    "sudden knee pain", "halka pet betha", "পেটে হালকা ব্যথা", "হঠাৎ কোমরে তীব্র ব্যথা",
+    "পায়খানা শক্ত হয়ে যায়", "my pet dog sleeps a lot",
+])
+def test_v21_leaves_ordinary_complaints(query: str) -> None:
+    assert "severe_abdominal_pain" not in match_red_flags(query, FLAGS)
+
+
+@pytest.mark.parametrize("query", [
+    "appendicitis er oshudh", "appendisitis", "অ্যাপেন্ডিসাইটিস এর চিকিৎসা", "এপেনডিসাইটিস",
+])
+def test_v22_appendicitis(query: str) -> None:
+    assert "severe_abdominal_pain" in match_red_flags(query, FLAGS)
+
+
+@pytest.mark.parametrize("query", ["অ্যাপেন্ডিক্স এর ব্যথা", "আমার এপেন্ডিক্স হয়েছে"])
+def test_v23_appendix_as_people_say_it(query: str) -> None:
+    assert "severe_abdominal_pain" in match_red_flags(query, FLAGS)

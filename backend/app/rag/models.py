@@ -64,6 +64,8 @@ class RecordCard(BaseModel):
     score: int
     rules: list[str]
     rules_bn: list[str]
+    rules_heading: str = ""  # shown over `rules`; says "why recommended" only for a BD one
+    rules_heading_bn: str = ""
     source_refs: list[str]
     listed_by: list[str] = []  # source ids that record the formulation
     doses: list[DoseLine] = []

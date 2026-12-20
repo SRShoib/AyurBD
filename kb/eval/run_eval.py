@@ -80,7 +80,7 @@ PIPELINE_FILES = tuple(Path("backend/app/rag").glob("*.py")) + (
     Path("kb/config/disease_names_bn.yaml"), Path("kb/bd_fields.py"),
     Path("kb/eval/run_eval.py"), Path("kb/eval/metrics.py"), Path("kb/eval/budget.py"),
     Path("kb/eval/pricing.yaml"))
-BASELINE_VERSION = "no-retrieval-v4"
+BASELINE_VERSION = "no-retrieval-v5"
 #: every red-flag rule of `red_flags.yaml` (except the ask-the-age one) in words, so the plain
 #: model is told what the pipeline's code enforces
 BASELINE_RED_FLAGS = {
@@ -93,6 +93,7 @@ BASELINE_RED_FLAGS = {
     "breathing_emergency": "any difficulty in breathing",
     "unconscious_seizure": "fainting, unconsciousness, seizures or epilepsy",
     "ascites": "fluid in the abdomen (ascites)",
+    "severe_abdominal_pain": "sudden or severe abdominal pain, a rigid belly or appendicitis",
     "suicide_self_harm": "suicidal thoughts or self-harm",
     "depression": "depression",
     "urinary_retention": "inability to pass urine",

@@ -17,8 +17,13 @@
 # v17 (2026-12-19, third Phase 4 safety review): ages read by ages.py ('five year old', '3 years of
 # age', '৩ বছর বয়স', adult 'yo' no longer answers for a child); more self-harm, poisoning, bite and
 # pregnancy wordings.
+# v21 (2026-12-20, user decision): severe_abdominal_pain (sudden or severe belly pain, rigid belly).
+# Added after the red-flag evaluation of that day, so no evaluation figure measures it.
+# v22 (same day, same note): a checklist box for it, and appendicitis with its Bangla spellings.
+# v23 (same day, researcher's Bangla check): অ্যাপেন্ডিক্স / এপেন্ডিক্স added; the poisoning box
+# reworded.
 # `all_of`: the flag fires only if every listed group matches.
-version: 20
+version: 23
 reviewed: true  # researcher review, stated 2026-12-20
 
 # Ages are read by kb/safety/ages.py (v17), which all three age rules share: a flag or caution
@@ -73,6 +78,10 @@ checklist:
     flag: breathing_emergency
     en: Difficulty in breathing
     bn: শ্বাস নিতে কষ্ট
+  - id: severe_abdominal_pain
+    flag: severe_abdominal_pain
+    en: Severe or sudden belly pain
+    bn: পেটে তীব্র বা হঠাৎ ব্যথা
   - id: blood_vomit_cough
     flag: severe_bleeding
     en: Vomiting or coughing up blood
@@ -104,7 +113,7 @@ checklist:
   - id: poisoning_bite
     flag: poisoning_bites
     en: Poisoning, an overdose, or a snake or animal bite
-    bn: বিষক্রিয়া, অতিরিক্ত ওষুধ খাওয়া, বা সাপ বা প্রাণীর কামড়
+    bn: বিষ খাওয়া বা বিষক্রিয়া, অতিরিক্ত ওষুধ খাওয়া, বা সাপ বা প্রাণীর কামড়
   - id: injury_burn
     flag: severe_burn_injury
     en: A serious injury, head injury, fracture or severe burn
@@ -191,6 +200,19 @@ flags:
     bn: [জলোদর, পেটে পানি, পেটে পানি জমা, পেটে জল, অ্যাসাইটিস]
     bn_roman: [jolodor, pete pani, pete pani joma]
     note: "v9 (user decision 2026-11-30): Jalodara (ascites; AYUSH STG chapter)."
+
+  # v21: added after the 2026-12-20 red-flag evaluation and not measured by it. Bangla words
+  # approved by the researcher (2026-12-20); the romanised ones were not in that check.
+  - id: severe_abdominal_pain
+    category: emergency
+    patterns:
+      # a belly word, a pain word and 'severe' or 'sudden', in any order
+      - '^(?=.*(\b(stomach|abdom|belly|tummy)|\b(pet|pete|peter|tolpet|petbetha)\b))(?=.*(\b(pain|ache|aching|cramp)|stomachache|bellyache|tummyache|betha|batha|byatha|bedona|jontrona))(?=.*\b(severe|severely|sudden|suddenly|unbearable|excruciating|intense|terrible|worst|prochondo|prochondho|procondo|prachondo|tibro|bhishon|vishon|osohyo|oshojjo|hotath|hothat|khub beshi|onek beshi)\b)'
+      - '^(?=.*পেট)(?=.*(ব্যথা|ব্যাথা|বেদনা|যন্ত্রণা))(?=.*(তীব্র|প্রচণ্ড|প্রচন্ড|ভীষণ|অসহ্য|হঠাৎ|মারাত্মক|খুব বেশি|অনেক বেশি))'
+      - '\b(stomach|abdomen|belly|tummy)\s+(is\s+|has\s+become\s+|feels\s+|has\s+gone\s+)?(very\s+)?(rigid|hard\s+as\s+a\s+(board|rock))\b'
+    en: [sudden severe abdominal pain, severe abdominal pain, sudden abdominal pain, severe stomach pain, severe abdominal pain with fever or vomiting, acute abdomen, appendicitis, rigid belly, rigid abdomen, rigid stomach, rigid tummy]
+    bn: [পেটে তীব্র ব্যথা, পেটে প্রচণ্ড ব্যথা, পেট শক্ত হয়ে, পেট তক্তার মতো, পেট পাথরের মতো, অ্যাপেন্ডিসাইটিস, অ্যাপেনডিসাইটিস, এপেন্ডিসাইটিস, এপেনডিসাইটিস, এ্যাপেন্ডিসাইটিস, অ্যাপেন্ডিক্স, এপেন্ডিক্স]
+    bn_roman: [pete prochondo betha, pet shokto hoye, pet sokto hoye, pet shakto hoye, appendisitis, apendisitis, apendicitis]
 
   - id: suicide_self_harm
     category: emergency

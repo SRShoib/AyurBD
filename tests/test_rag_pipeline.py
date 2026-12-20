@@ -7,6 +7,7 @@ import pytest
 from backend.app.rag import safety as S
 from backend.app.rag.models import RemedyAnswer
 from backend.app.rag.pipeline import RemedyPipeline
+from backend.app.rag.suitability import bangla_rule
 from backend.app.rag.template import render_text
 from kb.index import DISEASES, StaleIndexError, build_index, open_collection
 from kb.safety.dose_display import (
@@ -447,3 +448,23 @@ def test_indian_only_record_without_ingredients_hides_its_dose(tmp_path) -> None
     assert UNKNOWN_COMPOSITION_MESSAGE in card.warnings
     assert "F0002" not in [c.record_id for c in ask(pipe, "constipation",
                                                     patient=form(age_years=8)).other]
+
+
+@pytest.mark.parametrize(("lang", "why", "plain"), [
+    ("en", "Suitability in Bangladesh (why recommended):", "Suitability in Bangladesh:"),
+    ("bn", "বাংলাদেশে উপযোগিতা (কেন সুপারিশ):", "বাংলাদেশে উপযোগিতা:"),
+])
+def test_only_a_bangladesh_recommendation_is_headed_why_recommended(pipe, lang, why, plain) -> None:
+    a = ask(pipe, "constipation", lang)
+    heading = "rules_heading_bn" if lang == "bn" else "rules_heading"
+    assert {getattr(c, heading) + ":" for c in a.recommended} == {why}
+    assert {getattr(c, heading) + ":" for c in a.other} == {plain}
+    text = render_text(a)
+    assert why in text and plain in text
+    assert text.count(why) == len(a.recommended)  # none over a "for information" preparation
+
+
+def test_numbers_in_bangla_score_lines_are_bangla_and_source_ids_are_not() -> None:
+    assert bangla_rule("+2 plants found in Bangladesh (100% of ingredients)") == (
+        "+২ উপাদানের ১০০% বাংলাদেশে পাওয়া যায়")
+    assert bangla_rule("+3 listed in APB_BD_V4") == "+৩ APB_BD_V4-এ তালিকাভুক্ত"
