@@ -8,8 +8,7 @@ review's sample outputs.
 from __future__ import annotations
 
 from backend.app.rag.models import DoseLine, Lang, RecordCard, RemedyAnswer, TextLine
-
-_BN_DIGITS = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+from backend.app.rag.suitability import BN_DIGITS
 
 
 def code_overview(condition: str, recommended: tuple[int, int], other: tuple[int, int],
@@ -18,7 +17,7 @@ def code_overview(condition: str, recommended: tuple[int, int], other: tuple[int
     (bd, bd_all), (rest, rest_all) = recommended, other
     if lang == "bn":
         counts = (f"বাংলাদেশের সুপারিশ {bd_all}টির মধ্যে {bd}টি, কেবল তথ্যের জন্য {rest_all}টির মধ্যে "
-                  f"{rest}টি").translate(_BN_DIGITS)
+                  f"{rest}টি").translate(BN_DIGITS)
         return (f"'{condition}'-এর জন্য তথ্যভান্ডারের প্রস্তুতি থেকে দেখানো হচ্ছে: {counts}। যেখানে মাত্রা "
                 "দেখানো হয়েছে, সেখানে তার সূত্রের নাম আছে।")
     return (f"For {condition}, showing {bd} of {bd_all} preparations recommended for Bangladesh "
@@ -41,7 +40,9 @@ def _card(card: RecordCard, bangla: bool) -> list[str]:
     label = card.label_bn if bangla else card.label
     lines = [f"- {card.name} [{card.record_id}, {card.type}] - {label} (score {card.score}) "
              f"{' '.join(card.source_refs)}"]
-    lines += [f"    why: {r}" for r in (card.rules_bn if bangla else card.rules)]
+    if rules := card.rules_bn if bangla else card.rules:
+        lines.append(f"    {card.rules_heading_bn if bangla else card.rules_heading}:")
+        lines += [f"      {r}" for r in rules]
     if card.explanation:
         lines.append(f"    {card.explanation}")
     return lines + _details(card.doses, card.anupana, card.contraindications, card.warnings)

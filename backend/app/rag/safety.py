@@ -23,6 +23,7 @@ from backend.app.rag.models import (
     TextLine,
 )
 from backend.app.rag.retrieve import Retrieved
+from backend.app.rag.suitability import RULES_HEADINGS
 from kb.compound_links import STAGING, Verified, ingredient_list, partial_refs, verified
 from kb.disease_names import GROUPS_PATH
 from kb.safety.contents import is_mineral, single_plants
@@ -282,6 +283,7 @@ class SafetyRules:
                   for st in r.contraindications]
         refs = [citation(st) for st in (*r.doses, *r.anupana, *r.contraindications)]
         s = r.suitability
+        heading, heading_bn = RULES_HEADINGS[s.recommendable]
         # with no dose on show, an amount printed inside the name must not show either
         shown = (lambda n: n) if any(d.dose_text for d in doses) else hide_amounts
         return RecordCard(
@@ -290,6 +292,7 @@ class SafetyRules:
             names_bn=[shown(n) for n in f.names_bangla],
             type=f.type.value, section=section, label=s.label, label_bn=s.label_bn,
             score=s.score, rules=list(s.rules), rules_bn=list(s.rules_bn),
+            rules_heading=heading, rules_heading_bn=heading_bn,
             source_refs=list(dict.fromkeys(refs or [reference(x) for x in f.sources])),
             listed_by=list(dict.fromkeys(x.source_id for x in f.sources)),
             doses=doses, anupana=anupana, contraindications=contra,
