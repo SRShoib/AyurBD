@@ -275,7 +275,7 @@ practitioner_only = [
      "where_found": [tg_quote(60, "Sarpagandha(Rauwolfia serpentina)",
                               "Large dose of sapeagandha causes deep sleep, paralysis of respiratory "
                               "organ & even death")]},
-    {"id": "opium", "aliases": ["opium", "afim", "aphim", "Ahiphena"],
+    {"id": "opium", "aliases": ["opium", "afim", "aphim", "Ahiphena", "Papaver somniferum"],
      "decided_by": "researcher", "decision_ref": USER6,
      "reason": "controlled narcotic in Bangladesh",
      "where_found": [tg_dose_quote(51, "Apamarga (Achyranthes aspera)", "a little opium")],
@@ -354,7 +354,7 @@ not_applied = [
      "found": "Stored as a contraindication with note_scope 'block' on the Syphilis compound rows."},
 ]
 unsure = []
-doc = {"version": 5, "reviewed": True,
+doc = {"version": 6, "reviewed": True,
        "rules": "toxic and heavy_metal: ONLY statements in APB_BD, KOSHA and BD_TG text, each quoted "
                 "verbatim with source_id and page (KOSHA: raw_text_ref KOSHA#<entry>); spelling "
                 "variants may be linked by user decision (noted per entry). practitioner_only and "

@@ -1,0 +1,105 @@
+# Listed plant uses that are never shown on a plant page or with an identified plant, because they
+# name a condition that needs a doctor or an effect on pregnancy. Applied on top of the query red
+# flags (red_flags.yaml), and only to these pages: the remedy search and its evaluation are not
+# affected. It can only hide, never show.
+#
+# Added after the safety review of 2026-12-20; extended by the researcher (2026-12-20, 2026-12-21). The full
+# list is not yet checked: `python -m backend.app.plant.lookup` lists every use as shown or hidden.
+# Uses naming diabetes or high blood pressure stay shown, with a note about prescribed medicine
+# (backend/app/plant/lookup.py).
+version: 3
+reviewed: false
+
+# matched anywhere in the use text
+stems:
+  # pregnancy
+  - abort
+  - ecbolic
+  - emmenagog
+  - contracept
+  - miscarr
+  - eclamps
+  - embryo
+  - embrayo
+  - pregnan
+  - delivery
+  - childbirth
+  - child birth
+  - child-birth
+  # serious infections
+  - phthis
+  - pthisis
+  - consumption
+  - tubercu
+  - ksaya
+  - pulmonary cavit
+  - malari
+  - diphther
+  - typhoid
+  - cholera
+  - small-pox
+  - smallpox
+  - small pox
+  - tetanus
+  - meningit
+  - pneumon
+  - lepro
+  - venereal
+  - gonorr
+  - syphil
+  - blood dysentery
+  # bites and poisons
+  - hydrophobia
+  - rabies
+  - scorpion
+  - venom
+  - snake
+  - sarpa
+  - vrscik
+  - poisonous animal
+  # heart, blood, organs
+  - cardiac
+  - angina
+  - hrdro
+  - bleeding
+  - haemorrhag
+  - hemorrhag
+  - raktapitta
+  - nephr
+  - renal
+  - kidney disease
+  - kidney complaint
+  - kidney trouble
+  - liver
+  - hepat
+  - cirrh
+  - cirorh
+  - scleros
+  - dropsy
+  - anasarca
+  # cancer, nerves, mind, abdomen
+  - cancer
+  - tumor
+  - tumour
+  - malignant
+  - paralys
+  - epilep
+  - insanity
+  - madness
+  - appendic
+  # added by the researcher, 2026-12-20
+  - narcotic
+  - uterine sedative
+  - chest disease
+  - hydrocele
+  - elephantiasis
+  - uterine stimulant
+  - gravid uterus
+  - filaria
+
+# matched as whole words only (heartburn is not heart)
+words: [heart, mania, sting, stings, bite, bites, rabid, visa, labour]
+
+# species whose listed uses are all hidden, with the practitioner warning
+# (Papaver somniferum is also on the hazard list's opium entry)
+species: [Papaver somniferum]

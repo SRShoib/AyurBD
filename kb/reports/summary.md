@@ -20,7 +20,7 @@ Formulation records citing each source: AFI 190, AYUSH_STG_2017 792, AYUSH_STG_d
 
 - Formulation ids linked as pure spelling variants: 112 (`kb/reports/name_variants_auto.csv`)
 - Suffix variants for the researcher's decision: 233 pairs (`kb/reports/name_variants_suffix.csv`)
-- Ingredients linked to a plant: 302 of 1267 (unresolved/ambiguous in `kb/reports/unresolved_plants.csv`)
+- Ingredients linked to a plant: 300 of 1267 (unresolved, ambiguous or metal names in `kb/reports/unresolved_plants.csv`)
 
 ## Extraction accuracy (from the verification reports)
 

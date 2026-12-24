@@ -222,7 +222,7 @@ def summary(cfg: KBConfig, kb: dict[str, list[Any]], n: Normalized) -> str:
         f"- Suffix variants for the researcher's decision: {len(n.variants.suffix)} pairs "
         "(`kb/reports/name_variants_suffix.csv`)",
         f"- Ingredients linked to a plant: {sum(bool(i.plant_id) for i in ings)} of {len(ings)}"
-        f" (unresolved/ambiguous in `kb/reports/unresolved_plants.csv`)", "",
+        f" (unresolved, ambiguous or metal names in `kb/reports/unresolved_plants.csv`)", "",
         "## Extraction accuracy (from the verification reports)", "",
         *accuracy_lines(cfg.reports_dir), "",
     ]
