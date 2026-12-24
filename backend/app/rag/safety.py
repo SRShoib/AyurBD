@@ -226,10 +226,10 @@ class SafetyRules:
                            red_flag_diseases=self.red_flag_diseases,
                            external_type=f.external_type,
                            composition_unknown=self._composition_unknown(f),
-                           mineral=self._mineral(f),
+                           mineral=self.mineral(f),
                            patient_incomplete=bool(check.missing))
 
-    def _mineral(self, f: Formulation) -> bool:
+    def mineral(self, f: Formulation) -> bool:
         """A metal or mineral preparation, itself or by a confirmed match."""
         complete = self.partial is not None and ingredient_list(f, self.partial) == "complete"
         return f.id in self.links.mineral or is_mineral(f, ingredients_complete=complete)

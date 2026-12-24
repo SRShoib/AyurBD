@@ -30,6 +30,8 @@ artifacts/chroma/
 *.safetensors
 *.bin
 *.npz
+# the leaf gate's head is small and is committed on purpose (the cut-off is frozen against it)
+!backend/app/plant/gate_head.npz
 *.pkl
 *.joblib
 

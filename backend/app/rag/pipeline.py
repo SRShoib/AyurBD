@@ -209,8 +209,10 @@ class RemedyPipeline:
 
 def load_pipeline(*, use_llm: bool = True, allow_unreviewed: bool = False,
                   cache_dir: Path | None = DEFAULT_CACHE,
-                  red_flag_check: bool | None = None) -> RemedyPipeline:
-    """Build the pipeline from the KB, the index, `config.yaml` and `.env`."""
+                  red_flag_check: bool | None = None, llm_timeout: float | None = None,
+                  llm_max_retries: int | None = None) -> RemedyPipeline:
+    """Build the pipeline from the KB, the index, `config.yaml` and `.env`. `llm_timeout` and
+    `llm_max_retries` replace the client's own limits (the web API passes short ones)."""
     from kb.embed import TransformerEmbedder
     from kb.index import DISEASES, open_collection
     from kb.store import load_kb
@@ -228,7 +230,8 @@ def load_pipeline(*, use_llm: bool = True, allow_unreviewed: bool = False,
     llm = from_env(reasoning_effort=config.llm_reasoning_effort,
                    service_tier=config.llm_service_tier,
                    max_output_tokens=config.llm_max_output_tokens,
-                   max_retries=config.llm_max_retries) if use_llm else None
+                   max_retries=config.llm_max_retries if llm_max_retries is None
+                   else llm_max_retries, timeout=llm_timeout) if use_llm else None
     return RemedyPipeline(kb, resolver, llm, config,
                           cache_dir=cache_dir, allow_unreviewed=allow_unreviewed,
                           red_flag_check=red_flag_check)

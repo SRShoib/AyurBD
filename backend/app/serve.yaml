@@ -1,0 +1,23 @@
+# Settings of the web API (Phase 5). Paths are relative to the repository root.
+# Any value can be overridden by an environment variable AYUR_<NAME>, for example
+# AYUR_DEVICE=cpu or AYUR_CORS_ORIGINS=http://localhost:3000,http://192.168.0.5:3000
+
+# web
+cors_origins: ["http://localhost:3000"]
+max_query_chars: 500
+max_upload_mb: 10
+max_megapixels: 40
+min_side_px: 64
+
+# the model's red-flag check while serving: fail fast, the keyword rules still apply
+llm_timeout_s: 10
+llm_max_retries: 1
+
+# plant identification
+checkpoint_dir: runs/final/proto_aug_s1
+openset_file: openset_softmax.json
+preprocess_config: ml/configs/preprocess.yaml
+preprocess_meta: data/processed/preprocessed_meta.json
+gate_config: backend/app/plant/gate.yaml
+device: null                      # null: GPU if there is one
+allow_preprocess_mismatch: false  # development only; reported by /health
