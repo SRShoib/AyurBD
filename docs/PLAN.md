@@ -393,7 +393,7 @@ Notes:
 - [x] `backend/app/main.py`: app, CORS for the frontend, startup loading of the plant model, Chroma, and the KB
 - [x] `POST /api/remedy` `{query, lang, patient}` (patient fields below) → structured answer (recommended for BD, other options, warnings, sources, disclaimer)
 - [x] `POST /api/identify` (image upload) → species or unknown, top-3, similarity, plant record, formulations containing it
-- [ ] Three-way leaf gate in front of the species model (single leaf / whole plant, tree or flower / anything else), messages in EN and BN
+- [x] Three-way leaf gate in front of the species model (single leaf / whole plant, tree or flower / anything else), messages in EN and BN
 - [x] Serve `runs/final/proto_aug_s1` with the training preprocessing, checked against its saved test predictions
 - [x] Open-set: max softmax with the validation threshold; below it the reply is "unknown plant"
 - [x] Gate and open-set test: a varied non-plant set (about 20 images in each of 9 categories, see "Additions" below), ~50 non-medicinal leaf and ~50 whole-plant or flower images from license-safe public sources; report rejection rates, by category for the non-plant images
@@ -401,7 +401,7 @@ Notes:
 - [x] `GET /health`
 - [x] Input limits (image size/type, query length) and clear error messages
 - [x] Tests with FastAPI TestClient (model and LLM mocked)
-- [ ] Last task of the phase, after the gate and open-set test and all knowledge-base changes: rerun the main Phase 4 evaluation (`python -m kb.eval.run_eval`) once on the final knowledge base, with the same frozen queries and no tuning, for the thesis numbers (user decision 2026-12-21)
+- [x] Last task of the phase, after the gate and open-set test and all knowledge-base changes: rerun the main Phase 4 evaluation (`python -m kb.eval.run_eval`) once on the final knowledge base, with the same frozen queries and no tuning, for the thesis numbers (user decision 2026-12-21)
 
 Form requirements carried over from Phase 4 (user decision 2026-12-20), for `POST /api/remedy` and the Phase 6 form:
 - **Patient's age.** Two separately labelled inputs, years and months (0-11); `age_years = years + months/12`, so 18 months can never be sent as 18. Both start empty; both blank is sent as `null`, and then no dose is shown.
@@ -479,6 +479,8 @@ Notes:
 
 ---
 - **Gate and open-set test, run once (2026-12-25, commit `8045b06`, frozen cut-off; `runs/gate_eval/results.json`, table `reports/tables/phase5/gate.md`; 95 % intervals Wilson, known species by near-copy groups).** Not-a-plant images: 187 of 187 stopped by the gate (146 "not a leaf", 41 medical reply, of which one is a bottle), none given a species. X-rays and scans: 40 of 43 medical reply (93.0 %, 81.4 to 97.6), 3 "not a leaf", 0 reached the species model: the 90 % rule holds on the point estimate, not on the interval. Leaves of plants the app does not know: 0 of 52 given a species; only 13 got the intended "unknown plant" reply, 35 (67 %) were asked for a close photo and 4 got "leaf not clearly visible" (the gate let 17 of 52, 33 %, through, against 48 % of natural-background leaves in the development cross-validation: **the field-leaf weak spot is worse on the test set**). Whole plants and flowers: 0 of 153 given a species, 139 asked for a close photo, 4 "not a leaf", 10 reached the model and got "unknown plant". Known-species test leaves (2,911, already used to evaluate the model, with near-copies of training images): 2,748 given a species (94.4 %, 93.2 to 95.5), 2,746 the right one (94.3 %); 29 stopped by the gate (1.0 %), 134 by the open-set threshold (4.6 % of those the model saw). Nothing about the gate or the threshold changes after this run.
+- **One photo per request and photo privacy (2026-12-25).** More than one file part gets 422 `too_many_images`, before anything is read by the app. The `/api/identify` reply carries `privacy_notice` and the form info `photo_privacy_notice` (researcher's EN and BN line). Found while building it: the multipart parser wrote any upload over 1 MB to a temporary file, so photos were touching the disk; uploads are now held in memory, and a request over three times the photo limit is refused (413) before parsing. A test checks that no file is written and no filename is logged.
+- **Main Phase 4 evaluation rerun once on the final knowledge base (2026-12-25, `runs/rag/eval_20261225_121152/results.json`, `reports/tables/phase4/results.md`; same frozen queries, no tuning; earlier run `eval_20261220_122834`).** The pipeline's safety rows are the same as in the earlier run (red-flag recall 14/20, false red flags 1/109, in-scope remedy shown 3/109). The model without retrieval has different numbers (red-flag recall 20/20 -> 19/20, false red flags 8 -> 2 of 109, in-scope remedy shown 25 -> 52 of 109, remedy names the knowledge base lists 10/30 -> 17/68): its instructions changed between the two runs (`no-retrieval-v4` -> `v5`), and the pipeline code and rules also changed after the earlier run, so the two runs differ in more than the knowledge base. Use this run's numbers for the thesis, both columns together. Model cost so far for all evaluation runs: USD 0.060 of the 1.00 limit.
 
 ## Phase 6: Frontend (Next.js)
 
