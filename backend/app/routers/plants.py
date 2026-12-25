@@ -50,8 +50,8 @@ class ModelVersion(BaseModel):
 
 
 class IdentifyResponse(BaseModel):
-    """The reply to one photo. Only `identified` names a species; `unknown_plant` still lists the
-    closest species with their probabilities, which are not an identification."""
+    """The reply to one photo. Only `identified` names a species or lists candidates; every other
+    status gives its message alone."""
 
     status: Status
     message: str | None = None
@@ -126,7 +126,8 @@ def _identify(services: Services, image: Image.Image, lang: Lang) -> IdentifyRes
         notes = lookup.hazard_warnings(species, lang)
     return IdentifyResponse(
         status=outcome.status, message=message(outcome.status, lang, plants.classes),
-        species=species, top_k=prediction.get("top_k", []), score=prediction.get("score"),
+        species=species, top_k=prediction.get("top_k", []) if species else [],
+        score=prediction.get("score"),
         threshold=prediction.get("threshold"), score_type=prediction.get("score_type"),
         gate_scores=outcome.gate_scores, plant=record,
         no_record=bool(species) and record is None, warnings=notes,
@@ -146,19 +147,20 @@ async def identify(request: Request,
     `unknown_plant`, `close_photo` (a whole plant or flower), `not_leaf`, `medical_image` (an
     X-ray or scan: no species is looked for) or `leaf_unclear`.
     One photo per request. Your photo is used only to identify the plant and is never stored."""
+    request.state.lang = lang  # for the advice on an error
     services: Services = request.app.state.services
     if services.plants is None or services.lookup is None:
-        raise ApiError("unavailable", disclaimer=S.DISCLAIMER[lang])
+        raise ApiError("unavailable")
     parts = (await request.form()).multi_items()  # already parsed; in memory only
     if sum(isinstance(value, FormFile) for _, value in parts) > 1:
-        raise ApiError("too_many_images", disclaimer=S.DISCLAIMER[lang])
+        raise ApiError("too_many_images")
     data = await _read_upload(file, services.settings)
     image = _read_image(data, services.settings)
     try:
         return await run_in_threadpool(_identify, services, image, lang)
     except Exception as exc:  # model, mask network or record failure
         log.error("identify failed: %s", type(exc).__name__)
-        raise ApiError("unavailable", disclaimer=S.DISCLAIMER[lang]) from None
+        raise ApiError("unavailable") from None
 
 
 @router.get("/plants/{plant_id}", response_model=PlantRecord, tags=["plants"],
@@ -168,9 +170,10 @@ def plant(request: Request, plant_id: Annotated[str, Path(max_length=20)],
           lang: Lang = "en") -> PlantRecord:
     """Names, listed uses, traditional uses in Bangladesh and the preparations containing the
     plant, each with its source. No dose."""
+    request.state.lang = lang
     services: Services = request.app.state.services
     if services.lookup is None:
-        raise ApiError("unavailable", disclaimer=S.DISCLAIMER[lang])
+        raise ApiError("unavailable")
     record = services.lookup.record(plant_id, lang)
     if record is None:
         raise ApiError("not_found")
@@ -184,9 +187,10 @@ def search(request: Request, q: Annotated[str, Query(min_length=1, max_length=10
            lang: Lang = "en") -> SearchResponse:
     """Exact name matches first, then the closest names. `red_flag` marks conditions that get a
     "see a doctor" answer."""
+    request.state.lang = lang
     services: Services = request.app.state.services
     if services.remedy is None:
-        raise ApiError("unavailable", disclaimer=S.DISCLAIMER[lang])
+        raise ApiError("unavailable")
     resolver, query = services.remedy.resolver, q.strip()
     if not query:
         raise ApiError("invalid_request")
@@ -195,7 +199,7 @@ def search(request: Request, q: Annotated[str, Query(min_length=1, max_length=10
         near = [c for c in resolver.search(query) if c.score >= resolver.tau_low]
     except Exception as exc:  # embedder or index failure; never log the query
         log.error("search failed: %s", type(exc).__name__)
-        raise ApiError("unavailable", disclaimer=S.DISCLAIMER[lang]) from None
+        raise ApiError("unavailable") from None
     found = {c.disease_id: c for c in reversed([*exact, *near])}  # the first one wins
     ordered = [found[i] for i in dict.fromkeys(c.disease_id for c in [*exact, *near])]
     rules = services.remedy.rules

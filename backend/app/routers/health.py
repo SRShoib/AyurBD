@@ -5,10 +5,9 @@ from __future__ import annotations
 from typing import Literal
 
 from fastapi import APIRouter, Request
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict
 
 from backend.app.plant.gate import frozen_path
-from backend.app.plant.lookup import USE_FLAGS_PATH
 from backend.app.rag import safety as S
 from backend.app.services import Services
 
@@ -18,6 +17,9 @@ PLANT_PARTS = ("gate", "preprocessing", "model")
 
 class Health(BaseModel):
     """`ok` only if every part is loaded and matches what was evaluated."""
+
+    # allows fields named model_*: pydantic before 2.10 warns about them
+    model_config = ConfigDict(protected_namespaces=())
 
     status: Literal["ok", "degraded"]
     parts: dict[str, bool]
@@ -40,8 +42,9 @@ def health(request: Request) -> Health:
     plants, remedy = services.plants, services.remedy
     # one plant part may load while another fails: report each as it was
     loaded = {"kb": services.kb is not None, "remedy": remedy is not None,
+              "lookup": services.lookup is not None,
               **{part: services.parts.get(part, plants is not None) for part in PLANT_PARTS}}
-    unreviewed = S.unreviewed((*S.REVIEW_FILES, USE_FLAGS_PATH))
+    unreviewed = S.unreviewed()
     mismatches = list(plants.preprocessor.mismatches) if plants else []
     ok = all(loaded.values()) and not unreviewed and not mismatches
     return Health(

@@ -121,6 +121,9 @@ class LLMInfo(BaseModel):
 class RemedyAnswer(BaseModel):
     """One response of the pipeline."""
 
+    # allows fields named model_*: pydantic before 2.10 warns about them
+    model_config = ConfigDict(protected_namespaces=())
+
     status: Status
     lang: Lang
     disease: DiseaseOption | None = None

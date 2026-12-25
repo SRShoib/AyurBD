@@ -62,9 +62,12 @@ from kb.store import KnowledgeBase
 
 #: the red flag a "yes" to pregnancy or breastfeeding raises
 PREGNANCY_FLAG_ID = "pregnancy_breastfeeding"
+#: what the plant pages hide; `species` also applies to the remedy answer's folk uses
+USE_FLAGS_PATH = Path("kb/safety/plant_use_flags.yaml")
+#: the safety files the plant pages read
+PLANT_REVIEW_FILES = (RED_FLAGS_PATH, HAZARDS_PATH, USE_FLAGS_PATH)
 #: researcher-reviewed files the app depends on; each must say `reviewed: true`
-REVIEW_FILES = (RED_FLAGS_PATH, HAZARDS_PATH,
-                Path("kb/config/disease_names_bn.yaml"), GROUPS_PATH)
+REVIEW_FILES = (*PLANT_REVIEW_FILES, Path("kb/config/disease_names_bn.yaml"), GROUPS_PATH)
 
 DISCLAIMER = {
     "en": "This is not medical advice. Consult a registered Ayurvedic practitioner or a doctor.",
@@ -101,6 +104,12 @@ NO_RECORDS = {
 
 class NotReviewedError(RuntimeError):
     """A safety file has not been reviewed by the researcher."""
+
+
+def load_hidden_species(path: Path = USE_FLAGS_PATH) -> frozenset[str]:
+    """The species (casefolded scientific names) no use is listed for."""
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    return frozenset(s.casefold() for s in data["species"])
 
 
 def unreviewed(paths: Sequence[Path] = REVIEW_FILES) -> list[str]:

@@ -10,9 +10,12 @@ from backend.app.plant.lookup import (
     MEDICINE_NOTE,
     MEDICINE_USE,
     PlantLookup,
+    load_reassurance,
     load_use_flags,
     report,
+    warnings_only,
 )
+from backend.app.rag import safety as S
 from kb.safety.dose_display import METAL_DURATION_WARNING
 from kb.safety.hazards import load_hazards
 from kb.schema import Formulation, Plant
@@ -25,7 +28,14 @@ HIDDEN = ["abortifacient", "Purgative and Abortifacient", "emmenagogue", "eclamp
           "Ksaya (pthisis)", "Raktapitta (bleeding disorder)", "Sarpavisa", "cirorhosis",
           "embrayopathy", "delivery weakness", "Narcotic", "uterine sedative", "chest diseases",
           "hydrocele", "elephantiasis", "uterine stimulant", "gravid uterus", "filaria",
-          "filariasis", "fever and filariasis"]
+          "filariasis", "fever and filariasis",
+          "paralytic affections", "cardio-vascular diseases", "cardiotonic", "dyspnoea",
+          "paludism", "leismoniasis", "anthrax", "jundice", "blenorrhagia", "gleet", "anuria",
+          "navel-string infection", "inflammations of the lungs", "pleurisy", "marasmus",
+          "fractured bone", "antidote", "alexiteric", "alexipharmic", "Visha", "Visaroga",
+          "Kshaya", "post natal complaints", "post-natal indigestion", "galactagogue",
+          "galactogogue", "gatactagogue", "lactagogue", "lactopenia", "night blindness",
+          "delirium"]
 SHOWN = ["constipation", "heartburn", "cough and cold", "headache", "indigestion", "ringworm"]
 BOOK = {"source_id": "APB_BD_V4", "page": 50, "raw_text_ref": "APB_BD_V4/p0050"}
 
@@ -40,7 +50,8 @@ def lookup(tmp_path_factory) -> PlantLookup:
     groups.write_text("version: 1\nreviewed: true\ngroups: []\n", encoding="utf-8")
     plants = [Plant(id="P0001", scientific_name="Lagerstroemia speciosa", sources=[BOOK],
                     therapeutic_uses=[line("Constipation.", 53)],
-                    contraindications=[line("Not known.", 54)]),
+                    contraindications=[line("Not known.", 54),
+                                       line("Avoid in pregnancy.", 55)]),
               Plant(id="P0002", scientific_name="Cannabis sativa", sources=[BOOK]),
               Plant(id="P0003", scientific_name="Papaver somniferum", sources=[BOOK],
                     therapeutic_uses=[line("Cough.", 53)]),
@@ -55,7 +66,8 @@ def lookup(tmp_path_factory) -> PlantLookup:
                     in_bd_official=True,
                     heavy_metal=True, hazard_ids=[metal],
                     ingredients=[{"raw_name": "Arjuna", "plant_id": "P0001"}])]
-    return PlantLookup(make_kb([], preparations, plants, groups_path=groups))
+    kb = make_kb([], preparations, plants, groups_path=groups)
+    return PlantLookup(kb, allow_unreviewed=True)
 
 
 @pytest.mark.parametrize("use", HIDDEN)
@@ -86,10 +98,70 @@ def test_hiv_is_matched_as_a_word_only():
         assert not flagged.search(use)
 
 
+@pytest.mark.parametrize(("entry", "left"), [
+    ("It is safe during pregnancy and lactation", None),
+    ("Adverse Effects: There is no known adverse effect.", None),
+    ("Not known", None),
+    ("Precautions: Generally recommended as safe; but precaution should be advised.",
+     "Precautions: … but precaution should be advised."),
+    ("Although it is safe to be taken in pregnancy, consult a physician first.",
+     "… consult a physician first."),
+    ("No known yet. But caution may be taken in diarrhea.",
+     "But caution may be taken in diarrhea."),
+    ("It is safe in food amounts. Latex may cause allergy.", "Latex may cause allergy."),
+])
+def test_reassurance_is_left_out_of_contraindications(entry, left):
+    assert warnings_only(entry, load_reassurance()) == left
+
+
+@pytest.mark.parametrize("warning", [
+    "It is not safe in pregnancy.",
+    "Artemisia is unsafe in pregnancy. It can stimulate uterine contractions.",
+    "There is not enough known to know if it is safe when used as a medicine.",
+    "The safety of taking larger amounts is unknown.",
+    "The side effects of higher amounts of lemon are not known.",
+    "Do not use in a high dose. It should not be used by lactating mothers.",
+    "Internally it is poisonous. It is contraindicated in Diabetes and prior to surgery.",
+    "Known allergy to the plants of the P. santalinus family.",
+])
+def test_warnings_are_shown_word_for_word(warning):
+    assert warnings_only(warning, load_reassurance()) == warning
+
+
+def test_a_page_and_the_report_drop_the_same_reassurance(lookup):
+    page = lookup.record("P0001", "en")
+    assert [n.text for n in page.contraindications] == ["Avoid in pregnancy."]
+    text = report(lookup)
+    left_out = text.split("## Contraindication entries left out or shortened")[1]
+    assert "was: Not known." in left_out and "now: (not shown)" in left_out
+
+
+@pytest.mark.parametrize("species", ["Atropa belladonna", "Croton tiglium", "Cannabis sativa",
+                                     "Digitalis purpurea", "Nicotiana tabacum",
+                                     "Nicotiana rustica", "Jatropha curcas",
+                                     "Jatropha gossypifolia"])
+def test_the_poisonous_plants_the_review_found_are_listed(species):
+    _, hidden_species = load_use_flags()
+    assert species.casefold() in hidden_species
+
+
+def test_plant_pages_refuse_to_serve_on_an_unreviewed_safety_file(lookup, tmp_path, monkeypatch):
+    unchecked = tmp_path / "flags.yaml"
+    unchecked.write_text("reviewed: false\n", encoding="utf-8")
+    monkeypatch.setattr(S, "PLANT_REVIEW_FILES", (unchecked,))
+    with pytest.raises(S.NotReviewedError, match="flags.yaml"):
+        PlantLookup(lookup.kb)
+    assert PlantLookup(lookup.kb, allow_unreviewed=True).record("P0001", "en")
+
+
+def test_the_use_flags_file_is_one_the_app_checks():
+    assert S.USE_FLAGS_PATH in S.PLANT_REVIEW_FILES and S.USE_FLAGS_PATH in S.REVIEW_FILES
+
+
 def test_each_line_cites_its_own_page(lookup):
     record = lookup.record("P0001", "en")
     assert record.therapeutic_uses[0].source_ref == "(APB_BD_V4, p. 53)"
-    assert record.contraindications[0].source_ref == "(APB_BD_V4, p. 54)"
+    assert record.contraindications[0].source_ref == "(APB_BD_V4, p. 55)"
     assert record.disclaimer
 
 
@@ -121,7 +193,7 @@ def test_the_medicine_note_goes_with_those_uses_only(lookup, lang):
 
 @pytest.mark.skipif(not Path("data/processed/kb/plants.jsonl").exists(), reason="KB not built")
 def test_the_uses_the_review_found_are_hidden_in_the_built_kb():
-    lookup = PlantLookup(load_kb())
+    lookup = PlantLookup(load_kb(), allow_unreviewed=True)
     flagged, _ = load_use_flags()
     for plant in lookup.kb.plants.values():
         record = lookup.record(plant.id, "en")

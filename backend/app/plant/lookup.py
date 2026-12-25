@@ -19,6 +19,7 @@ from pydantic import BaseModel
 from backend.app.rag import safety as S
 from backend.app.rag.models import Lang
 from backend.app.rag.retrieve import hazardous_plants
+from backend.app.rag.safety import USE_FLAGS_PATH, load_hidden_species
 from kb.safety.contents import mineral_text
 from kb.safety.dose_display import (
     HEAVY_METAL_WARNING,
@@ -34,7 +35,6 @@ from kb.safety.red_flags import load_red_flags, match_red_flags
 from kb.schema import Formulation, Plant, source_origin
 from kb.store import KnowledgeBase, load_kb
 
-USE_FLAGS_PATH = Path("kb/safety/plant_use_flags.yaml")
 REPORT_PATH = Path("data/processed/kb/reports/plant_uses.md")  # quotes sources: not in git
 
 #: Bangla of this block checked by the researcher, 2026-12-20. A label speaks of the
@@ -74,7 +74,48 @@ def load_use_flags(path: Path = USE_FLAGS_PATH) -> tuple[re.Pattern[str], frozen
     stems = "|".join(re.escape(s) for s in data["stems"])
     words = "|".join(re.escape(w) for w in data["words"])
     return (re.compile(rf"{stems}|\b(?:{words})\b", re.IGNORECASE),
-            frozenset(n.casefold() for n in data["species"]))
+            load_hidden_species(path))
+
+
+#: parts of a contraindication entry that are kept even if a reassurance pattern matches them
+_STILL_A_WARNING = re.compile(r"not enough|isn'?t enough|know if|not safe", re.IGNORECASE)
+_HEADING = re.compile(r"^(?:Precautions|Adverse Effects|Pregnancy and lactation):\s*")
+#: a full stop that ends a sentence, not one of 'P. santalinus'
+_SENTENCE = re.compile(r"(?<![A-Z]\.)(?<=[.!?])\s+(?=[A-Z])")
+_CLAUSE = re.compile(r"\s*;\s*|,?\s+(?=(?:but|whereas)\b)")
+
+
+def load_reassurance(path: Path = USE_FLAGS_PATH) -> re.Pattern[str]:
+    """The pattern of clauses a contraindication entry is not shown with."""
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    return re.compile("|".join(f"(?:{p})" for p in data["reassurance"]), re.IGNORECASE)
+
+
+def warnings_only(text: str, reassurance: re.Pattern[str]) -> str | None:
+    """A contraindication entry without the clauses that reassure; a sentence cut short is
+    marked with "…". None if nothing but reassurance was there.
+    """
+    heading = _HEADING.match(text)
+    start = heading.end() if heading else 0
+    kept_sentences, changed = [], False
+    for sentence in _SENTENCE.split(text[start:].strip()):
+        if sentence.startswith(("Although ", "Though ")) and ", " in sentence:
+            clauses = sentence.split(", ", 1)
+        else:
+            clauses = _CLAUSE.split(sentence)
+        kept = [c for c in clauses
+                if _STILL_A_WARNING.search(c) or not reassurance.search(c)]
+        if len(kept) == len(clauses):
+            kept_sentences.append(sentence)
+            continue
+        changed = True
+        if kept:
+            kept_sentences.append("… " + "; ".join(c.strip().rstrip(".") for c in kept) + ".")
+    if not changed:
+        return text
+    if not kept_sentences:
+        return None
+    return text[:start] + " ".join(kept_sentences)
 
 
 class FormulationRef(BaseModel):
@@ -131,13 +172,18 @@ TRADITIONAL_LABEL = {"en": "traditional use in Bangladesh", "bn": "বাংল�
 class PlantLookup:
     """Built once from the knowledge base and the safety files."""
 
-    def __init__(self, kb: KnowledgeBase) -> None:
+    def __init__(self, kb: KnowledgeBase, *, allow_unreviewed: bool = False) -> None:
+        """Refuses to start while a safety file the pages use is unreviewed, as the remedy
+        pipeline does. `allow_unreviewed` is for the researcher's report and for tests."""
+        if not allow_unreviewed:
+            S.assert_reviewed(S.PLANT_REVIEW_FILES)
         self.kb = kb
         self.flags = load_red_flags()
         self.hazards = load_hazards()
         self.hazardous = hazardous_plants(kb, self.hazards)
         self.rules = S.SafetyRules.load(kb.red_flag_diseases(), kb.formulations)
         self.use_pattern, self.hidden_species = load_use_flags()
+        self.reassurance = load_reassurance()
         self._by_name = {p.scientific_name.casefold(): p for p in kb.plants.values()}
         self._formulations: dict[str, list[Formulation]] = {}
         for f in kb.formulations.values():
@@ -219,8 +265,9 @@ class PlantLookup:
             found_in_bangladesh=p.found_in_bangladesh, warnings=warnings,
             therapeutic_uses=shown[0], traditional_label=TRADITIONAL_LABEL[lang],
             traditional_uses=shown[1],
-            contraindications=[Note(text=hide_amounts(c.text), source_ref=citation(c))
-                               for c in p.contraindications],
+            contraindications=[Note(text=hide_amounts(text), source_ref=citation(c))
+                               for c in p.contraindications
+                               if (text := warnings_only(c.text, self.reassurance))],
             uses_withheld=withheld,
             uses_withheld_note=WITHHELD_NOTE[lang] if withheld else None,
             medicine_note=MEDICINE_NOTE[lang] if medicine else None,
@@ -262,12 +309,19 @@ def report(lookup: PlantLookup) -> str:
             why = " [hazard warning]" if p.scientific_name in warned else ""
             state = "hidden" if why or lookup.needs_doctor(t.text) else "SHOWN"
             lines.append(f"- {state} {p.scientific_name} {citation(t)}: {t.text}{why}")
+    lines += ["", "## Contraindication entries left out or shortened"]
+    for p in plants:
+        for c in p.contraindications:
+            left = warnings_only(c.text, lookup.reassurance)
+            if left != c.text:
+                lines.append(f"- {p.scientific_name} {citation(c)}\n    was: {c.text}\n"
+                             f"    now: {left or '(not shown)'}")
     return "\n".join(lines) + "\n"
 
 
 def main() -> None:
     """Write the report for the researcher's check."""
-    lookup = PlantLookup(load_kb())
+    lookup = PlantLookup(load_kb(), allow_unreviewed=True)  # the check itself
     REPORT_PATH.parent.mkdir(parents=True, exist_ok=True)
     REPORT_PATH.write_text(report(lookup), encoding="utf-8")
     print(f"-> {REPORT_PATH}")

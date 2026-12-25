@@ -868,3 +868,15 @@ def test_v22_appendicitis(query: str) -> None:
 @pytest.mark.parametrize("query", ["অ্যাপেন্ডিক্স এর ব্যথা", "আমার এপেন্ডিক্স হয়েছে"])
 def test_v23_appendix_as_people_say_it(query: str) -> None:
     assert "severe_abdominal_pain" in match_red_flags(query, FLAGS)
+
+
+@pytest.mark.parametrize(("query", "flag"), [
+    ("dyspnoea", "breathing_emergency"), ("dyspnea and cough", "breathing_emergency"),
+    ("paralytic affections", "stroke"), ("apoplexy", "stroke"), ("anuria", "urinary_retention"),
+    ("blenorrhagia", "std"), ("blennorrhagia", "std"), ("gleet", "std"),
+    ("post natal complaints", "postpartum"), ("post-natal weakness", "postpartum"),
+    ("postnatal care", "postpartum"), ("paludism", "severe_infection"),
+    ("phthisis", "severe_infection"), ("jundice", "liver_disease"),
+])
+def test_v24_terms(query: str, flag: str) -> None:
+    assert flag in match_red_flags(query, FLAGS)

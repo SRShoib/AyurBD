@@ -1,6 +1,6 @@
 """The one error shape of the API, in English and Bangla:
-`{"error": {"code", "message", "message_bn"}}`, plus `disclaimer` and `emergency` where a remedy
-was asked for. A request's own values are never echoed back: a query may hold health details."""
+`{"error": {"code", "message", "message_bn"}}`, plus `disclaimer` and `emergency` on every `/api`
+route. A request's own values are never echoed back: a query may hold health details."""
 
 from __future__ import annotations
 
@@ -86,13 +86,19 @@ def documented(*codes: str) -> dict[int | str, dict]:
     return out
 
 
+def advice(lang: str | None = None) -> dict[str, str]:
+    """The disclaimer and the emergency line of an error, in `lang`; in both languages when the
+    language of the request is not known (it could not be read)."""
+    langs = (lang,) if lang in S.DISCLAIMER else ("en", "bn")
+    return {"disclaimer": " ".join(S.DISCLAIMER[x] for x in langs),
+            "emergency": " ".join(S.IF_UNSURE[x] for x in langs)}
+
+
 def _advice(request: Request) -> dict[str, str]:
-    """The disclaimer and emergency line of an error on a remedy request whose language is not
-    known (the request could not be read): both languages."""
-    if not request.url.path.startswith("/api/remedy"):
+    """`advice` for a request under `/api`. A route says its language in `request.state.lang`."""
+    if not request.url.path.startswith("/api/"):
         return {}
-    return {"disclaimer": f"{S.DISCLAIMER['en']} {S.DISCLAIMER['bn']}",
-            "emergency": f"{S.IF_UNSURE['en']} {S.IF_UNSURE['bn']}"}
+    return advice(getattr(request.state, "lang", None))
 
 
 def install(app: FastAPI) -> None:
@@ -100,7 +106,9 @@ def install(app: FastAPI) -> None:
 
     @app.exception_handler(ApiError)
     async def _api(request: Request, exc: ApiError) -> JSONResponse:
-        return response(exc.code, disclaimer=exc.disclaimer, emergency=exc.emergency)
+        default = _advice(request)
+        return response(exc.code, disclaimer=exc.disclaimer or default.get("disclaimer"),
+                        emergency=exc.emergency or default.get("emergency"))
 
     @app.exception_handler(RequestValidationError)
     async def _invalid(request: Request, exc: RequestValidationError) -> JSONResponse:
@@ -109,7 +117,7 @@ def install(app: FastAPI) -> None:
     @app.exception_handler(StarletteHTTPException)
     async def _http(request: Request, exc: StarletteHTTPException) -> JSONResponse:
         code = {404: "not_found", 405: "method_not_allowed"}.get(exc.status_code, "http_error")
-        return response(code, status=exc.status_code)
+        return response(code, status=exc.status_code, **_advice(request))
 
     @app.exception_handler(Exception)
     async def _crash(request: Request, exc: Exception) -> JSONResponse:

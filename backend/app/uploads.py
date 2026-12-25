@@ -42,7 +42,8 @@ class MemoryOnlyUploads:
             messages.append(message)
             size += len(message.get("body", b""))
             if size > self.limit:
-                await errors.response("file_too_large")(scope, receive, send)
+                refusal = errors.response("file_too_large", **errors.advice())
+                await refusal(scope, receive, send)
                 return
             if message["type"] != "http.request" or not message.get("more_body"):
                 break

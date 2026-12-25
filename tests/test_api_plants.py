@@ -70,7 +70,7 @@ def setup(tmp_path):
     pre = type("Pre", (), {"__call__": lambda self, image: fakes.preprocess(image),
                            "run_key": "key1", "mismatches": []})()
     services = Services(Settings(max_upload_mb=0.05), kb=pipe.kb, remedy=pipe,
-                        lookup=PlantLookup(pipe.kb),
+                        lookup=PlantLookup(pipe.kb, allow_unreviewed=True),
                         plants=PlantService(fakes.gate, pre, fakes))
     with TestClient(create_app(services)) as client:
         yield client, fakes
@@ -112,6 +112,9 @@ def test_the_other_replies(setup):
     unknown = identify(client, lang="bn").json()
     assert unknown["status"] == "unknown_plant" and unknown["species"] is None
     assert unknown["plant"] is None and "২টি" in unknown["message"]
+    # no species is named, not even as a candidate
+    assert unknown["top_k"] == [] and unknown["warnings"] == []
+    assert "Terminalia" not in json.dumps(unknown, ensure_ascii=False)
     fakes.species = "Unrecorded species"
     assert identify(client).json()["no_record"]
     fakes.decision = "whole_plant"
@@ -179,8 +182,8 @@ def test_the_disease_search_names_conditions_and_no_remedy(setup):
 def test_health_and_a_missing_part(setup, tmp_path):
     client, _ = setup
     body = client.get("/health").json()
-    assert body["parts"] == {"kb": True, "remedy": True, "gate": True, "preprocessing": True,
-                             "model": True}
+    assert body["parts"] == {"kb": True, "remedy": True, "lookup": True, "gate": True,
+                             "preprocessing": True, "model": True}
     assert body["preprocess_run_key"] == "key1" and body["kb_fingerprint"] == "mini"
     empty = Services(Settings(gate_config=tmp_path / "gate.yaml"), parts={"gate": False},
                      failed={"gate": "NotFrozenError"})
@@ -191,6 +194,42 @@ def test_health_and_a_missing_part(setup, tmp_path):
         assert identify(bare).status_code == 503
         assert bare.get("/api/plants/P0001").status_code == 503
         assert bare.get("/api/diseases/search", params={"q": "x"}).status_code == 503
+
+
+def assert_advice(response, lang=None):
+    body = response.json()
+    for x in (lang,) if lang else ("en", "bn"):
+        assert S.DISCLAIMER[x] in body["disclaimer"] and S.IF_UNSURE[x] in body["emergency"], body
+    if lang:
+        other = "bn" if lang == "en" else "en"
+        assert S.DISCLAIMER[other] not in body["disclaimer"]
+
+
+@pytest.mark.parametrize("lang", ["en", "bn"])
+def test_every_error_carries_the_disclaimer_and_the_emergency_line(setup, lang):
+    client, fakes = setup
+    get = client.get
+    assert_advice(get("/api/plants/P9999", params={"lang": lang}), lang)
+    assert_advice(get("/api/diseases/search", params={"q": " ", "lang": lang}), lang)
+    assert_advice(identify(client, b"not an image", lang=lang), lang)
+    assert_advice(client.post("/api/identify", data={"lang": lang},
+                              files=[("file", ("a.jpg", photo())), ("file", ("b.jpg", photo()))]),
+                  lang)
+    fakes.fail = True
+    broken = identify(client, lang=lang)
+    assert broken.status_code == 503
+    assert_advice(broken, lang)
+
+
+def test_errors_of_an_unread_request_carry_both_languages(setup):
+    client, _ = setup
+    for response in (client.get("/api/diseases/search", params={"q": "a" * 101}),
+                     client.get("/api/plants/" + "P" * 21),
+                     client.get("/api/nothing"),
+                     client.delete("/api/plants/P0001"),
+                     identify(client, b"x" * 500_000)):
+        assert response.status_code >= 400
+        assert_advice(response)
 
 
 def test_every_route_is_documented(setup):
