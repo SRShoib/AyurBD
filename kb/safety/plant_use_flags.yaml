@@ -7,8 +7,8 @@
 # list is not yet checked: `python -m backend.app.plant.lookup` lists every use as shown or hidden.
 # Uses naming diabetes or high blood pressure stay shown, with a note about prescribed medicine
 # (backend/app/plant/lookup.py).
-version: 3
-reviewed: false
+version: 4
+reviewed: true
 
 # matched anywhere in the use text
 stems:
@@ -96,9 +96,22 @@ stems:
   - uterine stimulant
   - gravid uterus
   - filaria
+  # added by the researcher, 2026-12-25
+  - jaundice
+  - stroke
+  - hemipleg
+  - apoplex
+  - convuls
+  - seizure
+  - unconscious
+  - coma
+  - gangren
+  - infertil
+  - sterility
 
 # matched as whole words only (heartburn is not heart)
-words: [heart, mania, sting, stings, bite, bites, rabid, visa, labour]
+# (hiv as a stem also matched "Sandhivata", joint pain)
+words: [heart, mania, sting, stings, bite, bites, rabid, visa, labour, hiv]
 
 # species whose listed uses are all hidden, with the practitioner warning
 # (Papaver somniferum is also on the hazard list's opium entry)

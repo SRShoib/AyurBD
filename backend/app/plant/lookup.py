@@ -229,19 +229,39 @@ class PlantLookup:
 
 
 def report(lookup: PlantLookup) -> str:
-    """Every distinct folk use as shown or hidden, then the therapeutic-use entries."""
-    plants = lookup.kb.plants.values()
-    folk = sorted({u.ailment.strip().lower() for p in plants for u in p.traditional_uses_bd})
-    hidden = [a for a in folk if lookup.needs_doctor(a)]
-    shown = [a for a in folk if a not in set(hidden)]
+    """Every listed use as the plant pages treat it. A plant with a hazard warning shows none of
+    its uses; a use that needs a doctor is hidden on every page. A traditional use listed for
+    several plants counts as shown if at least one page shows it, and names the plants whose page
+    does not."""
+    plants = sorted(lookup.kb.plants.values(), key=lambda p: p.scientific_name)
+    warned = [p.scientific_name for p in plants
+              if lookup.hazard_warnings(p.scientific_name, "en")]
+    listed_by: dict[str, list[str]] = {}
+    for p in plants:
+        for u in p.traditional_uses_bd:
+            names = listed_by.setdefault(u.ailment.strip().lower(), [])
+            if p.scientific_name not in names:
+                names.append(p.scientific_name)
+    shown, hidden = [], []
+    for ailment, names in sorted(listed_by.items()):
+        blocked = [n for n in names if n in warned]
+        if lookup.needs_doctor(ailment):
+            hidden.append(f"- {ailment}")
+        elif len(blocked) == len(names):
+            hidden.append(f"- {ailment} [hazard warning: {', '.join(blocked)}]")
+        else:
+            shown.append(f"- {ailment}" + (f" [not on: {', '.join(blocked)}]" if blocked else ""))
     lines = ["# Listed plant uses: shown or hidden", "",
-             f"## Traditional uses shown ({len(shown)})", *[f"- {a}" for a in shown], "",
-             f"## Traditional uses hidden ({len(hidden)})", *[f"- {a}" for a in hidden], "",
+             f"## Plants showing no listed use, hazard warning ({len(warned)})",
+             *[f"- {n}" for n in warned], "",
+             f"## Traditional uses shown ({len(shown)})", *shown, "",
+             f"## Traditional uses hidden ({len(hidden)})", *hidden, "",
              "## Therapeutic-use entries"]
     for p in plants:
         for t in p.therapeutic_uses:
-            state = "hidden" if lookup.needs_doctor(t.text) else "SHOWN"
-            lines.append(f"- {state} {p.scientific_name} {citation(t)}: {t.text}")
+            why = " [hazard warning]" if p.scientific_name in warned else ""
+            state = "hidden" if why or lookup.needs_doctor(t.text) else "SHOWN"
+            lines.append(f"- {state} {p.scientific_name} {citation(t)}: {t.text}{why}")
     return "\n".join(lines) + "\n"
 
 

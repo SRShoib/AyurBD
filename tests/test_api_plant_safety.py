@@ -6,7 +6,13 @@ from pathlib import Path
 
 import pytest
 
-from backend.app.plant.lookup import MEDICINE_NOTE, MEDICINE_USE, PlantLookup, load_use_flags
+from backend.app.plant.lookup import (
+    MEDICINE_NOTE,
+    MEDICINE_USE,
+    PlantLookup,
+    load_use_flags,
+    report,
+)
 from kb.safety.dose_display import METAL_DURATION_WARNING
 from kb.safety.hazards import load_hazards
 from kb.schema import Formulation, Plant
@@ -60,6 +66,24 @@ def test_uses_that_need_a_doctor_are_hidden(lookup, use):
 @pytest.mark.parametrize("use", SHOWN)
 def test_everyday_complaints_are_shown(lookup, use):
     assert not lookup.needs_doctor(use)
+
+
+def test_the_researchers_report_matches_what_the_pages_show(lookup):
+    text = report(lookup)
+    assert "- hidden Papaver somniferum (APB_BD_V4, p. 53): Cough. [hazard warning]" in text
+    assert "- SHOWN Lagerstroemia speciosa (APB_BD_V4, p. 53): Constipation." in text
+    for plant in lookup.kb.plants.values():  # every line agrees with that plant's page
+        page = lookup.record(plant.id, "en")
+        for use in plant.therapeutic_uses:
+            state = "SHOWN" if any(use.text == n.text for n in page.therapeutic_uses) else "hidden"
+            assert f"- {state} {plant.scientific_name} " in text
+
+
+def test_hiv_is_matched_as_a_word_only():
+    flagged, _ = load_use_flags()
+    assert flagged.search("HIV/AIDS") and flagged.search("in HIV")
+    for use in ("Sandhivata (joint pain)", "shivering", "hives"):
+        assert not flagged.search(use)
 
 
 def test_each_line_cites_its_own_page(lookup):
