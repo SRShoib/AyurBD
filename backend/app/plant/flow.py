@@ -49,6 +49,13 @@ MESSAGES: dict[str, dict[str, str]] = {
 }
 
 
+#: shown with every identification and on the form (the researcher's wording, 2026-12-21)
+PHOTO_PRIVACY = {
+    "en": "Your photo is used only to identify the plant and is never stored.",
+    "bn": "আপনার ছবিটি শুধু গাছ চেনার জন্য ব্যবহার করা হয়; এটি কোথাও সংরক্ষণ করা হয় না।",
+}
+
+
 def message(status: str, lang: str, classes: int) -> str | None:
     """The user's text for a status; None for `identified`."""
     if status not in MESSAGES:

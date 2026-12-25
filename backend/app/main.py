@@ -18,6 +18,7 @@ from backend.app import errors
 from backend.app.routers import health, plants, remedy
 from backend.app.services import Services, load_services
 from backend.app.settings import Settings, load_settings
+from backend.app.uploads import MemoryOnlyUploads, keep_in_memory
 
 DESCRIPTION = """Bangladesh-aware Ayurvedic information: remedies recorded in Bangladeshi and
 Indian sources, and identification of medicinal plants from a leaf photo.
@@ -48,6 +49,10 @@ def create_app(services: Services | None = None, settings: Settings | None = Non
 
     app = FastAPI(title="Ayurvedic Information System", version="0.1.0",
                   description=DESCRIPTION, lifespan=lifespan)
+    keep_in_memory(settings.max_upload_mb)
+    # added first, so the CORS headers are also on its refusal
+    app.add_middleware(MemoryOnlyUploads, path="/api/identify",
+                       max_upload_mb=settings.max_upload_mb)
     app.add_middleware(CORSMiddleware, allow_origins=settings.cors_origins,
                        allow_methods=["GET", "POST"], allow_headers=["Content-Type"])
     errors.install(app)

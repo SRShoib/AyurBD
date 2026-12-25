@@ -12,9 +12,10 @@ from fastapi import APIRouter, File, Form, Path, Query, Request, UploadFile
 from fastapi.concurrency import run_in_threadpool
 from PIL import Image
 from pydantic import BaseModel
+from starlette.datastructures import UploadFile as FormFile
 
 from backend.app.errors import ApiError, documented
-from backend.app.plant.flow import Status, message
+from backend.app.plant.flow import PHOTO_PRIVACY, Status, message
 from backend.app.plant.lookup import PlantRecord
 from backend.app.rag import safety as S
 from backend.app.rag.models import DiseaseOption, Lang
@@ -66,6 +67,8 @@ class IdentifyResponse(BaseModel):
     no_record: bool = False
     warnings: list[str] = []
     model: ModelVersion
+    #: what happens to the photo
+    privacy_notice: str
     disclaimer: str
 
 
@@ -129,23 +132,26 @@ def _identify(services: Services, image: Image.Image, lang: Lang) -> IdentifyRes
         no_record=bool(species) and record is None, warnings=notes,
         model=ModelVersion(**plants.identifier.info,
                            preprocess_run_key=plants.preprocessor.run_key),
-        disclaimer=S.DISCLAIMER[lang])
+        privacy_notice=PHOTO_PRIVACY[lang], disclaimer=S.DISCLAIMER[lang])
 
 
 @router.post("/identify", response_model=IdentifyResponse, tags=["plants"],
              summary="Identify a medicinal plant from a leaf photo",
-             responses=documented("invalid_request", "file_too_large", "unsupported_image",
-                                  "image_dimensions", "unavailable"))
+             responses=documented("invalid_request", "too_many_images", "file_too_large",
+                                  "unsupported_image", "image_dimensions", "unavailable"))
 async def identify(request: Request,
                    file: Annotated[UploadFile, File(description="JPEG, PNG or WebP photo")],
                    lang: Annotated[Lang, Form()] = "en") -> IdentifyResponse:
     """A close photo of one leaf, on a plain background if possible. `status` is `identified`,
     `unknown_plant`, `close_photo` (a whole plant or flower), `not_leaf`, `medical_image` (an
     X-ray or scan: no species is looked for) or `leaf_unclear`.
-    The photo is not stored."""
+    One photo per request. Your photo is used only to identify the plant and is never stored."""
     services: Services = request.app.state.services
     if services.plants is None or services.lookup is None:
         raise ApiError("unavailable", disclaimer=S.DISCLAIMER[lang])
+    parts = (await request.form()).multi_items()  # already parsed; in memory only
+    if sum(isinstance(value, FormFile) for _, value in parts) > 1:
+        raise ApiError("too_many_images", disclaimer=S.DISCLAIMER[lang])
     data = await _read_upload(file, services.settings)
     image = _read_image(data, services.settings)
     try:

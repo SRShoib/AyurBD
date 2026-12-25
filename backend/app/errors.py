@@ -30,6 +30,9 @@ ERRORS: dict[str, tuple[int, str, str]] = {
                    "অনুরোধটি সম্পন্ন করা যায়নি।"),
     "unavailable": (503, "This service is not available right now.",
                     "এই সেবাটি এখন পাওয়া যাচ্ছে না।"),
+    # the researcher's wording, 2026-12-21
+    "too_many_images": (422, "Please send one leaf photo at a time.",
+                        "অনুগ্রহ করে একবারে একটি পাতার ছবি দিন।"),
     "file_too_large": (413, "The image file is too large.", "ছবির ফাইলটি অনেক বড়।"),
     "unsupported_image": (415, "Please send a JPEG, PNG or WebP photo.",
                           "অনুগ্রহ করে JPEG, PNG বা WebP ছবি দিন।"),

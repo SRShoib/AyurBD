@@ -8,6 +8,7 @@ import os
 from fastapi import APIRouter, Request
 
 from backend.app.errors import ApiError, documented
+from backend.app.plant.flow import PHOTO_PRIVACY
 from backend.app.rag import safety as S
 from backend.app.rag.models import Lang
 from backend.app.schemas import ChecklistBox, FormInfo, RemedyRequest, RemedyResponse
@@ -50,6 +51,7 @@ def form_info(request: Request, lang: Lang = "en") -> FormInfo:
         raise _refused("unavailable", lang)
     boxes = [ChecklistBox(id=c.id, en=c.en, bn=c.bn) for c in services.remedy.rules.checklist]
     return FormInfo(checklist=boxes, privacy_notice=privacy_notice(services, lang),
+                    photo_privacy_notice=PHOTO_PRIVACY[lang],
                     max_query_chars=services.settings.max_query_chars)
 
 

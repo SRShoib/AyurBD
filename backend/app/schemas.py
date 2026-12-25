@@ -63,6 +63,8 @@ class FormInfo(BaseModel):
     checklist: list[ChecklistBox]
     #: null when no question leaves the server
     privacy_notice: str | None = None
+    #: what happens to a plant photo, for the upload form
+    photo_privacy_notice: str
     max_query_chars: int
 
 

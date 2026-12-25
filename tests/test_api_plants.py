@@ -6,19 +6,23 @@ from __future__ import annotations
 import io
 import json
 import logging
+import os
 import re
+import tempfile
 
 import pytest
 from fastapi.testclient import TestClient
 from PIL import Image
+from starlette.formparsers import MultiPartParser
 
 from backend.app.main import HideQuery, create_app
-from backend.app.plant.flow import PlantService
+from backend.app.plant.flow import PHOTO_PRIVACY, PlantService
 from backend.app.plant.gate import GateResult
 from backend.app.plant.lookup import PlantLookup
 from backend.app.rag import safety as S
 from backend.app.services import Services
 from backend.app.settings import Settings
+from backend.app.uploads import body_limit
 from tests.rag_fixtures import mini_pipeline
 
 #: amounts and dose field names that must never leave these endpoints
@@ -206,3 +210,59 @@ def test_the_access_log_loses_the_query_string():
     record = logging.LogRecord("uvicorn.access", logging.INFO, "", 0, "%s %s %s %s %s",
                                ("h", "GET", "/api/diseases/search?q=private", "1.1", 200), None)
     assert HideQuery().filter(record) and "private" not in record.getMessage()
+
+
+def test_two_photos_are_refused_and_none_is_looked_at(setup):
+    client, fakes = setup
+    seen = []
+    real = fakes.gate
+    client.app.state.services.plants.gate = lambda image: seen.append(1) or real(image)
+    for second in ("file", "file2"):  # a repeated field, or another one
+        reply = client.post("/api/identify", data={"lang": "bn"},
+                            files=[("file", ("a.jpg", photo())), (second, ("b.jpg", photo()))])
+        assert reply.status_code == 422
+        error = reply.json()["error"]
+        assert error["code"] == "too_many_images" and "একটি পাতার ছবি" in error["message_bn"]
+    assert not seen
+    assert identify(client).status_code == 200 and seen == [1]
+
+
+def test_the_reply_and_the_form_say_what_happens_to_the_photo(setup):
+    client, _ = setup
+    assert identify(client).json()["privacy_notice"] == PHOTO_PRIVACY["en"]
+    assert identify(client, lang="bn").json()["privacy_notice"] == PHOTO_PRIVACY["bn"]
+    form = client.get("/api/remedy/checklist", params={"lang": "bn"}).json()
+    assert form["photo_privacy_notice"] == PHOTO_PRIVACY["bn"]
+
+
+def test_a_photo_is_never_written_to_disk_or_logged(setup, tmp_path, monkeypatch, caplog):
+    client, _ = setup
+    old = client.app.state.services
+    app = create_app(Services(Settings(max_upload_mb=5), kb=old.kb, remedy=old.remedy,
+                              lookup=old.lookup, plants=old.plants))
+    work, temp = tmp_path / "work", tmp_path / "temp"
+    work.mkdir()
+    temp.mkdir()
+    monkeypatch.chdir(work)
+    monkeypatch.setattr(tempfile, "tempdir", str(temp))
+    rolled = []
+    monkeypatch.setattr(tempfile.SpooledTemporaryFile, "rollover", lambda self: rolled.append(1))
+    noisy = io.BytesIO()
+    Image.frombytes("RGB", (900, 900), os.urandom(900 * 900 * 3)).save(noisy, format="PNG")
+    assert len(noisy.getvalue()) > 2 * 1024 * 1024  # over the parser's own 1 MB spool limit
+    with TestClient(app) as big, caplog.at_level(logging.DEBUG):
+        reply = big.post("/api/identify", files={"file": ("secretname.png", noisy.getvalue())})
+    assert reply.status_code == 200
+    assert not rolled and not list(work.iterdir()) and not list(temp.iterdir())
+    assert "secretname" not in caplog.text
+
+
+def test_a_request_over_the_body_limit_is_refused_before_it_is_parsed(setup):
+    client, _ = setup  # max_upload_mb=0.05: the whole request may be three times that
+    reply = identify(client, data=b"x" * (body_limit(0.05) + 1))
+    assert reply.status_code == 413 and reply.json()["error"]["code"] == "file_too_large"
+
+
+def test_the_app_keeps_uploads_in_memory():
+    create_app(Services(Settings()))
+    assert MultiPartParser.spool_max_size == body_limit(Settings().max_upload_mb)
