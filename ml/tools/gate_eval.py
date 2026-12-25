@@ -91,6 +91,25 @@ def summarise(statuses: Sequence[str]) -> dict:
                                                           reached)}}
 
 
+def by_category(predictions: Sequence[dict], category: dict[str, str]) -> dict:
+    """The non-plant replies summarised per category of the manifest."""
+    statuses: dict[str, list[str]] = {}
+    for row in predictions:
+        statuses.setdefault(category[row["file"]], []).append(row["status"])
+    return {name: summarise(statuses[name]) for name in sorted(statuses)}
+
+
+def xray_replies(statuses: Sequence[str]) -> dict:
+    """What the X-rays and scans got: the right reply, another rejection, or through the gate."""
+    n, c = len(statuses), Counter(statuses)
+    gate = c.get("medical_image", 0) + c.get("not_leaf", 0) + c.get("close_photo", 0)
+    return {"medical_reply": rate(c.get("medical_image", 0), n),
+            "not_a_leaf": rate(c.get("not_leaf", 0), n),
+            "close_photo": rate(c.get("close_photo", 0), n),
+            "reached_species_model": rate(n - gate, n),
+            "given_a_species": rate(c.get("identified", 0), n)}
+
+
 def select_test(rows: list[dict], targets: dict, accept_shortfall: bool
                 ) -> tuple[dict[str, list[dict]], dict]:
     """The reviewed test rows per set, and the counts against the targets. Refuses a set that
@@ -139,9 +158,11 @@ def table(results: dict) -> str:
              f"{results['threshold']:.4f}. The app's open-set score, max softmax, was chosen "
              "after test results had been seen; max cosine remains the main score of the study.",
              "", "95 % intervals: Wilson; for the known-species leaves, a bootstrap over groups "
-                 "of near-copies.", "",
-             "| images | close photo asked | not a leaf | leaf unclear | unknown plant | "
-             "given a species | stopped in all |", "|---|---|---|---|---|---|---|"]
+                 "of near-copies (a bootstrap share of 0 or 1 gets a "
+                 "zero-width interval: read it as none or all seen, not as certain).", "",
+             "| images | close photo asked | not a leaf | medical reply | leaf unclear | "
+             "unknown plant | given a species | stopped in all |",
+             "|---|---|---|---|---|---|---|---|"]
     for key, name in present:
         row = results["sets"][key]
         lines.append(f"| {name} | "
@@ -154,6 +175,18 @@ def table(results: dict) -> str:
     if "known_correct" in results:
         lines += ["", f"Known-species test leaves given the right species: "
                       f"{cell(results['known_correct'])}."]
+    if results.get("non_plant_by_category"):
+        lines += ["", "Images that are not plants, by category (about 20 each, so the intervals "
+                      "are wide):", "",
+                  "| category | stopped by the gate | stopped in all | given a species |",
+                  "|---|---|---|---|"]
+        for name, row in results["non_plant_by_category"].items():
+            lines.append(f"| {name} | {cell(row['stages']['gate'])} | {cell(row['stopped'])} | "
+                         f"{cell(row['identified'])} |")
+    if results.get("xray"):
+        lines += ["", "X-rays and scans:", "", "| reply | share |", "|---|---|"]
+        lines += [f"| {name.replace('_', ' ')} | {cell(value)} |"
+                  for name, value in results["xray"].items()]
     lines += ["", "The known-species leaves are the main test split, which was already used to "
                   "evaluate the model and holds near-copies of training images: the share let "
                   "through is probably higher than for new users' photos.",
@@ -253,6 +286,11 @@ def main(argv: list[str] | None = None) -> None:
                    for name, v in sets.items()}
     predictions["known"] = run_set(service.identify, [Path(p) for p in known["src_path"]])
     summaries = {k: summarise([r["status"] for r in v]) for k, v in predictions.items()}
+    category = {(ROOT / r["file"]).as_posix(): r["category"] for r in sets.get("non_plant", [])}
+    for row in predictions.get("non_plant", []):
+        row["category"] = category[row["file"]]
+    per_category = by_category(predictions.get("non_plant", []), category)
+    xray = [r["status"] for r in predictions.get("non_plant", []) if r["category"] == "xray"]
     statuses = [r["status"] for r in predictions["known"]]
     group = known["group"].to_numpy()
     for status in (*STATUSES, "stopped"):
@@ -268,7 +306,8 @@ def main(argv: list[str] | None = None) -> None:
                "known_split_sha256": _sha256(settings.checkpoint_dir / (
                    "split_val.csv" if a.dry_run_dev else "split_test.csv")),
                "environment": environment(settings, service), "sets": summaries,
-               "known_correct": known_correct}
+               "known_correct": known_correct, "non_plant_by_category": per_category,
+               "xray": xray_replies(xray) if xray else None}
     out = DRY_OUT if a.dry_run_dev else OUT
     out.mkdir(parents=True, exist_ok=True)
     (out / "results.json").write_text(json.dumps(results, indent=2), encoding="utf-8")

@@ -135,10 +135,10 @@ def test_calibration_stops_once_test_images_are_listed():
 
 def test_nothing_is_frozen_after_the_test_or_without_an_attempt(tmp_path):
     scored = tmp_path / "gate.md"
-    C.refuse_after_test([scored])
+    C.refuse_after_test([scored], listed=[])
     scored.write_text("x", encoding="utf-8")
     with pytest.raises(SystemExit):
-        C.refuse_after_test([scored])
+        C.refuse_after_test([scored], listed=[])
     for name, sha in (("1", "old"), ("2", "new"), ("3", "old")):
         (tmp_path / name).mkdir()
         (tmp_path / name / "results.json").write_text(f'{{"gate_sha256": "{sha}", "n": {name}}}',
@@ -193,3 +193,19 @@ def test_rates_are_given_per_stage_and_the_table_shows_them():
                     "known_correct": E.rate(1, 2)})
     assert "not a plant" in text and "stopped in all" in text and "after test results" in text
     assert "(1/2)" in text
+
+
+def test_non_plant_replies_are_given_per_category_and_x_rays_by_reply():
+    rows = [{"file": "a", "status": "medical_image"}, {"file": "b", "status": "not_leaf"},
+            {"file": "c", "status": "identified"}]
+    per = E.by_category(rows, {"a": "xray", "b": "xray", "c": "food"})
+    assert per["xray"]["stages"]["gate"]["k"] == 2 and per["food"]["identified"]["k"] == 1
+    xray = E.xray_replies(["medical_image", "medical_image", "not_leaf", "unknown_plant"])
+    assert (xray["medical_reply"]["k"], xray["not_a_leaf"]["k"]) == (2, 1)
+    assert xray["reached_species_model"]["k"] == 1 and xray["given_a_species"]["k"] == 0
+    out = E.summarise(["medical_image", "identified"])
+    text = E.table({"t_leaf": 0.1, "threshold": 0.94, "sets": {"non_plant": out},
+                    "non_plant_by_category": per, "xray": xray})
+    main_table = [line for line in text.splitlines() if line.startswith("|")][:3]
+    assert len({line.count("|") for line in main_table}) == 1  # as many headers as columns
+    assert "| food |" in text and "| medical reply |" in text
