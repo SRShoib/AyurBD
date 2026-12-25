@@ -468,3 +468,8 @@ def test_numbers_in_bangla_score_lines_are_bangla_and_source_ids_are_not() -> No
     assert bangla_rule("+2 plants found in Bangladesh (100% of ingredients)") == (
         "+২ উপাদানের ১০০% বাংলাদেশে পাওয়া যায়")
     assert bangla_rule("+3 listed in APB_BD_V4") == "+৩ APB_BD_V4-এ তালিকাভুক্ত"
+
+
+def test_a_species_hidden_on_plant_pages_is_not_a_folk_use_either(tmp_path, monkeypatch) -> None:
+    monkeypatch.setattr(S, "load_hidden_species", lambda: frozenset({"terminalia chebula"}))
+    assert ask(mini_pipeline(tmp_path, FakeLLM()), "constipation").traditional == []

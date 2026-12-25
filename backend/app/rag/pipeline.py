@@ -27,7 +27,7 @@ from backend.app.rag.models import (
 from backend.app.rag.postcheck import check, formulation_names
 from backend.app.rag.prompt import PROMPT_VERSION, RagAnswer, build_prompt, cached_structured
 from backend.app.rag.resolve import Candidate, Resolution, Resolver
-from backend.app.rag.retrieve import hazardous_plants, retrieve
+from backend.app.rag.retrieve import hazardous_plants, plants_named, retrieve
 from backend.app.rag.template import code_explanation, code_overview, render_text
 from kb.disease_names import name_strings, normalise
 from kb.safety.dose_display import CHILD_CAUTION_ID, PATIENT_DETAILS_MESSAGE, localise
@@ -64,7 +64,9 @@ class RemedyPipeline:
         self.red_flag_system = build_system()
         self.rules = S.SafetyRules.load(kb.red_flag_diseases(), kb.formulations)
         self.rules = replace(self.rules, red_flag_diseases=self.rules.current_red_flags(kb))
-        self.hazardous = hazardous_plants(kb, self.rules.hazards)
+        #: plants left out of the folk uses: hazard-listed, and the reviewed species list
+        self.folk_excluded = (hazardous_plants(kb, self.rules.hazards)
+                              | plants_named(kb, S.load_hidden_species()))
         self.condition_names = frozenset(
             k for d in kb.diseases.values() for n in name_strings(d)
             if len(k := normalise(n.text)) >= 5)
@@ -137,7 +139,7 @@ class RemedyPipeline:
             flags = self.rules.check_query(disease.name, lang).messages
             return self._see_doctor(base, lang, list(flags),
                                     option.model_copy(update={"red_flag": True}))
-        found = retrieve(self.kb, disease.disease_ids, hazardous=self.hazardous,
+        found = retrieve(self.kb, disease.disease_ids, hazardous=self.folk_excluded,
                          max_bd=self.config.max_bd, max_other=self.config.max_other,
                          max_traditional=self.config.max_traditional)
         split = [S.split_indian(c) for r in found.bd_recommended
@@ -209,8 +211,10 @@ class RemedyPipeline:
 
 def load_pipeline(*, use_llm: bool = True, allow_unreviewed: bool = False,
                   cache_dir: Path | None = DEFAULT_CACHE,
-                  red_flag_check: bool | None = None) -> RemedyPipeline:
-    """Build the pipeline from the KB, the index, `config.yaml` and `.env`."""
+                  red_flag_check: bool | None = None, llm_timeout: float | None = None,
+                  llm_max_retries: int | None = None) -> RemedyPipeline:
+    """Build the pipeline from the KB, the index, `config.yaml` and `.env`. `llm_timeout` and
+    `llm_max_retries` replace the client's own limits (the web API passes short ones)."""
     from kb.embed import TransformerEmbedder
     from kb.index import DISEASES, open_collection
     from kb.store import load_kb
@@ -228,7 +232,8 @@ def load_pipeline(*, use_llm: bool = True, allow_unreviewed: bool = False,
     llm = from_env(reasoning_effort=config.llm_reasoning_effort,
                    service_tier=config.llm_service_tier,
                    max_output_tokens=config.llm_max_output_tokens,
-                   max_retries=config.llm_max_retries) if use_llm else None
+                   max_retries=config.llm_max_retries if llm_max_retries is None
+                   else llm_max_retries, timeout=llm_timeout) if use_llm else None
     return RemedyPipeline(kb, resolver, llm, config,
                           cache_dir=cache_dir, allow_unreviewed=allow_unreviewed,
                           red_flag_check=red_flag_check)

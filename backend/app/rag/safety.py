@@ -62,9 +62,12 @@ from kb.store import KnowledgeBase
 
 #: the red flag a "yes" to pregnancy or breastfeeding raises
 PREGNANCY_FLAG_ID = "pregnancy_breastfeeding"
+#: what the plant pages hide; `species` also applies to the remedy answer's folk uses
+USE_FLAGS_PATH = Path("kb/safety/plant_use_flags.yaml")
+#: the safety files the plant pages read
+PLANT_REVIEW_FILES = (RED_FLAGS_PATH, HAZARDS_PATH, USE_FLAGS_PATH)
 #: researcher-reviewed files the app depends on; each must say `reviewed: true`
-REVIEW_FILES = (RED_FLAGS_PATH, HAZARDS_PATH,
-                Path("kb/config/disease_names_bn.yaml"), GROUPS_PATH)
+REVIEW_FILES = (*PLANT_REVIEW_FILES, Path("kb/config/disease_names_bn.yaml"), GROUPS_PATH)
 
 DISCLAIMER = {
     "en": "This is not medical advice. Consult a registered Ayurvedic practitioner or a doctor.",
@@ -101,6 +104,12 @@ NO_RECORDS = {
 
 class NotReviewedError(RuntimeError):
     """A safety file has not been reviewed by the researcher."""
+
+
+def load_hidden_species(path: Path = USE_FLAGS_PATH) -> frozenset[str]:
+    """The species (casefolded scientific names) no use is listed for."""
+    data = yaml.safe_load(path.read_text(encoding="utf-8"))
+    return frozenset(s.casefold() for s in data["species"])
 
 
 def unreviewed(paths: Sequence[Path] = REVIEW_FILES) -> list[str]:
@@ -226,10 +235,10 @@ class SafetyRules:
                            red_flag_diseases=self.red_flag_diseases,
                            external_type=f.external_type,
                            composition_unknown=self._composition_unknown(f),
-                           mineral=self._mineral(f),
+                           mineral=self.mineral(f),
                            patient_incomplete=bool(check.missing))
 
-    def _mineral(self, f: Formulation) -> bool:
+    def mineral(self, f: Formulation) -> bool:
         """A metal or mineral preparation, itself or by a confirmed match."""
         complete = self.partial is not None and ingredient_list(f, self.partial) == "complete"
         return f.id in self.links.mineral or is_mineral(f, ingredients_complete=complete)

@@ -71,6 +71,7 @@ BENCH_RESULTS = RUNS / "embed_bench" / "results.json"
 #: the files whose content decides what the pipeline says; hashed into every result
 PIPELINE_FILES = tuple(Path("backend/app/rag").glob("*.py")) + (
     Path("kb/safety/red_flags.yaml"), Path("kb/safety/hazards.yaml"),
+    Path("kb/safety/plant_use_flags.yaml"),
     Path("kb/safety/dose_display.py"), Path("kb/config/disease_groups.yaml"),
     Path("kb/safety/contents.py"), Path("kb/config/composition_sort.csv"),
     Path("kb/compound_links.py"), Path("kb/config/compound_links.csv"),

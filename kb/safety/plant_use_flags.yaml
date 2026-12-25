@@ -1,0 +1,189 @@
+# Listed plant uses that are never shown on a plant page or with an identified plant, because they
+# name a condition that needs a doctor or an effect on pregnancy. Applied on top of the query red
+# flags (red_flags.yaml). `species` also leaves those plants out of the remedy answer's folk uses
+# (added 2026-12-25, after the evaluation). It can only hide, never show.
+#
+# Added after the safety review of 2026-12-20; extended by the researcher (2026-12-20, 2026-12-21,
+# 2026-12-25). Version 5 adds the fixes of the second safety review (stems, species and the
+# `reassurance` patterns); `reviewed` is true once the researcher has checked them.
+# `python -m backend.app.plant.lookup` lists every use as shown or hidden and every contraindication
+# sentence that is left out or shortened.
+# Uses naming diabetes or high blood pressure stay shown, with a note about prescribed medicine
+# (backend/app/plant/lookup.py).
+version: 5
+reviewed: true
+
+# matched anywhere in the use text
+stems:
+  # pregnancy
+  - abort
+  - ecbolic
+  - emmenagog
+  - contracept
+  - miscarr
+  - eclamps
+  - embryo
+  - embrayo
+  - pregnan
+  - delivery
+  - childbirth
+  - child birth
+  - child-birth
+  # serious infections
+  - phthis
+  - pthisis
+  - consumption
+  - tubercu
+  - ksaya
+  - pulmonary cavit
+  - malari
+  - diphther
+  - typhoid
+  - cholera
+  - small-pox
+  - smallpox
+  - small pox
+  - tetanus
+  - meningit
+  - pneumon
+  - lepro
+  - venereal
+  - gonorr
+  - syphil
+  - blood dysentery
+  # bites and poisons
+  - hydrophobia
+  - rabies
+  - scorpion
+  - venom
+  - snake
+  - sarpa
+  - vrscik
+  - poisonous animal
+  # heart, blood, organs
+  - cardiac
+  - angina
+  - hrdro
+  - bleeding
+  - haemorrhag
+  - hemorrhag
+  - raktapitta
+  - nephr
+  - renal
+  - kidney disease
+  - kidney complaint
+  - kidney trouble
+  - liver
+  - hepat
+  - cirrh
+  - cirorh
+  - scleros
+  - dropsy
+  - anasarca
+  # cancer, nerves, mind, abdomen
+  - cancer
+  - tumor
+  - tumour
+  - malignant
+  - paralys
+  - epilep
+  - insanity
+  - madness
+  - appendic
+  # added by the researcher, 2026-12-20
+  - narcotic
+  - uterine sedative
+  - chest disease
+  - hydrocele
+  - elephantiasis
+  - uterine stimulant
+  - gravid uterus
+  - filaria
+  # added by the researcher, 2026-12-25
+  - jaundice
+  - stroke
+  - hemipleg
+  - apoplex
+  - convuls
+  - seizure
+  - unconscious
+  - coma
+  - gangren
+  - infertil
+  - sterility
+  # second safety review, 2026-12-25
+  - paraly
+  - cardio
+  - dyspn
+  - paludism
+  - leismonia
+  - anthrax
+  - jundice
+  - blenorrh
+  - gleet
+  - anuria
+  - navel
+  - inflammations of the lungs
+  - pleurisy
+  - marasmus
+  - fractured
+  - antidote
+  - alexiteric
+  - alexipharm
+  - visha
+  - visaroga
+  - kshaya
+  - post natal
+  - post-natal
+  - galactag
+  - galactog
+  - gatactag
+  - lactagog
+  - lactopenia
+  - blindness
+  - delirium
+
+# matched as whole words only (heartburn is not heart)
+# (hiv as a stem also matched "Sandhivata", joint pain)
+words: [heart, mania, sting, stings, bite, bites, rabid, visa, labour, hiv]
+
+# species whose listed uses are all hidden, with the practitioner warning
+# (Papaver somniferum is also on the hazard list's opium entry)
+species:
+  - Papaver somniferum
+  # second safety review, 2026-12-25: poisonous or narcotic plants that showed uses with no warning
+  - Atropa belladonna
+  - Croton tiglium
+  - Cannabis sativa
+  - Digitalis purpurea
+  - Nicotiana tabacum
+  - Nicotiana rustica
+  - Jatropha curcas
+  - Jatropha gossypifolia
+
+# A contraindication entry is a warning. Parts of it that instead say the plant is safe, has no
+# side effects or helps a treatment are left out (only that clause; the warnings around it stay,
+# and an omission shows as "…"). Regular expressions, matched without case.
+reassurance:
+  - '\bsafe\b'
+  - 'level of safety'
+  - '\bnon[- ]?toxic\b'
+  - 'without any toxicity'
+  - '\bwell tolerated\b'
+  - '\bno(t known)? (any |known |such )*(side[- ]?effects?|adverse effects?)'
+  - '\bno (general )?precautions'
+  - '\bno known yet\b'
+  - '^not known\.?$'
+  - 'no (signs? of )?(toxic|toxicity|mortality|lethal effect|mutagenic)'
+  - 'not produce any toxic'
+  - 'did not show any change'
+  - 'not mutagenic'
+  - 'non-lethal'
+  - 'no significant alteration'
+  - '\b(LD|ED) ?50\b'
+  - 'side[- ]effects? [^.]*(\brare\b|extremely low)'
+  - 'unlikely to cause'
+  - 'highly indicated'
+  - 'superior functional'
+  - '\bbeneficial\b'
+  - 'enhanced [a-z-]+ activity'

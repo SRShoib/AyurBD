@@ -3,7 +3,8 @@
 - `bd_recommended`: a Bangladeshi official source gives the formulation for this disease.
 - `other`: every other formulation listed for it ("for information").
 - `traditional`: MPBD folk uses whose ailment is one of the disease's names, kept apart from
-  the classical formulations. Plants the hazard list marks are left out.
+  the classical formulations. Plants the hazard list marks, and the species of
+  `plant_use_flags.yaml`, are left out.
 Per formulation only the entries for this disease (or not tied to a disease) are kept, one per
 source, never merged.
 """
@@ -83,6 +84,11 @@ def hazardous_plants(kb: KnowledgeBase, hazards: list[Hazard]) -> frozenset[str]
                if i.plant_id and i.hazard_ids}
     named = {p.id for p in kb.plants.values() if find_hazards(p.scientific_name, hazards)}
     return frozenset(flagged | named)
+
+
+def plants_named(kb: KnowledgeBase, species: frozenset[str]) -> frozenset[str]:
+    """Ids of the plants whose scientific name is in `species` (casefolded)."""
+    return frozenset(p.id for p in kb.plants.values() if p.scientific_name.casefold() in species)
 
 
 def _traditional(kb: KnowledgeBase, disease_ids: tuple[str, ...], excluded: frozenset[str]

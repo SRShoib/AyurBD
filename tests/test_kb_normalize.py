@@ -15,6 +15,7 @@ from kb.normalize import (
 from kb.safety.hazards import load_hazards
 from kb.safety.red_flags import load_red_flags
 from kb.schema import Disease, Formulation, Ingredient, SourceRef
+from kb.textnorm import translit_key
 
 HAZARDS = load_hazards()
 
@@ -87,7 +88,26 @@ def test_ingredient_plant_links_need_an_explicit_name() -> None:
     assert link_ingredient("Amoloki (Emblica officinalis)", sci, names) == ("P0001",
                                                                             "scientific name")
     assert link_ingredient("Tulsi leaf", sci, names) == (None, "ambiguous")
-    assert link_ingredient("Shuddha Parada", sci, names) == (None, "unresolved")
+    assert link_ingredient("Shuddha Parada", sci, names) == (None, "mineral")
+
+
+def test_name_variants_show_the_first_name_in_sorted_order() -> None:
+    """A set has no fixed order, so the displayed spelling comes from the sorted names."""
+    ids = {"F0001": {"Gulancha (Tinospora cordifolia)", "Gulancha ( Tinospora cordifolia)"},
+           "F0002": {"Guloncha (Tinospora cordifolia)"}}
+    auto = link_variants(ids, {"merge": [], "never_merge": []}).auto
+    assert auto == [("F0001", "Gulancha ( Tinospora cordifolia)", "F0002",
+                     "Guloncha (Tinospora cordifolia)")]
+
+
+def test_metal_names_are_not_matched_to_plants() -> None:
+    sci = {"aquilaria malaccensis": "P0700"}
+    names = {translit_key("Loha"): {"P0700"}, translit_key("Vanga"): {"P0704"}}
+    assert link_ingredient("Loha (Iron)", sci, names) == (None, "mineral")
+    assert link_ingredient("Vanga (Tin)", sci, names) == (None, "mineral")
+    # a printed scientific name still links: there the line does mean the plant
+    assert link_ingredient("Loha (Aquilaria malaccensis)", sci, names) == ("P0700",
+                                                                          "scientific name")
 
 
 def test_disease_red_flag_and_grayu_mesh() -> None:

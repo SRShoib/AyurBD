@@ -129,3 +129,29 @@ User-facing Bangla added or changed in Phase 4 (since commit 2c53485).
 |---|---|---|---|
 | 80 | বাংলাদেশে উপযোগিতা (কেন সুপারিশ) | Suitability in Bangladesh (why recommended) | Bangladesh recommendations (the researcher's wording) |
 | 81 | বাংলাদেশে উপযোগিতা | Suitability in Bangladesh | "for information" preparations: the same without "why recommended", which would read as a recommendation (approved 2026-12-20) |
+
+# Phase 5 (web API)
+
+**Checked by the researcher, 2026-12-20:** rows 1, 17 and 18 changed to the wording below, row 19 added with the researcher's wording, all others approved as they were. The four photo replies in `backend/app/plant/flow.py` are not listed: they are the researcher's own wording (2026-12-20).
+
+| # | Where | Bangla | English |
+|---|---|---|---|
+| 1 | `remedy.py`, privacy notice | নিরাপত্তা যাচাইয়ের জন্য আপনার প্রশ্নটি {provider}-এর কাছে পাঠানো হয়। অনুগ্রহ করে নাম, ফোন নম্বর বা ঠিকানা লিখবেন না। | Your question is sent to {provider} for a safety check. Please do not write your name, phone number or address. |
+| 2 | `lookup.py`, official source label | প্রস্তুতিটি বাংলাদেশের সরকারি সূত্রে তালিকাভুক্ত | Preparation listed by a Bangladeshi official source |
+| 3 | `lookup.py`, Bangladeshi source label | প্রস্তুতিটি বাংলাদেশি সূত্রে তালিকাভুক্ত | Preparation listed by a Bangladeshi source |
+| 4 | `lookup.py`, Indian source label | ভারতীয় সূত্র: কেবল তথ্যের জন্য, বাংলাদেশের সুপারিশ নয় | Indian source: for information only, not the Bangladesh recommendation |
+| 5 | `lookup.py`, folk-use label (same as Phase 4) | বাংলাদেশে প্রচলিত লোকজ ব্যবহার | traditional use in Bangladesh |
+| 6 | `lookup.py`, toxic plant warning | এই উদ্ভিদটি বিষাক্ত উদ্ভিদের তালিকায় আছে। নিজে থেকে এটি খাবেন না। | This plant is on the list of toxic plants. Do not take it on your own. |
+| 7 | `lookup.py`, hidden-uses note | তালিকাভুক্ত কিছু ব্যবহার দেখানো হয়নি। গুরুতর সমস্যায় ডাক্তার দেখান। | Some listed uses are not shown. For a serious condition, see a doctor. |
+| 8 | `errors.py`, invalid_request | অনুরোধটি সঠিক নয়। অনুগ্রহ করে ঘরগুলো পরীক্ষা করুন। | The request is not valid. Please check the fields. |
+| 9 | `errors.py`, query_too_long | লেখাটি অনেক বড়। | The text is too long. |
+| 10 | `errors.py`, unknown_sign | ফর্মটি একটি অজানা জরুরি লক্ষণ পাঠিয়েছে। পাতাটি আবার লোড করুন। | The form sent an emergency box that does not exist. Reload the page. |
+| 11 | `errors.py`, not_found | পাওয়া যায়নি। | Not found. |
+| 12 | `errors.py`, method_not_allowed | এই পদ্ধতি এখানে ব্যবহার করা যায় না। | This method is not allowed here. |
+| 13 | `errors.py`, http_error | অনুরোধটি সম্পন্ন করা যায়নি। | The request could not be processed. |
+| 14 | `errors.py`, unavailable | এই সেবাটি এখন পাওয়া যাচ্ছে না। | This service is not available right now. |
+| 15 | `errors.py`, file_too_large | ছবির ফাইলটি অনেক বড়। | The image file is too large. |
+| 16 | `errors.py`, unsupported_image | অনুগ্রহ করে JPEG, PNG বা WebP ছবি দিন। | Please send a JPEG, PNG or WebP photo. |
+| 17 | `errors.py`, image_dimensions | ছবিটির মাপ খুব ছোট বা খুব বড়, তাই পড়া যাচ্ছে না। | The image is too small or too large to be read. |
+| 18 | `errors.py`, internal_error | কিছু একটা সমস্যা হয়েছে। আবার চেষ্টা করুন। | Something went wrong. Please try again. |
+| 19 | `lookup.py`, medicine note on diabetes and blood-pressure uses | আপনার চলমান ওষুধ বন্ধ করবেন না; ডাক্তারের পরামর্শ নিন। | Do not stop your prescribed medicine; ask your doctor. |

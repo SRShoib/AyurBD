@@ -116,12 +116,13 @@ class OpenAIClient:
     def __init__(self, model: str, client: Any | None = None, *,
                  reasoning_effort: str | None = None, service_tier: str | None = None,
                  max_output_tokens: int | None = None,
-                 max_retries: int | None = None) -> None:
+                 max_retries: int | None = None, timeout: float | None = None) -> None:
         if client is None:
             from openai import OpenAI  # imported lazily: tests use a fake client
 
+            limits = {"max_retries": max_retries, "timeout": timeout}
             # reads OPENAI_API_KEY from the environment
-            client = OpenAI() if max_retries is None else OpenAI(max_retries=max_retries)
+            client = OpenAI(**{k: v for k, v in limits.items() if v is not None})
         self.client = client
         self.model = model
         self.reasoning_effort = reasoning_effort

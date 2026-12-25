@@ -1,0 +1,139 @@
+{
+  "gate_sha256": "07c70d504ce57818",
+  "t_leaf": 0.7852613855615033,
+  "keep_target": 0.99,
+  "C": 10.0,
+  "natural_weight": 4.0,
+  "classes": [
+    "leaf",
+    "whole_plant",
+    "medical",
+    "other"
+  ],
+  "training_images": {
+    "paper leaves": 2946,
+    "natural-background leaves": 135,
+    "whole plants": 297,
+    "medical": 53,
+    "other": 312
+  },
+  "validation": {
+    "n": 2862,
+    "kept": 0.9902166317260657,
+    "split_sha256": "332a4845615ad6c5b2864ff513de06110d014f2742c30780044a81eaf36fed67"
+  },
+  "cross_validated": {
+    "other: animals (category held out)": {
+      "n": 41,
+      "leaf": 1,
+      "whole_plant": 9,
+      "medical": 2,
+      "not_leaf": 29
+    },
+    "other: documents (category held out)": {
+      "n": 55,
+      "leaf": 0,
+      "whole_plant": 0,
+      "medical": 0,
+      "not_leaf": 55
+    },
+    "other: drawings (category held out)": {
+      "n": 36,
+      "leaf": 0,
+      "whole_plant": 0,
+      "medical": 3,
+      "not_leaf": 33
+    },
+    "other: food (category held out)": {
+      "n": 29,
+      "leaf": 4,
+      "whole_plant": 0,
+      "medical": 1,
+      "not_leaf": 24
+    },
+    "other: objects (category held out)": {
+      "n": 74,
+      "leaf": 0,
+      "whole_plant": 1,
+      "medical": 0,
+      "not_leaf": 73
+    },
+    "other: people (category held out)": {
+      "n": 31,
+      "leaf": 0,
+      "whole_plant": 0,
+      "medical": 0,
+      "not_leaf": 31
+    },
+    "other: rooms (category held out)": {
+      "n": 21,
+      "leaf": 1,
+      "whole_plant": 0,
+      "medical": 0,
+      "not_leaf": 20
+    },
+    "other: vehicles (category held out)": {
+      "n": 25,
+      "leaf": 0,
+      "whole_plant": 0,
+      "medical": 0,
+      "not_leaf": 25
+    },
+    "X-rays and scans (5-fold, source category held out)": {
+      "n": 53,
+      "leaf": 0,
+      "whole_plant": 0,
+      "medical": 46,
+      "not_leaf": 7
+    },
+    "whole plants (5-fold, taxa held out)": {
+      "n": 297,
+      "leaf": 47,
+      "whole_plant": 245,
+      "medical": 0,
+      "not_leaf": 5
+    },
+    "natural-background leaves (5-fold, taxa held out)": {
+      "n": 135,
+      "leaf": 65,
+      "whole_plant": 70,
+      "medical": 0,
+      "not_leaf": 0
+    }
+  },
+  "end_to_end": {
+    "other": {
+      "n": 312,
+      "reach": 6,
+      "unclear": 2,
+      "shown": 0
+    },
+    "medical": {
+      "n": 53,
+      "reach": 0,
+      "unclear": 0,
+      "shown": 0
+    },
+    "whole": {
+      "n": 297,
+      "reach": 47,
+      "unclear": 12,
+      "shown": 0
+    },
+    "natural": {
+      "n": 135,
+      "reach": 65,
+      "unclear": 10,
+      "shown": 1
+    }
+  },
+  "development_images_sha256": "ea2d6b9a85a4fc4d0c7f5f09b0c34fde8b09b006d4cb1e15d1ec9c4574449e43",
+  "provenance": {
+    "open_set_threshold": 0.9441221952438354,
+    "species_cache_key": "4ed46c7e67cc17b9",
+    "checkpoint_dir": "runs/final/proto_aug_s1",
+    "cv_folds": "GroupKFold(5), deterministic; held-out categories for non-plant",
+    "git_commit": "52b66467ffcb731389e109a376b4d82647063f08"
+  },
+  "natural_weight_rule": "docs/PLAN.md, Phase 5: rule for choosing the weight"
+}

@@ -18,7 +18,8 @@
    English description of the Ayurvedic name becomes a synonym.
 4. Ingredients are linked to Plant records only through an explicit name: a printed
    scientific name (in brackets) matching a plant or a synonym, or a plant name that maps to
-   exactly one plant. Everything else stays unlinked (`kb/reports/unresolved_plants.csv`).
+   exactly one plant; a metal or mineral name is never linked by name. Everything else stays
+   unlinked (`kb/reports/unresolved_plants.csv`).
 5. Diseases get Bangla search names from `kb/config/disease_names_bn.yaml` (drafted, to be
    reviewed by the researcher; search vocabulary only, not used for red flags).
 
@@ -39,6 +40,7 @@ import yaml
 
 from kb.compound_links import confirmed_pairs
 from kb.config import KBConfig, load_config
+from kb.safety.contents import mineral_text
 from kb.safety.hazards import Hazard, find_hazards, load_hazards
 from kb.safety.red_flags import load_red_flags, match_red_flags
 from kb.schema import Disease, Formulation, Ingredient, Plant
@@ -193,8 +195,8 @@ def link_variants(names: dict[str, set[str]], aliases: dict[str, list[list[str]]
     never = {frozenset(p) for p in aliases["never_merge"]}
     rep = VariantReport()
     by_skel: dict[str, list[tuple[str, str]]] = defaultdict(list)
-    for i, ns in names.items():
-        for n in ns:
+    for i, ns in names.items():  # ids in source order; names sorted (a set has no fixed order)
+        for n in sorted(ns):
             by_skel[skeleton(name_parts(n)[0])].append((i, n))
     seen: set[tuple[str, str]] = set()
     for group in by_skel.values():
@@ -276,12 +278,17 @@ _PART_WORDS = re.compile(r"\b(fruits?|roots?|leaf|leaves|seeds?|bark|whole plant
 
 def link_ingredient(raw: str, sci: dict[str, str], names: dict[str, set[str]]
                     ) -> tuple[str | None, str]:
-    """(plant id or None, how): printed scientific name first, then a unique name match."""
+    """(plant id or None, how): printed scientific name first, then a unique name match.
+
+    A metal or mineral name ('Loha', 'Vanga') is never matched to a plant by name: the same
+    words are also plant synonyms. Only a printed scientific name links such a line."""
     m = _SCI.search(raw)
     if m:
         pid = sci.get(f"{m.group(1).lower()} {m.group(2).lower()}")
         if pid:
             return pid, "scientific name"
+    if mineral_text(raw):
+        return None, "mineral"
     base = re.sub(r"\(.*?\)", " ", raw)
     base = _PART_WORDS.sub(" ", base).split("-")[0]
     hits = names.get(translit_key(base), set())
@@ -446,7 +453,7 @@ def write_reports(cfg: KBConfig, n: Normalized) -> dict[str, Path]:
 
     write("name_variants_auto.csv", ["id_a", "name_a", "id_b", "name_b", "linked_to"],
           [(a, na, b, nb, n.variants.alias.get(b, n.variants.alias.get(a, a)))
-           for a, na, b, nb in n.variants.auto])
+           for a, na, b, nb in sorted(n.variants.auto)])
     write("name_variants_suffix.csv",
           ["id_a", "name_a", "sources_a", "id_b", "name_b", "sources_b", "decision"],
           [(a, na, ";".join(sorted(srcs.get(n.variants.alias.get(a, a), set()))), b, nb,

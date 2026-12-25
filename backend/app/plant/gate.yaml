@@ -1,0 +1,8 @@
+# Leaf gate in front of the species model: BioCLIP image features and a linear head with four
+# classes (leaf, whole plant, medical image, other). The head is trained and its cut-off chosen by
+# `python -m ml.tools.gate_calibrate`; the cut-off is written to gate_frozen.json. A different
+# head or model makes the frozen file invalid, and it must be made again.
+# Zero-shot prompts were tried first and failed (runs/gate_probe).
+model: hf-hub:imageomics/bioclip
+cache_dir: model_cache/hf/hub
+head: gate_head.npz

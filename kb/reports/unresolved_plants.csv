@@ -1,6 +1,6 @@
 source,formulation_id,ingredient,reason
 BD_TG,F0360,Jostimodhu (Glycirrhiza glabra),unresolved
-BD_TG,F0365,Shankha,unresolved
+BD_TG,F0365,Shankha,mineral
 BD_TG,F0372,Kukurmutha(Celsia coromandeliana),unresolved
 BD_TG,F0378,Yavani (Trachyspermum ammi/roxburghianum),unresolved
 BD_TG,F0380,Ada (Zingiber Officinalae)+ rock salt,unresolved
@@ -54,8 +54,8 @@ BD_TG,F0532,Kantikari (solamum xanthocarpum),ambiguous
 BD_TG,F0534,Fry 4-5 Tsf termaric churna+1tsf butter +a little jaggery or sugar,unresolved
 BD_TG,F0536,Haritoky+rock salt+ ginger+ jaggery,unresolved
 BD_TG,F0556,Radhuni (Pimpinella anisum),unresolved
-BD_TG,F0570,Silajatu (Asphalt),unresolved
-BD_TG,F0579,Silajit (Rock exudation- bitumin),unresolved
+BD_TG,F0570,Silajatu (Asphalt),mineral
+BD_TG,F0579,Silajit (Rock exudation- bitumin),mineral
 BD_TG,F0581,Marigold,unresolved
 BD_TG,F0595,Dry panifal,unresolved
 BD_TG,F0596,Amoloki+ginger+black Pepper,unresolved
@@ -68,7 +68,7 @@ BD_TG,F0629,Neem (Azadiracta Indica),unresolved
 BD_TG,F0630,Guda-Mara (Gymnnema sylvestrae),unresolved
 BD_TG,F0630,saptaran ga good,unresolved
 BD_TG,F0631,Methi (Trigonella foenum- Graecum),ambiguous
-BD_TG,F0633,Silajatu (Asphalt) - gum 125 mg,unresolved
+BD_TG,F0633,Silajatu (Asphalt) - gum 125 mg,mineral
 BD_TG,F0640,Ananta Mul/Shariba (Hemidesmus Indcus),unresolved
 BD_TG,F0642,Kalizira,unresolved
 BD_TG,F0642,Neem pata,unresolved
@@ -103,25 +103,25 @@ BD_TG,F0694,Khoer,unresolved
 BD_TG,F0695,Kasondi seed,unresolved
 BD_TG,F0695,radish+sulpher (Purified),unresolved
 BD_TG,F0696,Chakundi (Cassia tora)- seed+kandur (coccinia indica),unresolved
-BD_TG,F0709,apang bhasma,unresolved
-BD_TG,F0709,manshila,unresolved
+BD_TG,F0709,apang bhasma,mineral
+BD_TG,F0709,manshila,mineral
 BD_TG,F0709,sandal wood,unresolved
 BD_TG,F0710,Neem leaf,unresolved
 BD_TG,F0712,Bohera (Terminelia Belerica),unresolved
-BD_TG,F0713,"Purified Harital, Kuch & Raktachitamul",unresolved
+BD_TG,F0713,"Purified Harital, Kuch & Raktachitamul",mineral
 BD_TG,F0720,Swetchandan (Samtalum album),unresolved
 BD_TG,F0722,Neem (Azadirecta indica),unresolved
-BD_TG,F0724,Gairika,unresolved
+BD_TG,F0724,Gairika,mineral
 BD_TG,F0731,Dry Amloki,unresolved
 BD_TG,F0731,Honey,unresolved
 BD_TG,F0732,Supari (Areca catechu),unresolved
-BD_TG,F0735,Gerumati(Bole rubra)+fitkiri(Alum),unresolved
+BD_TG,F0735,Gerumati(Bole rubra)+fitkiri(Alum),mineral
 BD_TG,F0744,Chobchini(Smilax china),unresolved
 BD_TG,F0747,Akanda (Calotropis gigatea),unresolved
 BD_TG,F0751,Apamarga,unresolved
 BD_TG,F0752,"neem leaf, bark",unresolved
 BD_TG,F0752,pomegranate tree bark,unresolved
-BD_TG,F0762,"Palas Leaves, Babul tree/banyan tree-bark, Hena plant-seeds, mango tree,fitkiri(Alum)",unresolved
+BD_TG,F0762,"Palas Leaves, Babul tree/banyan tree-bark, Hena plant-seeds, mango tree,fitkiri(Alum)",mineral
 BD_TG,F0763,Shatamuli (Asparagus racimosus),unresolved
 BD_TG,F0764,Bhuiamla (Phyllenthus niruri),ambiguous
 BD_TG,F0765,Eggshell,unresolved
@@ -150,7 +150,7 @@ BD_TG,F0837,Satamuli (Asparagus racemosus),unresolved
 BD_TG,F0839,Bhui kusmanda- beej,unresolved
 BD_TG,F0839,Sushni shakh - whole plant,unresolved
 BD_TG,F0846,Guggulu (Commiphora Mukul)-Gum,unresolved
-BD_TG,F0846,Silajatu,unresolved
+BD_TG,F0846,Silajatu,mineral
 BD_TG,F0851,Karpur Oil,unresolved
 BD_TG,F0851,Olive oil,unresolved
 BD_TG,F0854,Punornoba (Boerhaavia diffusa),unresolved
@@ -207,14 +207,14 @@ KOSHA,F0006,Gaja Pippali,unresolved
 KOSHA,F0006,Guduchi,unresolved
 KOSHA,F0006,Guggulu,unresolved
 KOSHA,F0006,Haridra,unresolved
-KOSHA,F0006,Loha Bhasma,unresolved
-KOSHA,F0006,Makshika Bhasma,unresolved
+KOSHA,F0006,Loha Bhasma,mineral
+KOSHA,F0006,Makshika Bhasma,mineral
 KOSHA,F0006,Musta,unresolved
 KOSHA,F0006,Pippalimoola,unresolved
 KOSHA,F0006,Saindhava Lavana,unresolved
 KOSHA,F0006,Sarjikshara,unresolved
 KOSHA,F0006,Sauvarchala Lavana,unresolved
-KOSHA,F0006,Shilajatu,unresolved
+KOSHA,F0006,Shilajatu,mineral
 KOSHA,F0006,Sita,unresolved
 KOSHA,F0006,Tejapatra,unresolved
 KOSHA,F0006,Trikatu,unresolved
@@ -225,15 +225,15 @@ KOSHA,F0006,Vamshalochana,unresolved
 KOSHA,F0006,Vida Lavana,unresolved
 KOSHA,F0006,Vidanga,unresolved
 KOSHA,F0006,Yavakshara,unresolved
-KOSHA,F0007,Abhraka Bhasma,unresolved
+KOSHA,F0007,Abhraka Bhasma,mineral
 KOSHA,F0007,Chitrakamoola,unresolved
 KOSHA,F0007,Kutaki,unresolved
-KOSHA,F0007,Loha Bhasma,unresolved
-KOSHA,F0007,Shuddha Gandhaka,unresolved
+KOSHA,F0007,Loha Bhasma,mineral
+KOSHA,F0007,Shuddha Gandhaka,mineral
 KOSHA,F0007,Shuddha Guggulu,unresolved
-KOSHA,F0007,Shuddha Parada,unresolved
-KOSHA,F0007,Shuddha Shilajatu,unresolved
-KOSHA,F0007,Tamra Bhasma,unresolved
+KOSHA,F0007,Shuddha Parada,mineral
+KOSHA,F0007,Shuddha Shilajatu,mineral
+KOSHA,F0007,Tamra Bhasma,mineral
 KOSHA,F0007,Triphala,unresolved
 KOSHA,F0008,Amalaki,unresolved
 KOSHA,F0008,Bibhitaki,unresolved
@@ -305,9 +305,10 @@ KOSHA,F0021,Bala,ambiguous
 KOSHA,F0021,Eranda,unresolved
 KOSHA,F0021,Guduchi,unresolved
 KOSHA,F0021,Shunthi,unresolved
-KOSHA,F0022,Godanti (Gypsum),unresolved
-KOSHA,F0023,Pravala (Coral),unresolved
-KOSHA,F0024,Yashada (Zinc),unresolved
+KOSHA,F0022,Godanti (Gypsum),mineral
+KOSHA,F0023,Pravala (Coral),mineral
+KOSHA,F0024,Yashada (Zinc),mineral
+KOSHA,F0025,Loha (Iron),mineral
 KOSHA,F0026,Swarna (Gold),unresolved
 KOSHA,F0027,Amalaki,unresolved
 KOSHA,F0027,Bibhitaki,unresolved
@@ -342,7 +343,7 @@ KOSHA,F0028,Tvak,unresolved
 KOSHA,F0028,Vidanga,unresolved
 KOSHA,F0028,Yavani,unresolved
 KOSHA,F0029,Eranda Taila (Castor Oil),unresolved
-KOSHA,F0029,Shuddha Gandhaka,unresolved
+KOSHA,F0029,Shuddha Gandhaka,mineral
 KOSHA,F0029,Shuddha Guggulu,unresolved
 KOSHA,F0029,Triphala,unresolved
 KOSHA,F0030,Amalaki,unresolved
@@ -383,7 +384,7 @@ KOSHA,F0035,Vidari,unresolved
 KOSHA,F0036,Dhanyaka,unresolved
 KOSHA,F0036,Haritaki,ambiguous
 KOSHA,F0036,Kumari juice,unresolved
-KOSHA,F0036,Loha Bhasma,unresolved
+KOSHA,F0036,Loha Bhasma,mineral
 KOSHA,F0036,Trikatu,unresolved
 KOSHA,F0036,Triphala,unresolved
 KOSHA,F0037,Ghrita,unresolved
@@ -438,24 +439,24 @@ KOSHA,F0045,Bibhitaki,unresolved
 KOSHA,F0045,Khadira Sara,unresolved
 KOSHA,F0045,Lavanga (Clove),unresolved
 KOSHA,F0046,Ajamoda,unresolved
-KOSHA,F0046,Shuddha Gandhaka,unresolved
-KOSHA,F0046,Shuddha Parada,unresolved
+KOSHA,F0046,Shuddha Gandhaka,mineral
+KOSHA,F0046,Shuddha Parada,mineral
 KOSHA,F0046,Vidanga,unresolved
 KOSHA,F0047,Ardraka,unresolved
 KOSHA,F0047,Dhattura juice,unresolved
 KOSHA,F0047,Pippalimoola,unresolved
-KOSHA,F0047,Shuddha Hingula,unresolved
-KOSHA,F0047,Tankana Bhasma,unresolved
+KOSHA,F0047,Shuddha Hingula,mineral
+KOSHA,F0047,Tankana Bhasma,mineral
 KOSHA,F0047,Trikatu,unresolved
-KOSHA,F0048,Abhraka Bhasma,unresolved
-KOSHA,F0048,Loha Bhasma,unresolved
-KOSHA,F0048,Mukta Bhasma,unresolved
-KOSHA,F0048,Naga Bhasma,unresolved
-KOSHA,F0048,Pravala Bhasma,unresolved
-KOSHA,F0048,Pravala Pishti,unresolved
-KOSHA,F0048,Raupya Bhasma,unresolved
-KOSHA,F0048,Swarna Bhasma,unresolved
-KOSHA,F0048,Vanga Bhasma,unresolved
+KOSHA,F0048,Abhraka Bhasma,mineral
+KOSHA,F0048,Loha Bhasma,mineral
+KOSHA,F0048,Mukta Bhasma,mineral
+KOSHA,F0048,Naga Bhasma,mineral
+KOSHA,F0048,Pravala Bhasma,mineral
+KOSHA,F0048,Pravala Pishti,mineral
+KOSHA,F0048,Raupya Bhasma,mineral
+KOSHA,F0048,Swarna Bhasma,mineral
+KOSHA,F0048,Vanga Bhasma,mineral
 KOSHA,F0049,Bhringaraja juice,unresolved
 KOSHA,F0049,Eranda,unresolved
 KOSHA,F0049,Saindhava,unresolved
@@ -469,38 +470,38 @@ KOSHA,F0050,Patola leaves,unresolved
 KOSHA,F0051,Amalaki,unresolved
 KOSHA,F0051,Bibhitaki,unresolved
 KOSHA,F0051,Haritaki,ambiguous
-KOSHA,F0051,Loha Bhasma,unresolved
+KOSHA,F0051,Loha Bhasma,mineral
 KOSHA,F0051,Madhuka (Yashtimadhu),unresolved
 KOSHA,F0051,Triphala,unresolved
-KOSHA,F0052,Abhraka Bhasma,unresolved
+KOSHA,F0052,Abhraka Bhasma,mineral
 KOSHA,F0052,Bhringaraja juice,unresolved
-KOSHA,F0052,Raupya Bhasma,unresolved
-KOSHA,F0052,Shuddha Gandhaka,unresolved
-KOSHA,F0052,Shuddha Parada,unresolved
-KOSHA,F0052,Swarna Bhasma,unresolved
-KOSHA,F0052,Tamra Bhasma,unresolved
-KOSHA,F0052,Vanga Bhasma,unresolved
+KOSHA,F0052,Raupya Bhasma,mineral
+KOSHA,F0052,Shuddha Gandhaka,mineral
+KOSHA,F0052,Shuddha Parada,mineral
+KOSHA,F0052,Swarna Bhasma,mineral
+KOSHA,F0052,Tamra Bhasma,mineral
+KOSHA,F0052,Vanga Bhasma,mineral
 KOSHA,F0053,Haritaki,ambiguous
-KOSHA,F0053,Loha Bhasma,unresolved
-KOSHA,F0053,Shuddha Gandhaka,unresolved
-KOSHA,F0053,Shuddha Parada,unresolved
+KOSHA,F0053,Loha Bhasma,mineral
+KOSHA,F0053,Shuddha Gandhaka,mineral
+KOSHA,F0053,Shuddha Parada,mineral
 KOSHA,F0053,Trikatu,unresolved
-KOSHA,F0054,Gandhaka,unresolved
+KOSHA,F0054,Gandhaka,mineral
 KOSHA,F0054,Kupilu (Nux-vomica),unresolved
-KOSHA,F0054,Parada,unresolved
+KOSHA,F0054,Parada,mineral
 KOSHA,F0054,Trikatu,unresolved
-KOSHA,F0055,Shuddha Gandhaka,unresolved
+KOSHA,F0055,Shuddha Gandhaka,mineral
 KOSHA,F0055,Shuddha Jayapala Beeja,unresolved
-KOSHA,F0055,Shuddha Parada,unresolved
+KOSHA,F0055,Shuddha Parada,mineral
 KOSHA,F0055,Shuddha Tankana,unresolved
 KOSHA,F0055,Shunthi,unresolved
 KOSHA,F0056,Pippali,unresolved
-KOSHA,F0056,Shuddha Hingula,unresolved
+KOSHA,F0056,Shuddha Hingula,mineral
 KOSHA,F0056,Shuddha Tankana,unresolved
 KOSHA,F0056,Shunthi,unresolved
 KOSHA,F0057,Lasuna,unresolved
 KOSHA,F0057,Saindhava Lavana,unresolved
-KOSHA,F0057,Shuddha Gandhaka,unresolved
+KOSHA,F0057,Shuddha Gandhaka,mineral
 KOSHA,F0057,Shuddha Hingu,unresolved
 KOSHA,F0057,Shveta Jeeraka,unresolved
 KOSHA,F0057,Trikatu,unresolved
@@ -520,7 +521,7 @@ KOSHA,F0058,Yavakshara,unresolved
 KOSHA,F0059,Chincha Kshara,unresolved
 KOSHA,F0059,Hingu,unresolved
 KOSHA,F0059,Panchalavana,unresolved
-KOSHA,F0059,Shankha Bhasma,unresolved
+KOSHA,F0059,Shankha Bhasma,mineral
 KOSHA,F0059,Trikatu,unresolved
 KOSHA,F0060,Dashamoola,unresolved
 KOSHA,F0061,Pashanabheda,unresolved
@@ -576,43 +577,43 @@ KOSHA,F0073,Dadima (Pomegranate),unresolved
 KOSHA,F0073,Dhanyaka,unresolved
 KOSHA,F0073,Pomegranate,unresolved
 KOSHA,F0073,Trikatu,unresolved
-KOSHA,F0074,Abhraka (Mica),unresolved
-KOSHA,F0075,Shankha (Conch shell),unresolved
-KOSHA,F0076,Mandura (Iron rust),unresolved
+KOSHA,F0074,Abhraka (Mica),mineral
+KOSHA,F0075,Shankha (Conch shell),mineral
+KOSHA,F0076,Mandura (Iron rust),mineral
 KOSHA,F0077,Brahmi,unresolved
-KOSHA,F0077,Manashila,unresolved
-KOSHA,F0077,Shuddha Gandhaka,unresolved
-KOSHA,F0077,Shuddha Haratala,unresolved
-KOSHA,F0077,Shuddha Parada,unresolved
-KOSHA,F0077,Tamra Bhasma,unresolved
-KOSHA,F0078,Abhraka Bhasma,unresolved
-KOSHA,F0078,Loha Bhasma,unresolved
-KOSHA,F0078,Shuddha Gandhaka,unresolved
-KOSHA,F0078,Shuddha Parada,unresolved
-KOSHA,F0078,Tamra Bhasma,unresolved
+KOSHA,F0077,Manashila,mineral
+KOSHA,F0077,Shuddha Gandhaka,mineral
+KOSHA,F0077,Shuddha Haratala,mineral
+KOSHA,F0077,Shuddha Parada,mineral
+KOSHA,F0077,Tamra Bhasma,mineral
+KOSHA,F0078,Abhraka Bhasma,mineral
+KOSHA,F0078,Loha Bhasma,mineral
+KOSHA,F0078,Shuddha Gandhaka,mineral
+KOSHA,F0078,Shuddha Parada,mineral
+KOSHA,F0078,Tamra Bhasma,mineral
 KOSHA,F0078,Trikatu,unresolved
 KOSHA,F0078,Triphala,unresolved
-KOSHA,F0078,Vanga Bhasma,unresolved
-KOSHA,F0079,Loha Bhasma,unresolved
-KOSHA,F0079,Shuddha Haratala,unresolved
-KOSHA,F0079,Tamra Bhasma,unresolved
+KOSHA,F0078,Vanga Bhasma,mineral
+KOSHA,F0079,Loha Bhasma,mineral
+KOSHA,F0079,Shuddha Haratala,mineral
+KOSHA,F0079,Tamra Bhasma,mineral
 KOSHA,F0079,Trikatu,unresolved
 KOSHA,F0079,Triphala,unresolved
-KOSHA,F0079,Vanga Bhasma,unresolved
-KOSHA,F0080,Loha Bhasma,unresolved
+KOSHA,F0079,Vanga Bhasma,mineral
+KOSHA,F0080,Loha Bhasma,mineral
 KOSHA,F0080,Musta,unresolved
 KOSHA,F0080,Triphala,unresolved
 KOSHA,F0080,Vidanga,unresolved
 KOSHA,F0080,nine herbs: Trikatu,unresolved
 KOSHA,F0081,Devadaru,unresolved
-KOSHA,F0081,Mandura Bhasma,unresolved
+KOSHA,F0081,Mandura Bhasma,mineral
 KOSHA,F0081,Pippali,unresolved
 KOSHA,F0081,Shunthi,unresolved
 KOSHA,F0081,Trikatu,unresolved
 KOSHA,F0081,Trivrit,unresolved
 KOSHA,F0081,Vidanga,unresolved
 KOSHA,F0082,Nagavalli (Betel leaf) juice,unresolved
-KOSHA,F0082,Shuddha Gairika (Red Ochre),unresolved
+KOSHA,F0082,Shuddha Gairika (Red Ochre),mineral
 KOSHA,F0082,Shunthi,unresolved
 KOSHA,F0083,Guduchi,unresolved
 KOSHA,F0083,Lodhra,unresolved
@@ -629,7 +630,7 @@ KOSHA,F0085,Nagakesara,unresolved
 KOSHA,F0085,Patra,unresolved
 KOSHA,F0085,Pippali,unresolved
 KOSHA,F0085,Tvak,unresolved
-KOSHA,F0086,Loha Bhasma,unresolved
+KOSHA,F0086,Loha Bhasma,mineral
 KOSHA,F0086,Musta,unresolved
 KOSHA,F0086,Trikatu,unresolved
 KOSHA,F0086,Triphala,unresolved
@@ -683,7 +684,7 @@ KOSHA,F0096,Abhaya (Haritaki),unresolved
 KOSHA,F0096,Ela,unresolved
 KOSHA,F0096,Jeeraka,unresolved
 KOSHA,F0096,Vishva (Shunthi),unresolved
-KOSHA,F0097,Hingula,unresolved
+KOSHA,F0097,Hingula,mineral
 KOSHA,F0098,Amra-bija,ambiguous
 KOSHA,F0098,Jambu-bija,unresolved
 KOSHA,F0098,Lodhra,unresolved
@@ -736,30 +737,30 @@ KOSHA,F0111,Pippali,unresolved
 KOSHA,F0111,Shunthi,unresolved
 KOSHA,F0111,Vasa,unresolved
 KOSHA,F0112,Kanyasara (Aloe Vera extract),unresolved
-KOSHA,F0112,Kasis Bhasma,unresolved
+KOSHA,F0112,Kasis Bhasma,mineral
 KOSHA,F0112,Shuddha Hingu,unresolved
 KOSHA,F0112,Shuddha Tankana,unresolved
 KOSHA,F0113,Ajamoda,unresolved
 KOSHA,F0113,Palasha bija,unresolved
-KOSHA,F0113,Shuddha Gandhaka,unresolved
+KOSHA,F0113,Shuddha Gandhaka,mineral
 KOSHA,F0113,Shuddha Kupilu,unresolved
-KOSHA,F0113,Shuddha Parada,unresolved
+KOSHA,F0113,Shuddha Parada,mineral
 KOSHA,F0113,Vidanga,unresolved
-KOSHA,F0114,Kanta Loha Bhasma,unresolved
-KOSHA,F0114,Shuddha Hingula,unresolved
-KOSHA,F0114,Tamra Bhasma,unresolved
+KOSHA,F0114,Kanta Loha Bhasma,mineral
+KOSHA,F0114,Shuddha Hingula,mineral
+KOSHA,F0114,Tamra Bhasma,mineral
 KOSHA,F0114,Trikatu,unresolved
 KOSHA,F0114,Triphala,unresolved
-KOSHA,F0114,Vanga Bhasma,unresolved
-KOSHA,F0115,Mukta Bhasma,unresolved
-KOSHA,F0115,Shuddha Hingula,unresolved
-KOSHA,F0115,Swarna Bhasma,unresolved
-KOSHA,F0115,Yashada Bhasma,unresolved
+KOSHA,F0114,Vanga Bhasma,mineral
+KOSHA,F0115,Mukta Bhasma,mineral
+KOSHA,F0115,Shuddha Hingula,mineral
+KOSHA,F0115,Swarna Bhasma,mineral
+KOSHA,F0115,Yashada Bhasma,mineral
 KOSHA,F0116,Jatiphala (Nutmeg),unresolved
 KOSHA,F0116,Lavanga,unresolved
-KOSHA,F0116,"Siddha Makaradhwaja (a sublimate of gold, mercury, and sulfur)",unresolved
-KOSHA,F0116,Swarna Bhasma,unresolved
-KOSHA,F0117,Swarna Makshika (Chalcopyrite),unresolved
+KOSHA,F0116,"Siddha Makaradhwaja (a sublimate of gold, mercury, and sulfur)",mineral
+KOSHA,F0116,Swarna Bhasma,mineral
+KOSHA,F0117,Swarna Makshika (Chalcopyrite),mineral
 KOSHA,F0118,Hajrul Yahood (Fossilized stone),unresolved
 KOSHA,F0119,Kaharuba (Amber),unresolved
 KOSHA,F0120,Akika (Agate),unresolved
@@ -788,27 +789,27 @@ KOSHA,F0125,Shunthi,unresolved
 KOSHA,F0125,Surasa,unresolved
 KOSHA,F0125,Trikatu,unresolved
 KOSHA,F0126,Aloe Vera juice,unresolved
-KOSHA,F0126,Gandhaka,unresolved
-KOSHA,F0126,Haratala,unresolved
-KOSHA,F0126,Manashila,unresolved
-KOSHA,F0126,Shuddha Parada,unresolved
-KOSHA,F0127,Abhraka Bhasma,unresolved
-KOSHA,F0127,Loha Bhasma,unresolved
-KOSHA,F0127,Naga Bhasma,unresolved
-KOSHA,F0127,Shuddha Gandhaka,unresolved
-KOSHA,F0127,Shuddha Parada,unresolved
-KOSHA,F0127,Tamra Bhasma,unresolved
+KOSHA,F0126,Gandhaka,mineral
+KOSHA,F0126,Haratala,mineral
+KOSHA,F0126,Manashila,mineral
+KOSHA,F0126,Shuddha Parada,mineral
+KOSHA,F0127,Abhraka Bhasma,mineral
+KOSHA,F0127,Loha Bhasma,mineral
+KOSHA,F0127,Naga Bhasma,mineral
+KOSHA,F0127,Shuddha Gandhaka,mineral
+KOSHA,F0127,Shuddha Parada,mineral
+KOSHA,F0127,Tamra Bhasma,mineral
 KOSHA,F0127,Trikatu,unresolved
-KOSHA,F0127,Vanga Bhasma,unresolved
-KOSHA,F0128,Abhraka Bhasma,unresolved
+KOSHA,F0127,Vanga Bhasma,mineral
+KOSHA,F0128,Abhraka Bhasma,mineral
 KOSHA,F0128,Kumari (Aloe Vera) juice,unresolved
-KOSHA,F0128,Loha Bhasma,unresolved
-KOSHA,F0128,Raupya Bhasma,unresolved
-KOSHA,F0128,Shuddha Gandhaka,unresolved
-KOSHA,F0128,Shuddha Parada,unresolved
-KOSHA,F0129,Haratala (Arsenic Trisulphide),unresolved
+KOSHA,F0128,Loha Bhasma,mineral
+KOSHA,F0128,Raupya Bhasma,mineral
+KOSHA,F0128,Shuddha Gandhaka,mineral
+KOSHA,F0128,Shuddha Parada,mineral
+KOSHA,F0129,Haratala (Arsenic Trisulphide),mineral
 KOSHA,F0130,Pippali,unresolved
-KOSHA,F0130,Shuddha Hingula,unresolved
+KOSHA,F0130,Shuddha Hingula,mineral
 KOSHA,F0131,Bala,ambiguous
 KOSHA,F0131,Masha (Black Gram),unresolved
 KOSHA,F0132,Bala,ambiguous
@@ -876,47 +877,48 @@ KOSHA,F0147,Vyosha (Trikatu),unresolved
 KOSHA,F0148,Dadima (Pomegranate) skin,unresolved
 KOSHA,F0148,Pippali,unresolved
 KOSHA,F0148,Yavakshara,unresolved
-KOSHA,F0149,Gandhaka (Sulphur),unresolved
+KOSHA,F0149,Gandhaka (Sulphur),mineral
 KOSHA,F0149,Guduchi,unresolved
 KOSHA,F0149,Triphala,unresolved
 KOSHA,F0150,Bala,ambiguous
 KOSHA,F0150,Dashamoola,unresolved
 KOSHA,F0150,Yava,unresolved
-KOSHA,F0151,Abhraka Bhasma,unresolved
+KOSHA,F0151,Abhraka Bhasma,mineral
 KOSHA,F0151,Kumari (Aloe Vera) juice,unresolved
-KOSHA,F0151,Loha Bhasma,unresolved
-KOSHA,F0151,Mukta Bhasma,unresolved
-KOSHA,F0151,Pravala Bhasma,unresolved
-KOSHA,F0151,Rasa Sindura,unresolved
-KOSHA,F0151,Raupya Bhasma,unresolved
-KOSHA,F0151,Swarna Bhasma,unresolved
+KOSHA,F0151,Loha Bhasma,mineral
+KOSHA,F0151,Mukta Bhasma,mineral
+KOSHA,F0151,Pravala Bhasma,mineral
+KOSHA,F0151,Rasa Sindura,mineral
+KOSHA,F0151,Raupya Bhasma,mineral
+KOSHA,F0151,Swarna Bhasma,mineral
 KOSHA,F0152,Guduchi Satva,unresolved
-KOSHA,F0152,Kapardika Bhasma,unresolved
-KOSHA,F0152,Mukta Pishti (Pearl),unresolved
-KOSHA,F0152,Pravala Pishti,unresolved
-KOSHA,F0152,Shankha Bhasma,unresolved
-KOSHA,F0152,Shuddha Gairika,unresolved
-KOSHA,F0153,Shuddha Gandhaka,unresolved
-KOSHA,F0153,Shuddha Parada,unresolved
-KOSHA,F0153,Swarna Bhasma,unresolved
-KOSHA,F0153,Tankana Bhasma,unresolved
+KOSHA,F0152,Kapardika Bhasma,mineral
+KOSHA,F0152,Mukta Pishti (Pearl),mineral
+KOSHA,F0152,Pravala Pishti,mineral
+KOSHA,F0152,Shankha Bhasma,mineral
+KOSHA,F0152,Shuddha Gairika,mineral
+KOSHA,F0153,Shuddha Gandhaka,mineral
+KOSHA,F0153,Shuddha Parada,mineral
+KOSHA,F0153,Swarna Bhasma,mineral
+KOSHA,F0153,Tankana Bhasma,mineral
 KOSHA,F0153,Trikatu,unresolved
-KOSHA,F0154,Manikya Pishti,unresolved
-KOSHA,F0154,Swarna Bhasma,unresolved
-KOSHA,F0154,Vajra Bhasma,unresolved
-KOSHA,F0155,Tamra (Copper),unresolved
+KOSHA,F0154,Manikya Pishti,mineral
+KOSHA,F0154,Swarna Bhasma,mineral
+KOSHA,F0154,Vajra Bhasma,mineral
+KOSHA,F0155,Tamra (Copper),mineral
+KOSHA,F0156,Vanga (Tin),mineral
 KOSHA,F0157,Naga (Lead),unresolved
-KOSHA,F0158,Shukti (Oyster shell),unresolved
-KOSHA,F0159,Kapardika (Cowrie shell),unresolved
+KOSHA,F0158,Shukti (Oyster shell),mineral
+KOSHA,F0159,Kapardika (Cowrie shell),mineral
 KOSHA,F0160,Amalaki juice,unresolved
 KOSHA,F0160,Dhatri (Amalaki),unresolved
-KOSHA,F0160,Loha Bhasma,unresolved
+KOSHA,F0160,Loha Bhasma,mineral
 KOSHA,F0160,Madhuka (Licorice),unresolved
-KOSHA,F0161,Loha Bhasma,unresolved
-KOSHA,F0161,Mandura Bhasma,unresolved
-KOSHA,F0161,Raupya Bhasma,unresolved
-KOSHA,F0161,Swarna Makshika Bhasma,unresolved
-KOSHA,F0161,Tapyadi (Swarna Makshika),unresolved
+KOSHA,F0161,Loha Bhasma,mineral
+KOSHA,F0161,Mandura Bhasma,mineral
+KOSHA,F0161,Raupya Bhasma,mineral
+KOSHA,F0161,Swarna Makshika Bhasma,mineral
+KOSHA,F0161,Tapyadi (Swarna Makshika),mineral
 KOSHA,F0162,Bala,ambiguous
 KOSHA,F0162,Dhataki,unresolved
 KOSHA,F0162,Eranda,unresolved

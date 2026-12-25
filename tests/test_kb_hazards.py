@@ -171,6 +171,7 @@ def test_heavy_metal_always_shows_bd_tg_duration_note() -> None:
     ("Malla Naga Mishrana (Malla Sindoora 1 part , Naga Guti 1 part", "naga_bhasma", "heavy_metal"),
     ("Eranda Bija Kshira Paka", "eranda_seed", "practitioner_only"),
     ("Ahiphenasob", "opium", "practitioner_only"),
+    ("Papaver somniferum", "opium", "practitioner_only"),
     ("Mahabhallataka Avaleha", "bhallataka", "practitioner_only"),
 ])
 def test_phase2_close_hazard_entries(name: str, hid: str, kind: str) -> None:

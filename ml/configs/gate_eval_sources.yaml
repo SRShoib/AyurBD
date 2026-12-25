@@ -1,0 +1,127 @@
+# Images for the gate and open-set test (Phase 5). `python -m ml.tools.gate_images plan` checks
+# this list against the knowledge base and the model's classes and writes the counts.
+# No class or taxon is in both `dev` (used to look at the gate before freezing its cut-off) and
+# `test` (scored once, after the freeze).
+seed: 42
+
+# Open Images V7 (validation split, images CC BY 2.0): not a plant leaf. Grouped in categories;
+# the manifest records each image's category and the gate test reports rejection per category.
+# A class that is not an Open Images "boxable" class (Selfie, Screenshot, X-ray, ...) is read from
+# the full image-level label file. An image that also carries a class of the other split is skipped.
+openimages:
+  # an image carrying any of these labels is skipped, whatever its own class
+  exclude_labels: [Plant, Tree, Flower, Houseplant, Flowerpot, Vegetable, Fruit, Salad, Vase]
+  dev:
+    categories:
+      animals: {per_class: 6, classes: [Horse]}
+      vehicles: {per_class: 6, classes: [Bicycle]}
+      objects: {per_class: 6, classes: [Clock, Couch, Mobile phone]}
+      people: {per_class: 5, classes: [Human face, Girl, Baby]}
+      # Screenshot moved to the test list (2026-12-21); its 5 development images are dropped
+      documents: {per_class: 5, classes: [Document, Handwriting, Receipt]}
+      drawings: {per_class: 6, classes: [Drawing, Cartoon, Sketch]}
+      # X-rays and scans: every image the four classes have (the test X-rays come from another
+      # source, to be proposed before the test download)
+      xray: {per_class: 10, classes: [X-ray, Radiography, Medical radiography, Medical imaging]}
+      # added 2026-12-21 for the gate's learned head: more varied non-plant images. A class
+      # already downloaded for this split is never picked again.
+      animals2: {per_class: 6, classes: [Cattle, Fish, Elephant, Monkey, Insect, Rabbit]}
+      vehicles2: {per_class: 6, classes: [Motorcycle, Boat, Airplane, Train]}
+      rooms: {per_class: 6, classes: [Window, Door, Kitchen, Bathroom]}
+      food: {per_class: 6, classes: [Pizza, Hamburger, Drink, Coffee cup, Cookie]}
+      objects2: {per_class: 6, classes: [Tool, Clothing, Telephone, Television, Camera, Glasses,
+                                        Backpack, Watch]}
+      people2: {per_class: 6, classes: [Boy, Human hand, Human head]}
+      documents2: {per_class: 6, classes: [Map, Diagram, Label, Logo, Font, Newspaper, Magazine]}
+      drawings2: {per_class: 6, classes: [Anime, Comics, Animation, Sculpture]}
+  # test (approved 2026-12-21): about 20 images per category. No class in both splits and no
+  # image in both; an image may carry a label of a class of the other split. X-rays and scans
+  # come from Wikimedia Commons (below), not from Open Images.
+  test:
+    categories:
+      people: {per_class: 7, classes: [Man, Woman, Selfie]}
+      animals: {per_class: 7, classes: [Dog, Cat, Bird]}
+      vehicles: {per_class: 7, classes: [Car, Bus, Truck]}
+      rooms: {per_class: 5, classes: [Building, Chair, Table, Bed]}
+      food: {per_class: 7, classes: [Food, Cake, Bread]}
+      objects: {per_class: 4, classes: [Bottle, Footwear, Toy, Laptop, Computer monitor]}
+      documents: {per_class: 4, classes: [Screenshot, Text, Book, Poster, Menu]}
+      drawings: {per_class: 5, classes: [Illustration, Painting, Mural, Graffiti]}
+
+# Wikimedia Commons: X-rays and scans of the test set, CC0, public domain or CC BY only (file
+# licence read from the file's metadata; SA, NC and ND are refused). The reviewer drops any
+# image with a visible patient name, ID or date. The client name below was given by the
+# researcher (2026-12-21); no email address is sent. Development X-rays come from Open Images and
+# from the `dev` block below.
+wikimedia:
+  user_agent: "AyurBD-thesis-gate-eval/1.0 (https://github.com/SRShoib/AyurBD)"
+  test:
+    candidates_per_category: 4
+    categories:
+      "Category:X-rays of the chest": chest
+      "Category:X-rays of the head": head
+      "Category:X-rays of normal hands": hand
+      "Category:X-rays of normal wrists": wrist
+      "Category:X-rays of normal knees": knee
+      "Category:X-rays of normal feet by dorsoplantar projection": foot
+      "Category:X-rays of the pelvic region": pelvis
+      "Category:X-rays of normal shoulders": shoulder
+      "Category:Orthopantomograms": dental
+      "Category:X-rays of the abdomen": abdomen
+      "Category:X-rays of the neck": neck
+      "Category:Computed tomography images": ct
+      "Category:Magnetic resonance imaging": mri
+      "Category:Medical ultrasound": ultrasound
+  # development X-rays and scans for the gate's learned head (added 2026-12-21): categories and
+  # files that are not in the test list; a file is never in both
+  dev:
+    candidates_per_category: 4
+    categories:
+      "Category:X-rays of the human torso": torso
+      "Category:X-rays of the lower limbs": lower_limb
+      "Category:X-rays of the upper limbs": upper_limb
+      "Category:X-rays of children": children
+      "Category:X-rays of normal elbows": elbow
+      "Category:X-rays of normal ankles in adults": ankle
+      "Category:CT images of a normal abdomen and pelvis": ct_abdomen
+      "Category:Temporal bone in computertomography case 001": ct_temporal
+      "Category:Functional magnetic resonance imaging": fmri
+      "Category:Doppler ultrasound": doppler
+      "Category:Medical ultrasound examinations": ultrasound_exam
+
+# iNaturalist research-grade observations, CC0 and CC BY photos only. What each photo shows
+# (single leaf / whole plant or flower / unusable) is decided by eye on a review page, never by
+# the gate. `candidates` is how many are downloaded per taxon for that review.
+inaturalist:
+  licences: [cc0, cc-by]
+  dev:
+    candidates_per_taxon: 12
+    taxa: [Acer platanoides, Liriodendron tulipifera, Lupinus polyphyllus, Hydrangea macrophylla,
+           Tulipa gesneriana, Betula pendula]
+  # Single-leaf photos on natural backgrounds, any species, development only: positives of the
+  # class "leaf" for the gate's learned head (added 2026-12-21). Sorted by eye on the review page.
+  # No genus is shared with the development or test taxa; the test set never uses them. Where
+  # iNaturalist has the annotation "no evidence of flowering" (term 12, value 21) it is used first.
+  leaves:
+    candidates_per_taxon: 10
+    annotation: {term_id: 12, term_value_id: 21}
+    taxa: [Azadirachta indica, Mangifera indica, Ocimum tenuiflorum, Ocimum basilicum,
+           Moringa oleifera, Centella asiatica, Psidium guajava, Ficus religiosa,
+           Ficus benghalensis, Hibiscus rosa-sinensis, Terminalia arjuna, Piper betle,
+           Carica papaya, Tamarindus indica, Ricinus communis, Nerium oleander, Murraya koenigii,
+           Syzygium cumini, Quercus robur, Fraxinus excelsior, Ulmus glabra, Populus tremula,
+           Salix alba, Corylus avellana, Aesculus hippocastanum, Sorbus aucuparia,
+           Prunus avium, Malus domestica, Rosa canina, Rubus idaeus, Urtica dioica,
+           Plantago major, Taraxacum officinale, Hedera helix, Ilex aquifolium, Vitis vinifera,
+           Juglans regia, Ginkgo biloba, Cucurbita pepo, Ageratina altissima]
+  test:
+    candidates_per_taxon: 16
+    taxa: [Fagus sylvatica, Carpinus betulus, Platanus occidentalis, Tilia cordata,
+           Monstera deliciosa, Philodendron hederaceum, Liquidambar styraciflua,
+           Nyssa sylvatica, Bellis perennis, Fuchsia magellanica, Forsythia suspensa,
+           Cercis canadensis, Alnus glutinosa]
+
+# what the review must reach; a set below it is reported, not padded from elsewhere
+targets:
+  dev: {non_plant: 90, whole_plant: 30, xray: 10}
+  test: {non_plant: 180, leaf: 50, whole_plant: 50}
