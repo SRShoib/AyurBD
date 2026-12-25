@@ -28,7 +28,7 @@
 # phthisis, jundice. Added after the red-flag and pipeline evaluations, so no evaluation figure
 # measures them.
 version: 24
-reviewed: true  # v24 not yet checked by the researcher
+reviewed: true  # v24 checked by the researcher, 2026-12-25
 
 # Ages are read by kb/safety/ages.py (v17), which all three age rules share: a flag or caution
 # with `age:` fires for a stated age in that range, and `unless_age` stops the "how old?"
