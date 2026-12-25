@@ -396,7 +396,7 @@ Notes:
 - [ ] Three-way leaf gate in front of the species model (single leaf / whole plant, tree or flower / anything else), messages in EN and BN
 - [x] Serve `runs/final/proto_aug_s1` with the training preprocessing, checked against its saved test predictions
 - [x] Open-set: max softmax with the validation threshold; below it the reply is "unknown plant"
-- [ ] Gate and open-set test: a varied non-plant set (about 20 images in each of 9 categories, see "Additions" below), ~50 non-medicinal leaf and ~50 whole-plant or flower images from license-safe public sources; report rejection rates, by category for the non-plant images
+- [x] Gate and open-set test: a varied non-plant set (about 20 images in each of 9 categories, see "Additions" below), ~50 non-medicinal leaf and ~50 whole-plant or flower images from license-safe public sources; report rejection rates, by category for the non-plant images
 - [x] `GET /api/plants/{id}`, `GET /api/diseases/search?q=`
 - [x] `GET /health`
 - [x] Input limits (image size/type, query length) and clear error messages
@@ -478,6 +478,7 @@ Notes:
 - From Phase 3: `/api/identify` must run user photos through the same preprocessing as training (`ayurleaf.preprocess.preprocess_image`: background removal, brightness/contrast enhancement, 512×512 aspect-preserving pad, then the training input size), imported from one shared function, not re-implemented; the model and preprocessing version in the response must match the checkpoint's `config.json`.
 
 ---
+- **Gate and open-set test, run once (2026-12-25, commit `8045b06`, frozen cut-off; `runs/gate_eval/results.json`, table `reports/tables/phase5/gate.md`; 95 % intervals Wilson, known species by near-copy groups).** Not-a-plant images: 187 of 187 stopped by the gate (146 "not a leaf", 41 medical reply, of which one is a bottle), none given a species. X-rays and scans: 40 of 43 medical reply (93.0 %, 81.4 to 97.6), 3 "not a leaf", 0 reached the species model: the 90 % rule holds on the point estimate, not on the interval. Leaves of plants the app does not know: 0 of 52 given a species; only 13 got the intended "unknown plant" reply, 35 (67 %) were asked for a close photo and 4 got "leaf not clearly visible" (the gate let 17 of 52, 33 %, through, against 48 % of natural-background leaves in the development cross-validation: **the field-leaf weak spot is worse on the test set**). Whole plants and flowers: 0 of 153 given a species, 139 asked for a close photo, 4 "not a leaf", 10 reached the model and got "unknown plant". Known-species test leaves (2,911, already used to evaluate the model, with near-copies of training images): 2,748 given a species (94.4 %, 93.2 to 95.5), 2,746 the right one (94.3 %); 29 stopped by the gate (1.0 %), 134 by the open-set threshold (4.6 % of those the model saw). Nothing about the gate or the threshold changes after this run.
 
 ## Phase 6: Frontend (Next.js)
 
